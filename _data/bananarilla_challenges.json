@@ -1,0 +1,372 @@
+{
+  "start": [
+    {
+      "name": "Choose a card",
+      "help": "Open Adventure Maps, pick any map and difficulty you can already play, and tap Challenges. Read the card and its reward, then tap Play Challenge. Start with a familiar Easy route and try more lanes later."
+    },
+    {
+      "name": "Read the rule before Play",
+      "help": "A win needs a normal-round clear and the card’s goal. Check that your lineup can hit flyers and spot hidden thieves. Some cards change waves or prices. Challenges already allow all ten upgrades unless the card limits them."
+    },
+    {
+      "name": "Keep your Adventure run",
+      "help": "Challenges have a separate save. Use Resume Challenge to return to it. Starting a different card can replace that saved challenge after confirmation. Challenge wins and catches leave normal map and upgrade progress unchanged."
+    },
+    {
+      "name": "Spend a first-win reward",
+      "help": "Each card awards one free placement the first time you win it, across all maps and difficulties. Back in Adventure, select the matching Rilla and tap Use Free Reward before placing it. You place a base Rilla and buy its upgrades as usual."
+    }
+  ],
+  "groups": [
+    {
+      "name": "Team choices",
+      "address": "team-choices",
+      "cards": [
+        {
+          "number": 1,
+          "address": "challenge-lights-out",
+          "name": "Lights Out",
+          "rule": "Win without Sun Prism.",
+          "tip": "Use Kite Ranger for flyers, Rock or Magnet Mechanic for armor, and a crowd hitter such as Coconut Cannon. Put your best heavy attacker on a bend with a long view.",
+          "reward": "defender-kite-ranger"
+        },
+        {
+          "number": 2,
+          "address": "challenge-ninja-and-tide",
+          "name": "Ninja and Tide",
+          "rule": "Use only Ninja and Tide Caller.",
+          "tip": "Start with Ninja on an air route. Add Tide Caller where a push sends loaded thieves back into Ninja’s stars. The card swaps buried Moles for Raccoons.",
+          "reward": "defender-tide-caller"
+        },
+        {
+          "number": 3,
+          "address": "challenge-the-starting-crew",
+          "name": "The Starting Crew",
+          "rule": "Use only Protector, Ninja and Rock.",
+          "tip": "Let Protector cover cheap ground catches, Ninja watch air and hidden thieves, and Rock break armor. Rock’s ground waves can hit buried Moles.",
+          "reward": "defender-rock"
+        },
+        {
+          "number": 4,
+          "address": "challenge-kite-takes-the-sky",
+          "name": "Kite Takes the Sky",
+          "rule": "Win without Ninja.",
+          "tip": "Buy Kite Ranger for air and Lantern Scout for hidden thieves. Keep their coverage together where flyers pass while disguised ground thieves approach.",
+          "reward": "defender-kite-ranger"
+        },
+        {
+          "number": 5,
+          "address": "challenge-no-lanterns-tonight",
+          "name": "No Lanterns Tonight",
+          "rule": "Win without Lantern Scout.",
+          "tip": "Use Ninja to spot hidden thieves and cover air. Put Rock near a long ground stretch for buried Moles. Check where each lane leaves your defenders’ reach.",
+          "reward": "defender-ninja"
+        },
+        {
+          "number": 6,
+          "address": "challenge-three-rillas-three-jobs",
+          "name": "Three Rillas, Three Jobs",
+          "rule": "Use only Kite Ranger, Lantern Scout and Coconut Cannon.",
+          "tip": "Give each Rilla one job. Kite stops air, Lantern spots hidden thieves and brings up Moles with Honest Shadows, and Coconut breaks up ground groups.",
+          "reward": "defender-lantern-scout"
+        },
+        {
+          "number": 7,
+          "address": "challenge-bubble-brigade",
+          "name": "Bubble Brigade",
+          "rule": "Finish with Bubble Alchemist and Ninja on the map.",
+          "tip": "Let Ninja handle early air and hidden threats. Add Bubble to hold groups. Keep at least one of each on the map when the last round ends.",
+          "reward": "defender-bubble-alchemist"
+        },
+        {
+          "number": 8,
+          "address": "challenge-kitchen-crew",
+          "name": "Kitchen Crew",
+          "rule": "Finish with Orchard Chef and Coconut Cannon on the map.",
+          "tip": "Aim Coconut at a packed ground bend. Put Chef nearby to slow that group and help the team there. Bring a flyer catcher and finish with both required Rillas.",
+          "reward": "defender-orchard-chef"
+        },
+        {
+          "number": 9,
+          "address": "challenge-rock-and-roll",
+          "name": "Rock and Roll",
+          "rule": "Finish with Rock and Boomerang Courier on the map.",
+          "tip": "Place Rock at a long bend and Courier where its return throw crosses the trail again. Bring Ninja for air and hidden thieves. Keep the required pair through the finish.",
+          "reward": "defender-boomerang-courier"
+        },
+        {
+          "number": 10,
+          "address": "challenge-pick-your-trio",
+          "name": "Pick Your Trio",
+          "rule": "Pick three Rilla types that can cover flyers and hidden thieves.",
+          "tip": "Choose three types. Ninja covers both checks, leaving two picks for other jobs. Try Ninja, Rock and Coconut. Flying and hidden coverage may come from different picks.",
+          "reward": "defender-ninja"
+        }
+      ]
+    },
+    {
+      "name": "Build and finish goals",
+      "address": "build-goals",
+      "cards": [
+        {
+          "number": 11,
+          "address": "challenge-five-is-enough",
+          "name": "Five Is Enough",
+          "rule": "Each Rilla can buy up to five upgrades.",
+          "tip": "Buy useful early upgrades across several types. Choose powers you can reach by upgrade 5, such as Lantern’s Honest Shadows and Sun’s Held Beam.",
+          "reward": "defender-protector"
+        },
+        {
+          "number": 12,
+          "address": "challenge-back-to-basics",
+          "name": "Back to Basics",
+          "rule": "Win without upgrading any Rillas. Thieves are gentler.",
+          "tip": "Thieves have 35% less health and you start with extra coins. Build more ordinary Rillas at useful bends. Ninja gives air and hidden coverage right away.",
+          "reward": "defender-ninja"
+        },
+        {
+          "number": 13,
+          "address": "challenge-three-to-start",
+          "name": "Three to Start",
+          "rule": "Keep at most three Rillas through round 10.",
+          "tip": "Cover air and ground with your first three Rillas. Upgrade them while the team is capped. After round 10, you can place more than three.",
+          "reward": "defender-ice"
+        },
+        {
+          "number": 14,
+          "address": "challenge-small-and-mighty",
+          "name": "Small and Mighty",
+          "rule": "Place at most six Rillas. Replacements count.",
+          "tip": "Plan all six spots around air, hidden thieves and the return trip. Selling does not give a placement back. Upgrade carefully before committing the last spot.",
+          "reward": "defender-sun-prism"
+        },
+        {
+          "number": 15,
+          "address": "challenge-one-of-each",
+          "name": "One of Each",
+          "rule": "Keep at most one of each Rilla type on the map.",
+          "tip": "Use different Rillas for different jobs. Try Ninja for spotting and air, Rock for armor, and Sun for a heavy target. You can replace a type after selling it.",
+          "reward": "defender-mushroom-sage"
+        },
+        {
+          "number": 16,
+          "address": "challenge-stick-with-your-team",
+          "name": "Stick With Your Team",
+          "rule": "Win without selling Rillas.",
+          "tip": "Look for good coverage on both trips before placing. Keep early Rillas useful by upgrading them and adding help nearby.",
+          "reward": "defender-lantern-scout"
+        },
+        {
+          "number": 17,
+          "address": "challenge-power-up",
+          "name": "Power Up",
+          "rule": "Finish with a fully upgraded Rilla.",
+          "tip": "Pick an affordable Rilla that already earns catches, such as Protector. Keep enough air and hidden coverage while funding its tenth upgrade.",
+          "reward": "defender-dream-shepherd"
+        },
+        {
+          "number": 18,
+          "address": "challenge-share-the-coins",
+          "name": "Share the Coins",
+          "rule": "Finish with four different Rilla types at upgrade 5 or higher.",
+          "tip": "Choose four useful types early and bring at least one of each to upgrade 5. Extra copies of the same type do not move the counter.",
+          "reward": "defender-drum-captain"
+        },
+        {
+          "number": 19,
+          "address": "challenge-coins-to-spare",
+          "name": "Coins to Spare",
+          "rule": "Finish with at least 1,000 Jungle Coins.",
+          "tip": "Once your team is ready for the finale, keep a 1,000-coin buffer. Check your wallet before buying another upgrade in the last rounds.",
+          "reward": "defender-gold"
+        },
+        {
+          "number": 20,
+          "address": "challenge-golds-shop",
+          "name": "Gold's Shop",
+          "rule": "Place three Rillas inside your loaned Gold's discount circle.",
+          "tip": "Your first Gold placement is free and starts at upgrade 9. Keep some clear ground around Gold. Place three other Rillas there at the lower price.",
+          "reward": "defender-gold"
+        }
+      ]
+    },
+    {
+      "name": "Coin rules",
+      "address": "coin-rules",
+      "cards": [
+        {
+          "number": 21,
+          "address": "challenge-fixed-wallet",
+          "name": "Fixed Wallet",
+          "rule": "Start with one pile of coins. Earn zero coins all run.",
+          "tip": "Use the wallet shown on the card. A one-route Easy run starts with 11,400 coins. Cover air and hidden thieves first, then save a slice for the late rounds. Gold’s discount still works.",
+          "reward": "defender-gold"
+        },
+        {
+          "number": 22,
+          "address": "challenge-half-now-half-later",
+          "name": "Half Now, Half Later",
+          "rule": "Get one pile of coins now and one halfway through.",
+          "tip": "Use the first half of the budget to cover every route. Your second payment comes after round 15, 25, or 35, depending on difficulty. Save the biggest upgrades for then.",
+          "reward": "defender-protector"
+        },
+        {
+          "number": 23,
+          "address": "challenge-payday-every-five-rounds",
+          "name": "Payday Every Five Rounds",
+          "rule": "Get coins after every fifth round.",
+          "tip": "Buy coverage that can hold for five rounds. Save some of each fifth-round payday for the gap before the next one.",
+          "reward": "defender-hive-keeper"
+        },
+        {
+          "number": 24,
+          "address": "challenge-paid-by-the-round",
+          "name": "Paid by the Round",
+          "rule": "Earn coins only for clearing rounds.",
+          "tip": "Every payout comes from surviving a round. Spend for a safer clear, then build up when the payout arrives.",
+          "reward": "defender-coconut-cannon"
+        },
+        {
+          "number": 25,
+          "address": "challenge-paid-by-the-catch",
+          "name": "Paid by the Catch",
+          "rule": "Earn coins only for catching thieves.",
+          "tip": "Buy early catchers before expensive support. Finish thieves where Gold’s capture circle can help. There is no round-clear payout or interest on this card.",
+          "reward": "defender-ninja"
+        },
+        {
+          "number": 26,
+          "address": "challenge-slow-start",
+          "name": "Slow Start",
+          "rule": "Start with fewer coins. Earn the usual amount as you play.",
+          "tip": "Buy a useful starter that can catch common threats. A Ninja at a long bend can cover air and hidden thieves when the smaller wallet keeps your team lean.",
+          "reward": "defender-protector"
+        },
+        {
+          "number": 27,
+          "address": "challenge-pricey-rillas",
+          "name": "Pricey Rillas",
+          "rule": "Rillas cost 50% more to place. Upgrade prices stay the same.",
+          "tip": "Use fewer, better-positioned Rillas and improve them at normal upgrade prices. Invest in more placements when a lane needs its own coverage.",
+          "reward": "defender-gold"
+        },
+        {
+          "number": 28,
+          "address": "challenge-pricey-upgrades",
+          "name": "Pricey Upgrades",
+          "rule": "Rilla upgrades cost 50% more. Placement prices stay the same.",
+          "tip": "Cover more trail with reasonably priced base Rillas before buying expensive late upgrades. If you invest in discount Gold, keep future teammates close.",
+          "reward": "defender-orchard-chef"
+        },
+        {
+          "number": 29,
+          "address": "challenge-two-coin-jars",
+          "name": "Two Coin Jars",
+          "rule": "Use one pile for placing Rillas and another for upgrades. Selling is off.",
+          "tip": "Read both amounts before placing. About a third is for Rillas and the rest for upgrades. Interest and selling are off, so commit coins to spots you can use all run.",
+          "reward": "defender-gold"
+        }
+      ]
+    },
+    {
+      "name": "Shop timing",
+      "address": "shop-timing",
+      "cards": [
+        {
+          "number": 30,
+          "address": "challenge-shop-closes-halfway",
+          "name": "Shop Closes Halfway",
+          "rule": "Place and upgrade your team before the halfway break.",
+          "tip": "Count forward to round 15, 25, or 35. Buy your late-game air, hidden and boss coverage before that round ends. Your final team must hold from then on.",
+          "reward": "defender-lantern-scout"
+        },
+        {
+          "number": 31,
+          "address": "challenge-pick-your-spots",
+          "name": "Pick Your Spots",
+          "rule": "Place your whole team before round one. Upgrade them as you play.",
+          "tip": "Place air, hidden and ground coverage before pressing Play. Then upgrade where waves show you need more help. Leave room for legal placement at setup.",
+          "reward": "defender-kite-ranger"
+        },
+        {
+          "number": 32,
+          "address": "challenge-one-new-rilla-per-round",
+          "name": "One New Rilla Per Round",
+          "rule": "Place at most one Rilla before each round ends.",
+          "tip": "Use the first slot on a Rilla with broad coverage and decide where the second is going ahead of time. After a round clears, your next placement opens.",
+          "reward": "defender-protector"
+        },
+        {
+          "number": 33,
+          "address": "challenge-one-upgrade-per-round",
+          "name": "One Upgrade Per Round",
+          "rule": "Buy at most one upgrade before each round ends.",
+          "tip": "Pick the upgrade that solves the next threat. Map-defense upgrades use the same one-per-round slot. Plan which step you’ll buy before the wave starts.",
+          "reward": "defender-drum-captain"
+        },
+        {
+          "number": 34,
+          "address": "challenge-two-stars",
+          "name": "Two Stars",
+          "rule": "Only two Rillas can go past upgrade 5.",
+          "tip": "Choose which two Rillas should get upgrades 6–10. A third can still reach upgrade 5. Selling a chosen Rilla does not open a star slot.",
+          "reward": "defender-sun-prism"
+        },
+        {
+          "number": 35,
+          "address": "challenge-between-rounds",
+          "name": "Between Rounds",
+          "rule": "Place, upgrade and sell only while the trail is quiet between rounds.",
+          "tip": "Buy, sell or upgrade while the trail is quiet. During crowds, watch which lane leaks and spend on it when the round ends.",
+          "reward": "defender-bubble-alchemist"
+        }
+      ]
+    },
+    {
+      "name": "Tougher thieves",
+      "address": "tougher-thieves",
+      "cards": [
+        {
+          "number": 36,
+          "address": "challenge-bigger-crowds",
+          "name": "Bigger Crowds",
+          "rule": "More ordinary thieves arrive together.",
+          "tip": "Start with ground splash at a busy bend. Add a slow or a push so the bigger crew stays together longer, and keep a separate answer for flyers.",
+          "reward": "defender-coconut-cannon"
+        },
+        {
+          "number": 37,
+          "address": "challenge-quick-getaway",
+          "name": "Quick Getaway",
+          "rule": "Thieves move faster on the way out.",
+          "tip": "Returning thieves move 20% faster than usual on this card. Guard the exit side with a catcher and use Ice or Tide to buy time as carriers turn for home.",
+          "reward": "defender-tide-caller"
+        },
+        {
+          "number": 38,
+          "address": "challenge-tough-crowd",
+          "name": "Tough Crowd",
+          "rule": "Thieves have more health.",
+          "tip": "Thieves have 25% more health. Add armor break, slow or markers beside your heavy hitters so they can finish a target together.",
+          "reward": "defender-sun-prism"
+        },
+        {
+          "number": 39,
+          "address": "challenge-more-shields",
+          "name": "More Shields",
+          "rule": "More ground thieves bring shields.",
+          "tip": "Starting at round 9, some Monkey crews become shielded Porcupines. Magnet’s Shield Unclip or upgraded Bubble can remove shields. Keep air coverage too.",
+          "reward": "defender-magnet-mechanic"
+        },
+        {
+          "number": 40,
+          "address": "challenge-big-finale",
+          "name": "Big Finale",
+          "rule": "The final round is tougher.",
+          "tip": "The last round’s thieves have 35% more health. Save for one more control or damage upgrade and check the return path before you press Play.",
+          "reward": "defender-darrilla-stormheart"
+        }
+      ]
+    }
+  ]
+}

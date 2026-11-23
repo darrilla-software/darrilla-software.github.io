@@ -1,5 +1,10 @@
 # Darrilla Software
 
+The BananaRilla strategy and challenge PDFs use the same guide data and art as
+the site. Regenerate both with `python3 _tools/render-bananarilla-guides.py`
+after installing Pillow and ReportLab. Copy the outputs from `assets/docs/`
+to BananaRilla’s `docs/` as `defender-cheat-sheet.pdf` and `challenge-guide.pdf`.
+
 The public website for Darrilla Software at https://darrilla.com, hosted by
 GitHub Pages from the `main` branch of this repository.
 

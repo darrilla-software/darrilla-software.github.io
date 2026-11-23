@@ -34,6 +34,7 @@
 .strategy-entry summary::-webkit-details-marker { display: none; }
 .strategy-entry summary::after { content: '+'; font-size: 1.45rem; color: var(--guide-green); }
 .strategy-entry[open] summary::after { content: '−'; }
+.strategy-entry.strategy-rule summary { grid-template-columns: minmax(0, 1fr) auto; min-height: 60px; }
 .strategy-entry summary:hover, .strategy-entry[open] summary { background: var(--guide-pale); }
 .strategy-team summary:hover, .strategy-team[open] summary { background: #f4ead2; }
 .strategy-thief summary:hover, .strategy-thief[open] summary { background: #e2ecf2; }

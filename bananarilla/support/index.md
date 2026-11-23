@@ -5,14 +5,14 @@ description: Help with placing Rillas, upgrades, banana recovery and saved Adven
 image: /assets/images/bananarilla-icon.webp
 ---
 
-Get help with Adventure and Workshop below. For pictures, upgrade tips and
-team ideas, open the [BananaRilla Strategy Guide](/bananarilla/strategy/).
+Get help with Adventure, Challenges and Sandbox below. For pictures, upgrades
+and team ideas, open the [strategy guide](/bananarilla/strategy/).
 
 ## Contact Darrilla
 
 Email [darrilla@gmail.com](mailto:darrilla@gmail.com?subject=BananaRilla%20support).
 Include your app version, device, operating-system version, round, and whether
-you were in Adventure or Workshop. Tell us what happened and what you expected.
+you were in Adventure, a challenge, or Sandbox. Tell us what happened and what you expected.
 A screenshot or short recording helps; leave out private information.
 
 ## How do I place a defender?
@@ -33,19 +33,30 @@ cache, take bananas and head back toward the entrance. Catch loaded thieves
 before they escape to recover their cargo. The stash stays full during play.
 Only bananas carried out of the map count against your loss limit.
 
-Captures earn Jungle Coins. Finish the map's rounds while staying below its
-banana loss limit to win. The best medal and banana result stay saved. **Replay** starts another attempt
-while keeping that best result. After a loss, **Retry** starts a fresh attempt.
+In Adventure and Sandbox, captures earn Jungle Coins. Finish the normal rounds
+below the loss limit to win. On the map card, **Best** shows your fewest banana
+losses in a winning standard run. **Freeplay** shows the farthest round you
+reached after a win. **Replay** starts another attempt and keeps both records.
 
 ## How do upgrades and powers work?
 
 Select a placed defender and buy its next upgrade. Each defender has ten ordered
 upgrades that build on earlier abilities, with new character artwork along the
 way. Most powers activate automatically when ready and a suitable target is
-available. A fully upgraded Stormheart Darrilla has a lightning button you can
-use during play.
+available. All 20 Rillas and their first five upgrades are available to buy
+from the start in Adventure. Each type opens its last five after helping catch
+50 thieves in completed normal rounds.
 
-The circular **i** button changes with your selection: a roster defender shows
+- **Gold’s Golden Season** starts at upgrade 9. Other Rillas in Gold’s circle
+  cost 20% less to place and upgrade. Captures in the circle earn extra coins,
+  and Banana Bonds pays interest on saved coins.
+- **Sun Prism** at upgrade 10 reaches 20% beyond Far inside the support circle
+  of a Lantern Scout with **Daybreak Beacon**.
+- **Darrilla** at upgrade 10 gains **Heart of the Jungle**. Select him during
+  a wave and tap **POWER** for five seconds of fieldwide lightning. The button
+  recharges after 90 seconds.
+
+The circular **?** button changes with your selection. A roster defender shows
 its full progression, a placed defender shows its next upgrade (or its completed
 capabilities), and no selection opens the general Defenders/Thieves guide.
 
@@ -53,11 +64,28 @@ Use **Target** to change which eligible thief a defender prefers: near the
 bananas, near the exit, carrying the most, or strongest. Not every defender can
 hit flying thieves; check its information when Parrots arrive.
 
+## How do I open more maps and earn mastery?
+
+Win a map to open the next one in its group. Win 10 different maps on Easy in
+that group to open Medium difficulty, and 10 on Medium to open Hard. Another
+10 different wins on Hard completes the path to the next group.
+
+Open the **Mastery Book** in Adventure Maps to see the nine targets. Clear all
+maps in a group at one difficulty to earn 20% more starting and earned coins
+there. Clear all three difficulties for Map Master. Super Mastery takes a
+zero-loss normal finish on every map and difficulty.
+
+## How do I play challenges and use free placements?
+
+Pick a playable map and difficulty in **Adventure Maps**, then tap
+**Challenges**. Clear the run and meet the card’s rule. The first win on each
+card earns one free placement of the pictured Rilla. In Adventure, select that
+Rilla and tap **Use Free Reward** before placing it. [See each card and its reward](/bananarilla/challenges/).
+
 ## Where can I try Darrilla?
 
-Try Darrilla in **Workshop**. It has test resources and a separate saved
-session for experimenting with the full twenty-character roster. Check the
-[Darrilla entry](/bananarilla/strategy/#defender-darrilla-stormheart) for upgrade tips.
+Try him in **Sandbox**, where all upgrades are available. See his upgrade order,
+attack reach and storm timing in the [Darrilla entry](/bananarilla/strategy/#defender-darrilla-stormheart).
 
 ## How do I pause, change speed or turn off sound?
 
@@ -69,7 +97,7 @@ you reopen the optional instructions or save and return to the title.
 
 ## Where is my progress saved?
 
-Adventure and Workshop use separate local saves. The game saves at key actions,
+Adventure, Challenges, and Sandbox use separate local saves. The game saves at key actions,
 round changes, periodically during play, and when sent to the background.
 **Resume** returns to the saved Adventure. Sound and Calm preferences are also
 stored on the device; there is no account-based cloud sync.

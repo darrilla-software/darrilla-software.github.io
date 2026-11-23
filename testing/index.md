@@ -20,8 +20,9 @@ you automatically, and sharing the link does not add an account to the test.
 ## BananaRilla: in development
 
 Build a team, catch the thieves, and bring the bananas home. Browse the
-[BananaRilla Strategy Guide](/bananarilla/strategy/) for defender upgrades,
-team ideas and thief counters.
+[BananaRilla Strategy Guide](/bananarilla/strategy/) for unlocks, defender
+upgrades and thief counters, and the [Challenge Guide](/bananarilla/challenges/)
+for all 40 cards and their first-win rewards.
 
 On Android, sign in with an invited Google account and use the
 [BananaRilla closed-test page](https://play.google.com/apps/testing/com.darrilla.bananarilla).

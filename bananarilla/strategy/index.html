@@ -1,7 +1,7 @@
 ---
 title: BananaRilla Strategy Guide
 category: BananaRilla
-description: Find the right Rilla for the job. Explore 200 upgrades, team combinations and counters for every thief.
+description: Learn Adventure unlocks and mastery, explore all 200 Rilla upgrades, and find team strategies and counters for every thief.
 image: /assets/images/bananarilla-icon.webp
 stylesheet: /assets/css/bananarilla-guide.css
 ---
@@ -20,11 +20,14 @@ stylesheet: /assets/css/bananarilla-guide.css
   </div>
 
   <div class="strategy-controls">
+    <p>Updated for build 73. Open a defender to see its job, best targets and all ten upgrades.</p>
     <nav aria-label="Guide sections">
+      <a href="#adventure">Adventure &amp; mastery</a>
       <a href="#defenders">Defenders</a>
       <a href="#teams">Team strategies</a>
       <a href="#thieves">Thieves</a>
-      <a href="{{ '/assets/docs/bananarilla-defender-cheat-sheet.pdf' | relative_url }}">Printable PDF (original edition)</a>
+      <a href="{{ '/bananarilla/challenges/' | relative_url }}">Challenge guide</a>
+      <a href="{{ '/assets/docs/bananarilla-defender-cheat-sheet.pdf' | relative_url }}">Printable strategy guide (PDF)</a>
     </nav>
     <div class="strategy-search" data-guide-search hidden>
       <label for="guide-search">Search the guide</label>
@@ -32,6 +35,18 @@ stylesheet: /assets/css/bananarilla-guide.css
       <p class="strategy-search-status" data-guide-status role="status"></p>
     </div>
   </div>
+
+  <section class="strategy-section" id="adventure" data-guide-section>
+    <h2>Adventure unlocks and mastery</h2>
+    <div class="strategy-entries">
+      {% for step in guide.adventure %}
+      <details class="strategy-entry strategy-rule" data-guide-entry>
+        <summary><strong>{{ step.name | escape }}</strong></summary>
+        <div class="strategy-entry-body"><p>{{ step.help | escape }}</p></div>
+      </details>
+      {% endfor %}
+    </div>
+  </section>
 
   <section class="strategy-section" id="defenders" data-guide-section>
     <h2>Defenders</h2>

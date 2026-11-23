@@ -294,14 +294,14 @@
           "path": "Extra Tools"
         },
         {
-          "name": "Brittle Shell",
-          "help": "Help all Rillas hit frozen thieves harder.",
-          "path": "Main Power"
-        },
-        {
           "name": "Rolling Snowball",
           "help": "Hit several ground thieves in one line.",
           "path": "Extra Tools"
+        },
+        {
+          "name": "Brittle Shell",
+          "help": "Help all Rillas hit frozen thieves harder.",
+          "path": "Main Power"
         },
         {
           "name": "Hail Pockets",
@@ -404,12 +404,12 @@
       "name": "Gold",
       "address": "defender-gold",
       "tag": "Banker",
-      "description": "Nearby captures pay extra. Saved coins can earn interest, and at 9/10 a gold circle makes other Rillas 20% cheaper to place and upgrade.",
+      "description": "Nearby catches pay more. Banana Bonds adds interest. At upgrade 9, other Rillas in Gold’s circle cost 20% less to place and upgrade.",
       "art": "/assets/images/bananarilla-guide/defender-gold.webp",
       "max_art": "/assets/images/bananarilla-guide/max-gold.webp",
-      "place": "Cover the bend where captures finish, or where you will build a cluster.",
-      "pair": "Build the attackers that can finish catches near Gold. Use another Gold to cover a distant cluster.",
-      "note": "An escaping thief pays no capture bounty. Keep some coins for interest. Gold supplies money more than damage.",
+      "place": "Cover a busy catching bend and leave space in the circle for teammates.",
+      "pair": "Let your damage dealers secure the first few rounds. Add Gold where those catches happen, then build more attackers inside its discount circle.",
+      "note": "Overlapping Gold discounts apply once. A Gold discount keeps Chef’s one-use coupon available. In Freeplay, Gold’s capture bonuses rise and multiple bankers can raise the interest cap to 1,000 total before mastery.",
       "counters": [
         {
           "name": "Sneaky Monkey",
@@ -455,7 +455,7 @@
         },
         {
           "name": "Golden Tag",
-          "help": "Mark a thief so its capture pays more.",
+          "help": "Mark a thief so its catch pays extra. The tag adds 20 percentage points to the capture bonus.",
           "path": "Extra Tools"
         },
         {
@@ -470,7 +470,7 @@
         },
         {
           "name": "Golden Season",
-          "help": "At 9/10 nearby placements and upgrades cost 20% less.",
+          "help": "Nearby teammates cost 20% less to place and upgrade. The base capture bonus reaches 40% in normal rounds and 60% in Freeplay.",
           "path": "Main Power"
         },
         {
@@ -630,7 +630,7 @@
         },
         {
           "name": "Daybreak Beacon",
-          "help": "Give allies Far reach and strengthen Signal.",
+          "help": "Keeps Tall Lantern’s 15% bonus, brings shorter allied attacks up to Far reach, and strengthens Signal.",
           "path": "Main Power"
         },
         {
@@ -1355,7 +1355,7 @@
         },
         {
           "name": "Rainbow Canopy",
-          "help": "Fire five bolts. A Daybreak Lantern adds 20% beyond Far.",
+          "help": "Fire five bolts and strip a shield every fifth volley. Inside Daybreak Beacon’s support circle, Sun reaches 20% beyond Far.",
           "path": "Extra Tools"
         }
       ]
@@ -1529,7 +1529,7 @@
       "max_art": "/assets/images/bananarilla-guide/max-darrilla-stormheart.webp",
       "place": "Near your main team so Warm Spark boosts nearby Rillas.",
       "pair": "Tap POWER when many thieves are on the field. Closer carriers can also lose some of their bananas.",
-      "note": "The storm takes 90 seconds to recharge. Shields can block a strike, and capturing the carrier returns whatever bananas remain.",
+      "note": "Heart of the Jungle recharges in 90 seconds. Each pulse hits every real thief on the field. Shields absorb damage, and a catch recovers the rest of a carrier’s load.",
       "counters": [
         {
           "name": "Capybara Caravan",
@@ -1595,7 +1595,7 @@
         },
         {
           "name": "Heart of the Jungle",
-          "help": "Unlock five seconds of fieldwide lightning with POWER.",
+          "help": "Tap POWER during a round for five pulses of fieldwide lightning over five seconds. Also slow thieves and rescue some cargo nearby.",
           "path": "Extra Tools"
         }
       ]
@@ -1721,16 +1721,18 @@
       "members": [
         "defender-sun-prism",
         "defender-drum-captain",
-        "defender-orchard-chef"
+        "defender-orchard-chef",
+        "defender-dream-shepherd",
+        "defender-magnet-mechanic"
       ],
       "steps": [
         {
           "name": "Leave a catcher on Strongest",
-          "help": "Long beams gain damage after three seconds. Use Suns over long bends and the return lane. Add more Suns when they cover new time on the wagon, especially on a second route."
+          "help": "Set Sun Prism to Strongest and put it on long bends or overlapping trail stretches. Its beam takes three seconds to reach full strength on one target. Add another Sun where it covers a new stretch or a second route."
         },
         {
           "name": "Give the Suns more time",
-          "help": "Drum speeds up their attacks and raises beam damage. Chef's jam or Tide's return push buys more time. Spread the team if a second wagon follows soon after the first."
+          "help": "Drum improves beam damage through attack speed. Chef’s jam slows ground groups and Chef helps powers recharge. Tide can push a loaded ground thief back into fire. In a two-wagon round, the wagons enter with separate crews, but both can be on the trail together."
         },
         {
           "name": "Catch bell and cargo",
@@ -1738,14 +1740,14 @@
         },
         {
           "name": "Example field",
-          "help": "Use Sun plus Drum and Chef as a main cluster. Add Dream or Magnet at the bend where the bell matters. Keep enough ordinary and air coverage to catch the rest of the wave."
+          "help": "Build a Sun cluster with Drum and Chef. Cover its main bend with Dream for bell wind-ups and Magnet for formed shields. Add a second cluster or a return-lane catcher where the first group loses sight of the wagon."
         }
       ]
     },
     {
       "name": "Try a different lineup",
       "address": "try-a-different-lineup",
-      "description": "Restricted teams can make useful challenges, and each rule changes what you have to solve.",
+      "description": "Try the same map with a different team or a challenge card.",
       "members": [
         "defender-ninja",
         "defender-tide-caller",
@@ -1757,7 +1759,7 @@
           "help": "Ninja handles flyers and late reveals. Tide pushes loaded ground thieves away from the exit and later strips shields with pearls. Spend early on coverage across every route."
         },
         {
-          "name": "No-Sun challenge",
+          "name": "Lights Out challenge",
           "help": "Use Kite and Ninja for air, Rock or Magnet to break armor, and Coconut or Boomerang to hit ground crowds. Add a control Rilla at the bend where your damage is strongest."
         },
         {
@@ -1766,7 +1768,7 @@
         },
         {
           "name": "Measure the run",
-          "help": "Try the team in Sandbox first. Use the same map and difficulty for two tries. Compare bananas lost and which thieves escaped. These are challenge ideas rather than tested win guarantees."
+          "help": "Use the same map and difficulty in Sandbox to compare two teams. Then pick an available map in Adventure and open Challenges to play the actual card and earn its first-win reward."
         }
       ]
     }
@@ -2290,7 +2292,37 @@
         }
       ],
       "place": "Place Suns on several long coverage bends. Add Drum or Chef where their help reaches multiple attackers.",
-      "note": "A Freeplay finale can include two wagons. The extra ordinary thief each round is a Monkey or Raccoon. Rescue can save half a load before capture."
+      "note": "If Freeplay repeats a two-wagon finale, the wagons enter with separate crews. The extra ordinary thief each round is a Monkey or Raccoon. After 20 Freeplay rounds the wagon gains 2% health per round while most thieves gain 5%. A rescue can save half its load before the catch."
+    }
+  ],
+  "adventure": [
+    {
+      "name": "Pick a map and a difficulty",
+      "help": "Start on the first Easy map at Easy difficulty. Win the map to open the next one in its group. The three map groups have 35 Easy, 35 Medium and 30 Hard layouts. The difficulty you pick sets the run length and the loss limit: Easy 30 rounds and 60 bananas, Medium 50 and 80, Hard 70 and 100."
+    },
+    {
+      "name": "Open the next group",
+      "help": "In a group, win 10 different maps on Easy to open Medium difficulty. Win 10 different maps on Medium to open Hard. Win 10 on Hard to complete that group’s 30-win path. Repeat for Easy and Medium groups to reach Hard maps. The Hard group’s 30-win path opens Stormheart Sanctuary. Earlier profiles can keep access they already earned."
+    },
+    {
+      "name": "Help a Rilla earn its last five upgrades",
+      "help": "All 20 Rillas start available to buy, with five starter upgrades each. A Rilla type opens upgrades 6–10 after helping catch 50 thieves in completed standard Adventure rounds. Several types can earn credit on the same catch. Two Rillas of the same type count as one helper for that thief. Check the upgrade panel for your count."
+    },
+    {
+      "name": "Fill a square in the Mastery Book",
+      "help": "Win every map in one group on one difficulty to earn 20% more starting and earned coins in future Adventure runs there, including their Freeplay earnings. For example, Easy-group maps played on Easy get the bonus once you win all 35 on Easy. The book shows all nine group-and-difficulty squares."
+    },
+    {
+      "name": "Become a Map Master",
+      "help": "Win every map in a group on all three difficulties to become that group’s Map Master. For Super Mastery, finish every map on all three difficulties with zero bananas lost in the normal rounds."
+    },
+    {
+      "name": "Read the two records on each map",
+      "help": "Best shows the fewest bananas you lost in a winning normal run at the selected difficulty. Freeplay shows the farthest round you reached after a win. You can set those records on different runs. A carrier can pick up bananas without ruining a perfect finish if you catch it before it escapes."
+    },
+    {
+      "name": "Try a challenge or practice in Sandbox",
+      "help": "Select a playable Adventure map and difficulty, then choose Challenges. Each card has its own rule and first-win reward. Sandbox lets you practice on any map with all upgrades available. Challenge and Sandbox runs have their own saves."
     }
   ]
 }
