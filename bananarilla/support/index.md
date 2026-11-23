@@ -5,9 +5,8 @@ description: Help with placing Rillas, upgrades, banana recovery and saved Adven
 image: /assets/images/bananarilla-icon.webp
 ---
 
-BananaRilla: Jungle Defense is in development. This guide describes the current
-30-round Banana Grove Commons Adventure and the separate Workshop sandbox.
-Features and balance may change before release.
+Get help with Adventure and Workshop below. For pictures, upgrade tips and
+team ideas, open the [BananaRilla Strategy Guide](/bananarilla/strategy/).
 
 ## Contact Darrilla
 
@@ -20,30 +19,31 @@ A screenshot or short recording helps; leave out private information.
 
 Open **Adventure** and choose **Play** or **Resume**. Drag a portrait from the
 sidebar onto clear ground, or tap the portrait and then tap a legal position.
-The placement preview shows where the defender can go. You need enough Jungle
-Coins, and cannot place on the trail, scenery or another defender.
+The placement preview shows where that defender can go. Some defenders can
+use special terrain. You also need enough Jungle Coins.
 
 Scroll or use the page arrows to see more defenders. Tap a placed defender to
-select it and see its range, upgrades and targeting controls. Tap it again to
-deselect it.
+see its range, upgrades and targeting controls. When the nearby defender picker
+appears for a crowded group, choose the defender you want from the list.
 
 ## How do rounds and bananas work?
 
 Press **Play** to begin the next round when you're ready. Thieves travel to the
 cache, take bananas and head back toward the entrance. Catch loaded thieves
-before they escape to recover their cargo. An empty cache does not mean all
-bananas are lost if thieves are still carrying some you can recover.
+before they escape to recover their cargo. The stash stays full during play.
+Only bananas carried out of the map count against your loss limit.
 
-Captures earn Jungle Coins. Clear all 30 rounds with bananas remaining to win;
-the best medal and banana result stay saved. **Replay** starts another attempt
+Captures earn Jungle Coins. Finish the map's rounds while staying below its
+banana loss limit to win. The best medal and banana result stay saved. **Replay** starts another attempt
 while keeping that best result. After a loss, **Retry** starts a fresh attempt.
 
 ## How do upgrades and powers work?
 
 Select a placed defender and buy its next upgrade. Each defender has ten ordered
 upgrades that build on earlier abilities, with new character artwork along the
-way. Special powers activate automatically when ready and a suitable target is
-available. You do not need to tap an ability button.
+way. Most powers activate automatically when ready and a suitable target is
+available. A fully upgraded Stormheart Darrilla has a lightning button you can
+use during play.
 
 The circular **i** button changes with your selection: a roster defender shows
 its full progression, a placed defender shows its next upgrade (or its completed
@@ -53,12 +53,11 @@ Use **Target** to change which eligible thief a defender prefers: near the
 bananas, near the exit, carrying the most, or strongest. Not every defender can
 hit flying thieves; check its information when Parrots arrive.
 
-## Why can't I buy Darrilla in Adventure?
+## Where can I try Darrilla?
 
-Commons offers nineteen ordinary defenders. The special Darrilla character is
-not available for purchase in this level. Try Darrilla in **Workshop**, which
-provides test resources and a separate saved session for experimenting with the
-twenty-character roster. Workshop does not award Adventure results.
+Try Darrilla in **Workshop**. It has test resources and a separate saved
+session for experimenting with the full twenty-character roster. Check the
+[Darrilla entry](/bananarilla/strategy/#defender-darrilla-stormheart) for upgrade tips.
 
 ## How do I pause, change speed or turn off sound?
 
@@ -82,17 +81,12 @@ level content is incompatible with a newer version.
 
 ## Where can I download it?
 
-The [Android closed-test page](https://play.google.com/apps/testing/com.darrilla.bananarilla)
-is configured for the invited ArrowZilla tester lists. The first release is
-being prepared and has not been submitted for review, so installation is not
-available yet. Once approved and released, use the invited Google account and
-follow the opt-in page's download link. [Enrollment help](/testing/).
+On Android, sign in with your invited Google account and use the
+[BananaRilla closed-test page](https://play.google.com/apps/testing/com.darrilla.bananarilla).
 
-iPhone/iPad build 0.1.0 (34) is testing with the matching ArrowZilla internal
-TestFlight group. Use your personal invitation. External access requires Apple
-beta review, which has not been submitted.
-There is no public enrollment link. Keep existing saves when updating; contact
-us rather than uninstalling if an earlier local build has a different signer.
+On iPhone and iPad, use your personal TestFlight invitation. Keep existing saves
+when updating. If an earlier development copy uses a different signer, contact
+us before uninstalling it. [Enrollment help](/testing/).
 
 ---
 

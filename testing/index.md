@@ -19,15 +19,14 @@ you automatically, and sharing the link does not add an account to the test.
 
 ## BananaRilla: in development
 
-[Meet BananaRilla: Jungle Defense](/bananarilla/), our jungle defense game with
-thirty rounds in Banana Grove Commons and a separate Workshop for trying teams.
-[BananaRilla Android closed-test page](https://play.google.com/apps/testing/com.darrilla.bananarilla)
-is configured for the same tester lists as ArrowZilla. Its first release has not
-been submitted for review; the link will provide downloads after approval and
-release. iOS build 0.1.0 (34) is testing with the matching ArrowZilla internal
-TestFlight group, with invitations issued. External beta review remains
-unsubmitted. No public TestFlight link
-is available. [Email us about BananaRilla testing](mailto:darrilla@gmail.com?subject=BananaRilla%20testing).
+Build a team, catch the thieves, and bring the bananas home. Browse the
+[BananaRilla Strategy Guide](/bananarilla/strategy/) for defender upgrades,
+team ideas and thief counters.
+
+On Android, sign in with an invited Google account and use the
+[BananaRilla closed-test page](https://play.google.com/apps/testing/com.darrilla.bananarilla).
+On iPhone and iPad, use your personal TestFlight invitation.
+[Email us about BananaRilla testing](mailto:darrilla@gmail.com?subject=BananaRilla%20testing).
 
 ## How to join
 

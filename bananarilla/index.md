@@ -6,16 +6,16 @@ image: /assets/images/bananarilla-icon.webp
 ---
 
 <div class="product-intro">
-  <div><span class="status">In development</span><h2>Big jungle.<br>Precious bananas.</h2><p>The thieves know the way to the stash. Give them a welcome they won't forget. Place your Rillas beside the trail, grow their powers and catch the escaping crew before your bananas leave the jungle.</p><a class="button" href="#the-first-adventure">Explore the adventure</a></div>
+  <div><span class="status">In development</span><h2>Big jungle.<br>Precious bananas.</h2><p>The thieves know the way to the stash. Give them a welcome they won't forget. Place your Rillas beside the trail, grow their powers and catch the escaping crew before your bananas leave the jungle.</p><a class="button" href="/bananarilla/strategy/">Open the strategy guide</a></div>
   <img src="/assets/images/bananarilla-icon.webp" alt="BananaRilla artwork: a grinning Rilla with golden gloves guarding a bunch of bananas" width="640" height="640">
 </div>
 
 <h2 id="the-first-adventure">Welcome to Banana Grove Commons</h2>
 
-The first Adventure takes place on one winding jungle trail, with a stone arch
-cache to protect. Start with 30 bananas and build a team to face **30 rounds**
-of thieves. Quick Snakes, flying Parrots and King Raccoon's crew will give you
-new reasons to rethink your defenses.
+Banana Grove Commons is a good place to learn how to guard a winding trail.
+Adventure has maps in three categories, with 30, 50 or 70 rounds. Choose your
+difficulty separately. Quick Snakes, flying Parrots and King Raccoon's crew
+will give you new reasons to rethink your defenses.
 
 <figure class="game-screenshot">
   <a href="/assets/images/bananarilla-commons.webp"><img src="/assets/images/bananarilla-commons.webp" alt="Banana Grove Commons setup screen with a winding jungle trail, full banana cache at the stone arch and eight defender portraits in the sidebar" width="1600" height="739" loading="lazy"></a>
@@ -34,13 +34,13 @@ their return trip. Captures earn Jungle Coins for more defenders and upgrades.
   Rillas give you more ways to build a team.
 - **Ten cumulative upgrades per defender** add distinct appearances and powers
   while keeping the abilities you've already bought.
-- **Powers fire automatically.** Plan your placement and purchases; your team
-  handles its attacks and timed abilities.
+- **Most powers fire automatically.** At full upgrade, Stormheart Darrilla
+  gives you a button to call down lightning yourself.
 - **Inspect before buying.** The information button explains defenders, thieves
   and the next upgrade, with character previews.
 
-Adventure offers nineteen ordinary defenders. The special Darrilla character
-is available to explore in Workshop, rather than a purchase goal in Commons.
+Explore all twenty defenders in the [strategy guide](/bananarilla/strategy/),
+with pictures, ten upgrades per defender, team plans and counters for each thief.
 
 <figure class="game-screenshot">
   <a href="/assets/images/bananarilla-upgrades.webp"><img src="/assets/images/bananarilla-upgrades.webp" alt="A Protector placed beside the Commons trail, with its range highlighted and the next Long Look upgrade shown in the sidebar" width="1600" height="739" loading="lazy"></a>
@@ -50,12 +50,12 @@ is available to explore in Workshop, rather than a purchase goal in Commons.
 ## A stolen banana isn't gone yet
 
 Loaded thieves retrace the same trail toward the exit. Capture one before it
-escapes and its bananas return to the cache. Your team captures thieves for the
-jail; defending the grove is about stopping the getaway.
+escapes and you recover its bananas. The stash stays full so there are always
+bananas for thieves to chase. Only bananas carried out of the map count against
+your loss limit.
 
 Keep bananas safe through the final round to earn a medal. Replay to try another
-team or improve your best result. The current Adventure focuses on this one
-level, with a finale featuring two Kings.
+team or improve your best result.
 
 ## Experiment, then take a break
 
@@ -70,16 +70,12 @@ The current game works offline, with no ads, purchases or player account.
 
 ## Test BananaRilla
 
-[BananaRilla Android closed testing](https://play.google.com/apps/testing/com.darrilla.bananarilla)
-is being prepared for the same invited Google accounts as ArrowZilla. The first
-release has not been submitted for review, so downloads are not available yet.
-Once the test is approved and released, sign in with your invited account,
-choose **Become a tester**, and follow Google's install link.
+For Android, sign in with your invited Google account and choose **Become a
+tester**. Use the Google Play link that follows to install or update.
+[Join BananaRilla closed testing](https://play.google.com/apps/testing/com.darrilla.bananarilla).
 
-For iPhone and iPad, build 0.1.0 (34) is available to the matching ArrowZilla
-internal TestFlight group; invitations have been issued. External beta access
-requires Apple's review; it has not been submitted. Use your personal invitation. There is no public TestFlight link
-or public store release date. See the [testing guide](/testing/).
+For iPhone and iPad, use your personal TestFlight invitation. See the
+[testing guide](/testing/) for help.
 
 Questions or interested in future testing?
 [Email Darrilla](mailto:darrilla@gmail.com?subject=BananaRilla%20Jungle%20Defense).

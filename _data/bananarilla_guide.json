@@ -1,0 +1,2296 @@
+{
+  "defenders": [
+    {
+      "name": "Protector",
+      "address": "defender-protector",
+      "tag": "Cheap carrier catcher",
+      "description": "Put it where thieves walk back with bananas. Its fast darts can slow a carrier and late upgrades rescue bananas one at a time.",
+      "art": "/assets/images/bananarilla-guide/defender-protector.webp",
+      "max_art": "/assets/images/bananarilla-guide/max-protector.webp",
+      "place": "Near a busy return bend.",
+      "pair": "Pair with Ice to keep carriers in dart range. Start with Protector when coins are tight.",
+      "note": "Bring a flyer catcher for airborne thieves.",
+      "counters": [
+        {
+          "name": "Raccoon Raider",
+          "address": "thief-raccoon-raider",
+          "why": "Slow it as it dashes back."
+        },
+        {
+          "name": "Boar Bandit",
+          "address": "thief-boar-bandit",
+          "why": "Armor-piercing darts help."
+        },
+        {
+          "name": "Capybara Caravan",
+          "address": "thief-capybara-caravan",
+          "why": "Rescue loose cargo on the return."
+        }
+      ],
+      "upgrades": [
+        {
+          "name": "Long Look",
+          "help": "Reach across more of a bend.",
+          "path": "Main Power"
+        },
+        {
+          "name": "Quick Hands",
+          "help": "Faster throws help every dart upgrade.",
+          "path": "Extra Tools"
+        },
+        {
+          "name": "Packed Seeds",
+          "help": "Hit harder with each early dart.",
+          "path": "Main Power"
+        },
+        {
+          "name": "Cargo Watch",
+          "help": "Extra damage makes the return lane worth covering.",
+          "path": "Extra Tools"
+        },
+        {
+          "name": "Double Tap",
+          "help": "Two darts help catch a runner in time.",
+          "path": "Main Power"
+        },
+        {
+          "name": "Sticky Dart",
+          "help": "Slow a carrier to land more of those hits.",
+          "path": "Extra Tools"
+        },
+        {
+          "name": "Sure Shot",
+          "help": "Piercing makes the paired darts useful against armor.",
+          "path": "Main Power"
+        },
+        {
+          "name": "Return Ticket",
+          "help": "Rescue a banana from a carrier that survives a hit.",
+          "path": "Extra Tools"
+        },
+        {
+          "name": "Grove Guardian",
+          "help": "Three strong darts help stop a crowd briefly.",
+          "path": "Main Power"
+        },
+        {
+          "name": "Stash Hero",
+          "help": "Rescue sooner and hit slowed carriers harder.",
+          "path": "Extra Tools"
+        }
+      ]
+    },
+    {
+      "name": "Coconut Cannon",
+      "address": "defender-coconut-cannon",
+      "tag": "Crowd buster",
+      "description": "A coconut can hit several ground thieves at once. It gets more value from one crowded bend than from one thief in open space.",
+      "art": "/assets/images/bananarilla-guide/defender-coconut-cannon.webp",
+      "max_art": "/assets/images/bananarilla-guide/max-coconut-cannon.webp",
+      "place": "Overlook a bend where ground thieves bunch up.",
+      "pair": "Vine holds groups in one spot. Split your Cannons between different busy routes.",
+      "note": "Use another Rilla for flyers or a lone tough carrier.",
+      "counters": [
+        {
+          "name": "Sneaky Monkey",
+          "address": "thief-sneaky-monkey",
+          "why": "Splash catches a packed crew."
+        },
+        {
+          "name": "Boar Bandit",
+          "address": "thief-boar-bandit",
+          "why": "Shell Splitter breaks armor."
+        },
+        {
+          "name": "Otter Slickster",
+          "address": "thief-otter-slickster",
+          "why": "Cover a crowded stretch of trail."
+        }
+      ],
+      "upgrades": [
+        {
+          "name": "Wide Splash",
+          "help": "Catch thieves who stand farther apart.",
+          "path": "Extra Tools"
+        },
+        {
+          "name": "Long Barrel",
+          "help": "Reach a crowded bend from farther back.",
+          "path": "Main Power"
+        },
+        {
+          "name": "Hard Shell",
+          "help": "Strengthen the whole splash against groups.",
+          "path": "Main Power"
+        },
+        {
+          "name": "Quick Loader",
+          "help": "Fire sooner so another splash catches the crew.",
+          "path": "Extra Tools"
+        },
+        {
+          "name": "Shell Splitter",
+          "help": "Break armor so everyone can help.",
+          "path": "Main Power"
+        },
+        {
+          "name": "Scatter Seeds",
+          "help": "Add seeds to catch nearby stragglers.",
+          "path": "Extra Tools"
+        },
+        {
+          "name": "Twin Mortar",
+          "help": "Drop two coconuts across a wider crew.",
+          "path": "Main Power"
+        },
+        {
+          "name": "Bouncing Harvest",
+          "help": "A bounce reaches another group after the first blast.",
+          "path": "Extra Tools"
+        },
+        {
+          "name": "Mountain Coconut",
+          "help": "Make those blasts hit a bigger group harder.",
+          "path": "Main Power"
+        },
+        {
+          "name": "Coconut Carnival",
+          "help": "More seeds follow both blasts to soften bigger crews.",
+          "path": "Extra Tools"
+        }
+      ]
+    },
+    {
+      "name": "Rock",
+      "address": "defender-rock",
+      "tag": "Armor breaker",
+      "description": "Rock cracks armor so other Rillas can hit harder. The big rock can roll through a line of thieves instead of stopping at the first one.",
+      "art": "/assets/images/bananarilla-guide/defender-rock.webp",
+      "max_art": "/assets/images/bananarilla-guide/max-rock.webp",
+      "place": "Aim down a straight stretch of trail.",
+      "pair": "Let fast Ninja or Sun attacks follow up while the armor is broken.",
+      "note": "Ground only. A solo Sun can beat a wagon when it has enough time on target.",
+      "counters": [
+        {
+          "name": "Boar Bandit",
+          "address": "thief-boar-bandit",
+          "why": "Crack tough armor."
+        },
+        {
+          "name": "Pangolin Porter",
+          "address": "thief-pangolin-porter",
+          "why": "Hit through the rolling shell."
+        },
+        {
+          "name": "Crab Safecracker",
+          "address": "thief-crab-safecracker",
+          "why": "Break armor and stop it near the stash."
+        }
+      ],
+      "upgrades": [
+        {
+          "name": "Heavy Pebble",
+          "help": "Make each rock count against heavy targets.",
+          "path": "Main Power"
+        },
+        {
+          "name": "Long Toss",
+          "help": "Reach farther down a straight trail.",
+          "path": "Main Power"
+        },
+        {
+          "name": "Deep Thump",
+          "help": "Slow a thief so the next rock can catch it.",
+          "path": "Extra Tools"
+        },
+        {
+          "name": "Armor Cracker",
+          "help": "Break armor for the whole team.",
+          "path": "Main Power"
+        },
+        {
+          "name": "Wide Ripples",
+          "help": "Ripples can reach Moles under the trail.",
+          "path": "Extra Tools"
+        },
+        {
+          "name": "Foot Stopper",
+          "help": "Briefly stop a directly hit thief.",
+          "path": "Extra Tools"
+        },
+        {
+          "name": "Split Boulder",
+          "help": "One rock reaches two thieves in line.",
+          "path": "Main Power"
+        },
+        {
+          "name": "Fault Line",
+          "help": "Wider ripples help when a crew spreads out.",
+          "path": "Extra Tools"
+        },
+        {
+          "name": "Mountain Maker",
+          "help": "Hit up to four lined-up thieves with a stronger rock.",
+          "path": "Main Power"
+        },
+        {
+          "name": "Gentle Giant",
+          "help": "Every fourth throw adds a wider stopping wave.",
+          "path": "Extra Tools"
+        }
+      ]
+    },
+    {
+      "name": "Ice",
+      "address": "defender-ice",
+      "tag": "Freeze and expose",
+      "description": "Ice holds thieves still. Brittle Shell makes frozen thieves take extra team damage, so a well-placed Ice helps the whole team hit harder.",
+      "art": "/assets/images/bananarilla-guide/defender-ice.webp",
+      "max_art": "/assets/images/bananarilla-guide/max-ice.webp",
+      "place": "Place near a bend with several attackers.",
+      "pair": "Use a Coconut Cannon for clusters or Sun for a big frozen target.",
+      "note": "Blanket Sloth resists cold and bosses have shorter stops.",
+      "counters": [
+        {
+          "name": "Raccoon Raider",
+          "address": "thief-raccoon-raider",
+          "why": "Slow a quick carrier."
+        },
+        {
+          "name": "Snake Sneak",
+          "address": "thief-snake-sneak",
+          "why": "Cold can slow a fast runner."
+        },
+        {
+          "name": "Boar Bandit",
+          "address": "thief-boar-bandit",
+          "why": "Freezing gives the team time to hit armor."
+        }
+      ],
+      "upgrades": [
+        {
+          "name": "Chilly Reach",
+          "help": "Reach the bend earlier.",
+          "path": "Main Power"
+        },
+        {
+          "name": "Long Winter",
+          "help": "Keep thieves slow for longer coverage.",
+          "path": "Main Power"
+        },
+        {
+          "name": "Packed Snow",
+          "help": "Hit harder when crowd control is already working.",
+          "path": "Extra Tools"
+        },
+        {
+          "name": "Ice Cuffs",
+          "help": "Freeze some thieves in place.",
+          "path": "Main Power"
+        },
+        {
+          "name": "Snow Spray",
+          "help": "Catch nearby ground rivals with splash.",
+          "path": "Extra Tools"
+        },
+        {
+          "name": "Brittle Shell",
+          "help": "Help all Rillas hit frozen thieves harder.",
+          "path": "Main Power"
+        },
+        {
+          "name": "Rolling Snowball",
+          "help": "Hit several ground thieves in one line.",
+          "path": "Extra Tools"
+        },
+        {
+          "name": "Hail Pockets",
+          "help": "Give the rolling hit and splash more punch.",
+          "path": "Extra Tools"
+        },
+        {
+          "name": "Glacier Guard",
+          "help": "Freeze groups more often for more team damage.",
+          "path": "Main Power"
+        },
+        {
+          "name": "Cold Front",
+          "help": "A cold field keeps a ground lane slow for longer.",
+          "path": "Extra Tools"
+        }
+      ]
+    },
+    {
+      "name": "Ninja",
+      "address": "defender-ninja",
+      "tag": "Air and disguise catcher",
+      "description": "Ninja throws fast stars at flying thieves and can hit disguised thieves. Later stars reveal hidden targets so friends can join in.",
+      "art": "/assets/images/bananarilla-guide/defender-ninja.webp",
+      "max_art": "/assets/images/bananarilla-guide/max-ninja.webp",
+      "place": "Start where flyers cross the main trail.",
+      "pair": "A cheap Protector catches ground carriers when Ninja is busy with the air.",
+      "note": "Ninja covers many jobs early. It does not give the team Landing Mark or rapidly strip shields.",
+      "counters": [
+        {
+          "name": "Pirate Parrot",
+          "address": "thief-pirate-parrot",
+          "why": "Slow and net the flyer."
+        },
+        {
+          "name": "Chameleon Pretender",
+          "address": "thief-chameleon-pretender",
+          "why": "Hit through its disguise."
+        },
+        {
+          "name": "Mirror Moth",
+          "address": "thief-mirror-moth",
+          "why": "Stars give you a way to hit it while light is reflected."
+        }
+      ],
+      "upgrades": [
+        {
+          "name": "Far Sight",
+          "help": "Cover more of a winding flight path.",
+          "path": "Main Power"
+        },
+        {
+          "name": "Soft Step",
+          "help": "Keep stars coming faster.",
+          "path": "Extra Tools"
+        },
+        {
+          "name": "Twin Stars",
+          "help": "Get two stars and clean up more targets.",
+          "path": "Main Power"
+        },
+        {
+          "name": "Marked Scarf",
+          "help": "Reveal targets so other Rillas can hit them.",
+          "path": "Extra Tools"
+        },
+        {
+          "name": "Wing Catcher",
+          "help": "Slow flyers before they reach the stash.",
+          "path": "Main Power"
+        },
+        {
+          "name": "Thread Line",
+          "help": "Stars can keep going through ground crowds.",
+          "path": "Extra Tools"
+        },
+        {
+          "name": "Cloud Net",
+          "help": "Net a flyer so other shots can reach it.",
+          "path": "Main Power"
+        },
+        {
+          "name": "Pressure Point",
+          "help": "Stop a nonboss briefly while allies catch up.",
+          "path": "Extra Tools"
+        },
+        {
+          "name": "Sky Sentinel",
+          "help": "Four stars make flyers much easier to stop.",
+          "path": "Main Power"
+        },
+        {
+          "name": "Night Guardian",
+          "help": "Add a burst of 20 stars alongside normal throws.",
+          "path": "Extra Tools"
+        }
+      ]
+    },
+    {
+      "name": "Gold",
+      "address": "defender-gold",
+      "tag": "Banker",
+      "description": "Nearby captures pay extra. Saved coins can earn interest, and at 9/10 a gold circle makes other Rillas 20% cheaper to place and upgrade.",
+      "art": "/assets/images/bananarilla-guide/defender-gold.webp",
+      "max_art": "/assets/images/bananarilla-guide/max-gold.webp",
+      "place": "Cover the bend where captures finish, or where you will build a cluster.",
+      "pair": "Build the attackers that can finish catches near Gold. Use another Gold to cover a distant cluster.",
+      "note": "An escaping thief pays no capture bounty. Keep some coins for interest. Gold supplies money more than damage.",
+      "counters": [
+        {
+          "name": "Sneaky Monkey",
+          "address": "thief-sneaky-monkey",
+          "why": "Earn extra when a nearby crew is caught."
+        },
+        {
+          "name": "Boar Bandit",
+          "address": "thief-boar-bandit",
+          "why": "Collect a bigger bounty near Gold."
+        },
+        {
+          "name": "Capybara Caravan",
+          "address": "thief-capybara-caravan",
+          "why": "Pay out only if your team captures it nearby or tags it."
+        }
+      ],
+      "upgrades": [
+        {
+          "name": "Wide Welcome",
+          "help": "Cover more of the trail where captures happen.",
+          "path": "Main Power"
+        },
+        {
+          "name": "Shiny Reward",
+          "help": "Earn more from captures in that circle.",
+          "path": "Main Power"
+        },
+        {
+          "name": "Solid Gold",
+          "help": "Hit harder when Gold helps finish a catch.",
+          "path": "Extra Tools"
+        },
+        {
+          "name": "Banana Bonds",
+          "help": "Unspent coins earn interest each round.",
+          "path": "Main Power"
+        },
+        {
+          "name": "Quick Mint",
+          "help": "Throw faster to land more hits and later marks.",
+          "path": "Extra Tools"
+        },
+        {
+          "name": "Golden Tag",
+          "help": "Mark a thief so its capture pays more.",
+          "path": "Extra Tools"
+        },
+        {
+          "name": "Grove Treasury",
+          "help": "Make the capture and banking rewards bigger.",
+          "path": "Main Power"
+        },
+        {
+          "name": "Lucky Ring",
+          "help": "Gold hits that same marked thief harder.",
+          "path": "Extra Tools"
+        },
+        {
+          "name": "Golden Season",
+          "help": "At 9/10 nearby placements and upgrades cost 20% less.",
+          "path": "Main Power"
+        },
+        {
+          "name": "Sunlit Bounty",
+          "help": "Mark and damage a group to improve its capture payouts.",
+          "path": "Extra Tools"
+        }
+      ]
+    },
+    {
+      "name": "Vine Weaver",
+      "address": "defender-vine-weaver",
+      "tag": "Ground group holder",
+      "description": "Vines grab groups of ground thieves long enough for nearby Rillas to land their shots. The later traps keep working between throws.",
+      "art": "/assets/images/bananarilla-guide/defender-vine-weaver.webp",
+      "max_art": "/assets/images/bananarilla-guide/max-vine-weaver.webp",
+      "place": "Place next to a crowded corner with attackers already covering it.",
+      "pair": "Hold a group for Coconut splash or give a Sun time to build its beam.",
+      "note": "Vine cannot hold flying thieves. Repeated roots and boss stops are limited.",
+      "counters": [
+        {
+          "name": "Raccoon Raider",
+          "address": "thief-raccoon-raider",
+          "why": "Hold a fast ground carrier."
+        },
+        {
+          "name": "Pangolin Porter",
+          "address": "thief-pangolin-porter",
+          "why": "Interrupt the rolling shell."
+        },
+        {
+          "name": "Snake Sneak",
+          "address": "thief-snake-sneak",
+          "why": "Catch a quick ground runner."
+        }
+      ],
+      "upgrades": [
+        {
+          "name": "Long Tendril",
+          "help": "Reach a safer spot near a bend.",
+          "path": "Main Power"
+        },
+        {
+          "name": "Soft Knot",
+          "help": "Hold a thief longer for another shot.",
+          "path": "Main Power"
+        },
+        {
+          "name": "Fast Growing",
+          "help": "Catch more crews before earlier holds wear off.",
+          "path": "Extra Tools"
+        },
+        {
+          "name": "Leaf Marker",
+          "help": "Help other Rillas see a caught thief.",
+          "path": "Extra Tools"
+        },
+        {
+          "name": "Double Loop",
+          "help": "Hold two ground thieves together.",
+          "path": "Main Power"
+        },
+        {
+          "name": "Vine Gate",
+          "help": "A trail trap slows the next group coming through.",
+          "path": "Extra Tools"
+        },
+        {
+          "name": "Bramble Hug",
+          "help": "Damage thieves while holding them.",
+          "path": "Main Power"
+        },
+        {
+          "name": "Seed Network",
+          "help": "Keep more traps ready for larger crews.",
+          "path": "Extra Tools"
+        },
+        {
+          "name": "Ancient Embrace",
+          "help": "Hold a larger group longer for splash attacks.",
+          "path": "Main Power"
+        },
+        {
+          "name": "Jungle Hug",
+          "help": "A bigger hold gives the team time on a busy lane.",
+          "path": "Extra Tools"
+        }
+      ]
+    },
+    {
+      "name": "Lantern Scout",
+      "address": "defender-lantern-scout",
+      "tag": "Spotter and range booster",
+      "description": "Lantern lets the team see thieves that hide. Later, Daybreak Beacon helps friends reach Far and Signal makes nearby visible targets easier to damage.",
+      "art": "/assets/images/bananarilla-guide/defender-lantern-scout.webp",
+      "max_art": "/assets/images/bananarilla-guide/max-lantern-scout.webp",
+      "place": "Put the Lantern near attackers and the patch of trail they fight over.",
+      "pair": "Daybreak gives a 10/10 Sun extra reach. Use a ground attacker on the trail where Lantern surfaces Moles.",
+      "note": "The support circle stays fixed. Extra Lanterns extend coverage across the map.",
+      "counters": [
+        {
+          "name": "Chameleon Pretender",
+          "address": "thief-chameleon-pretender",
+          "why": "Reveal its disguise."
+        },
+        {
+          "name": "Mole Digger",
+          "address": "thief-mole-digger",
+          "why": "Bring it up from underground."
+        },
+        {
+          "name": "Fox Illusionist",
+          "address": "thief-fox-illusionist",
+          "why": "Reveal its fake copy."
+        }
+      ],
+      "upgrades": [
+        {
+          "name": "Tall Lantern",
+          "help": "Let nearby Rillas reach 15% farther.",
+          "path": "Main Power"
+        },
+        {
+          "name": "Lasting Glow",
+          "help": "Keep a thief visible after it leaves the light.",
+          "path": "Main Power"
+        },
+        {
+          "name": "Bright Seed",
+          "help": "Hit harder with light seeds.",
+          "path": "Extra Tools"
+        },
+        {
+          "name": "Honest Shadows",
+          "help": "Bring buried Moles up so attackers can hit them.",
+          "path": "Main Power"
+        },
+        {
+          "name": "Twin Lights",
+          "help": "Fire more often to strengthen ordinary pressure.",
+          "path": "Extra Tools"
+        },
+        {
+          "name": "Glow Patrol",
+          "help": "Send fireflies so light follows a moving thief.",
+          "path": "Extra Tools"
+        },
+        {
+          "name": "Clear Signal",
+          "help": "Signal helps your team hurt lit targets more.",
+          "path": "Main Power"
+        },
+        {
+          "name": "Persistent Friends",
+          "help": "Keep those fireflies working longer and harder.",
+          "path": "Extra Tools"
+        },
+        {
+          "name": "Daybreak Beacon",
+          "help": "Give allies Far reach and strengthen Signal.",
+          "path": "Main Power"
+        },
+        {
+          "name": "Lantern Festival",
+          "help": "Send more automatic light and fireflies into crowds.",
+          "path": "Extra Tools"
+        }
+      ]
+    },
+    {
+      "name": "Boomerang Courier",
+      "address": "defender-boomerang-courier",
+      "tag": "Out-and-back lane hitter",
+      "description": "A boomerang can hit the same thief on the way out and back. Late throws turn toward banana carriers that other shots missed.",
+      "art": "/assets/images/bananarilla-guide/defender-boomerang-courier.webp",
+      "max_art": "/assets/images/bananarilla-guide/max-boomerang-courier.webp",
+      "place": "Give both halves of the throw a length of trail to cross.",
+      "pair": "Use Tide to send ground thieves back into reach of a returning throw.",
+      "note": "Early throws are ground-only. A long straight route makes this Rilla easier to use.",
+      "counters": [
+        {
+          "name": "Raccoon Raider",
+          "address": "thief-raccoon-raider",
+          "why": "Returning throws slow loaded runners."
+        },
+        {
+          "name": "Sneaky Monkey",
+          "address": "thief-sneaky-monkey",
+          "why": "Hit a line twice."
+        },
+        {
+          "name": "Toucan Quartermaster",
+          "address": "thief-toucan-quartermaster",
+          "why": "Air targeting unlocks later."
+        }
+      ],
+      "upgrades": [
+        {
+          "name": "Long Route",
+          "help": "Reach farther out and back.",
+          "path": "Main Power"
+        },
+        {
+          "name": "Quick Dispatch",
+          "help": "Throw sooner to use both directions more often.",
+          "path": "Extra Tools"
+        },
+        {
+          "name": "Heavy Parcel",
+          "help": "Make both sides of the throw hurt more.",
+          "path": "Main Power"
+        },
+        {
+          "name": "Tagged Parcel",
+          "help": "Slow a loaded thief on its way out.",
+          "path": "Extra Tools"
+        },
+        {
+          "name": "Air Mail",
+          "help": "Now cover flyers as well as ground thieves.",
+          "path": "Extra Tools"
+        },
+        {
+          "name": "Return Receipt",
+          "help": "Hit the same thief on both trips.",
+          "path": "Main Power"
+        },
+        {
+          "name": "Wide Envelope",
+          "help": "Catch more of a row on each trip.",
+          "path": "Main Power"
+        },
+        {
+          "name": "Redirect",
+          "help": "Bend the returning throw toward loaded thieves.",
+          "path": "Extra Tools"
+        },
+        {
+          "name": "Express Loop",
+          "help": "Two boomerangs cover a larger group.",
+          "path": "Main Power"
+        },
+        {
+          "name": "Special Delivery",
+          "help": "Add a looping throw for enemies crossing the lane again.",
+          "path": "Extra Tools"
+        }
+      ]
+    },
+    {
+      "name": "Bubble Alchemist",
+      "address": "defender-bubble-alchemist",
+      "tag": "Group catcher",
+      "description": "A bubble stops a thief in place. Upgrades hold groups and let you pick ground or flying threats, buying time where a damage tower would only hit.",
+      "art": "/assets/images/bananarilla-guide/defender-bubble-alchemist.webp",
+      "max_art": "/assets/images/bananarilla-guide/max-bubble-alchemist.webp",
+      "place": "Build near a tight bend or a short flight path you need covered.",
+      "pair": "Let Sun build up a beam or let Coconut splash the group while it is held.",
+      "note": "Bosses resist long holds. Bubbles pay off when they give another Rilla time to land hits.",
+      "counters": [
+        {
+          "name": "Pirate Parrot",
+          "address": "thief-pirate-parrot",
+          "why": "With the air upgrade, hold it in place."
+        },
+        {
+          "name": "Spring Frog",
+          "address": "thief-spring-frog",
+          "why": "Catch it where friends can shoot."
+        },
+        {
+          "name": "Porcupine Packrat",
+          "address": "thief-porcupine-packrat",
+          "why": "Strip a shield with the later pop upgrade."
+        }
+      ],
+      "upgrades": [
+        {
+          "name": "Long Wand",
+          "help": "Place farther from the bend you need to hold.",
+          "path": "Main Power"
+        },
+        {
+          "name": "Strong Soap",
+          "help": "Give teammates more time while the bubble holds.",
+          "path": "Main Power"
+        },
+        {
+          "name": "Sparkle Mix",
+          "help": "Make each pop contribute more damage.",
+          "path": "Extra Tools"
+        },
+        {
+          "name": "Quick Breath",
+          "help": "Blow bubbles sooner to hold more crews.",
+          "path": "Extra Tools"
+        },
+        {
+          "name": "Bubble Bus",
+          "help": "Catch a ground group in one bubble.",
+          "path": "Main Power"
+        },
+        {
+          "name": "Sky Bubbles",
+          "help": "Hold a flyer when you need air control.",
+          "path": "Extra Tools"
+        },
+        {
+          "name": "Foam Cushion",
+          "help": "Slow thieves after they get out of the bubble.",
+          "path": "Main Power"
+        },
+        {
+          "name": "Squeaky Clean",
+          "help": "Strip a shield where the bubble pops.",
+          "path": "Extra Tools"
+        },
+        {
+          "name": "Bubble Parade",
+          "help": "Hold a bigger group and make the pop stronger.",
+          "path": "Main Power"
+        },
+        {
+          "name": "Prism Pop",
+          "help": "Add little bubbles to catch nearby survivors.",
+          "path": "Extra Tools"
+        }
+      ]
+    },
+    {
+      "name": "Hive Keeper",
+      "address": "defender-hive-keeper",
+      "tag": "Slow and steady pressure",
+      "description": "Bees follow thieves as they move, doing steady damage while other Rillas pick new targets. Hive can also speed up nearby attackers.",
+      "art": "/assets/images/bananarilla-guide/defender-hive-keeper.webp",
+      "max_art": "/assets/images/bananarilla-guide/max-hive-keeper.webp",
+      "place": "Place where bees can find several thieves and the hive can reach your attackers.",
+      "pair": "Use Honey patches on busy return trails. Hive can be the attack-speed helper for a second cluster.",
+      "note": "Only the strongest nearby speed boost applies. Bees from one Hive are limited per thief.",
+      "counters": [
+        {
+          "name": "Raccoon Raider",
+          "address": "thief-raccoon-raider",
+          "why": "Following bees slow a runner."
+        },
+        {
+          "name": "Pirate Parrot",
+          "address": "thief-pirate-parrot",
+          "why": "Bees can follow flyers."
+        },
+        {
+          "name": "Blanket Sloth",
+          "address": "thief-blanket-sloth",
+          "why": "Pressure it with ongoing bee damage."
+        }
+      ],
+      "upgrades": [
+        {
+          "name": "Far Flowers",
+          "help": "Send bees from farther back.",
+          "path": "Main Power"
+        },
+        {
+          "name": "Golden Pollen",
+          "help": "Show a followed thief so other Rillas can hit it.",
+          "path": "Extra Tools"
+        },
+        {
+          "name": "Full Hive",
+          "help": "Follow more thieves per launch.",
+          "path": "Main Power"
+        },
+        {
+          "name": "Sweet Landing",
+          "help": "Keep followers on their target for another second.",
+          "path": "Extra Tools"
+        },
+        {
+          "name": "Honey Trail",
+          "help": "A followed thief slows down for your team.",
+          "path": "Main Power"
+        },
+        {
+          "name": "Helpful Hive",
+          "help": "Speed up nearby attackers while bees work.",
+          "path": "Extra Tools"
+        },
+        {
+          "name": "Busy Wings",
+          "help": "Send more and stronger bees to work longer fights.",
+          "path": "Main Power"
+        },
+        {
+          "name": "Sticky Comb",
+          "help": "Leave honey to slow crowded lanes.",
+          "path": "Extra Tools"
+        },
+        {
+          "name": "Royal Swarm",
+          "help": "Cover many moving targets with a larger swarm.",
+          "path": "Main Power"
+        },
+        {
+          "name": "Queen's Favor",
+          "help": "Temporarily speed up a busy group even more.",
+          "path": "Extra Tools"
+        }
+      ]
+    },
+    {
+      "name": "Drum Captain",
+      "address": "defender-drum-captain",
+      "tag": "Attack-speed leader",
+      "description": "Drum makes nearby Rillas shoot faster and eventually reach farther. Its big beat briefly speeds them up even more and clears attack slowdowns.",
+      "art": "/assets/images/bananarilla-guide/defender-drum-captain.webp",
+      "max_art": "/assets/images/bananarilla-guide/max-drum-captain.webp",
+      "place": "Put it inside the group of attackers you want to speed up.",
+      "pair": "Surround a Drum with several Rillas that cover the same useful stretch of trail.",
+      "note": "Use another Drum for a separate group. Speed boosts from Drum, Hive and Chef share a strongest-wins rule.",
+      "counters": [
+        {
+          "name": "Mandrill Drummer",
+          "address": "thief-mandrill-drummer",
+          "why": "Upgraded Drum clears slowed attacks."
+        },
+        {
+          "name": "Capybara Caravan",
+          "address": "thief-capybara-caravan",
+          "why": "Faster allied beams keep pressure on the wagon."
+        },
+        {
+          "name": "Sneaky Monkey",
+          "address": "thief-sneaky-monkey",
+          "why": "Its own pulses help with packed groups."
+        }
+      ],
+      "upgrades": [
+        {
+          "name": "Wide Rhythm",
+          "help": "Reach more attackers around the Drum.",
+          "path": "Main Power"
+        },
+        {
+          "name": "Steady Beat",
+          "help": "Make nearby attackers fire sooner.",
+          "path": "Main Power"
+        },
+        {
+          "name": "Deep Bass",
+          "help": "Make the Drum's own hits stronger.",
+          "path": "Extra Tools"
+        },
+        {
+          "name": "Fast Tempo",
+          "help": "Send its pulses sooner to help against groups.",
+          "path": "Extra Tools"
+        },
+        {
+          "name": "Together Now",
+          "help": "Let nearby attackers reach a longer stretch.",
+          "path": "Main Power"
+        },
+        {
+          "name": "Stumble Beat",
+          "help": "Stop ground thieves briefly on repeated beats.",
+          "path": "Extra Tools"
+        },
+        {
+          "name": "Brave Chorus",
+          "help": "Raise the everyday speed boost again.",
+          "path": "Main Power"
+        },
+        {
+          "name": "Echo Chamber",
+          "help": "Reach and reveal bigger ground groups.",
+          "path": "Extra Tools"
+        },
+        {
+          "name": "Grove Anthem",
+          "help": "A big beat speeds up allies and clears attack slows.",
+          "path": "Main Power"
+        },
+        {
+          "name": "Rolling Thunder",
+          "help": "Occasional beats can catch flying crews too.",
+          "path": "Extra Tools"
+        }
+      ]
+    },
+    {
+      "name": "Kite Ranger",
+      "address": "defender-kite-ranger",
+      "tag": "Long-range flyer specialist",
+      "description": "Kite reaches across gaps to slow and net flyers. Landing Mark helps the whole team hurt the same thief more, even when Lantern Signal is already helping.",
+      "art": "/assets/images/bananarilla-guide/defender-kite-ranger.webp",
+      "max_art": "/assets/images/bananarilla-guide/max-kite-ranger.webp",
+      "place": "Cover a long flight path or a carrier lane behind your main defense.",
+      "pair": "Put one Kite where it can mark targets for Sun or Ninja. Use Carrying most when loaded flyers get through.",
+      "note": "Use Sun for long sustained hits on a slow wagon. Kite earns its slot when range, air control or the mark matters.",
+      "counters": [
+        {
+          "name": "Pirate Parrot",
+          "address": "thief-pirate-parrot",
+          "why": "Slow and net fast flyers."
+        },
+        {
+          "name": "Toucan Quartermaster",
+          "address": "thief-toucan-quartermaster",
+          "why": "Reach a flyer carrying bananas."
+        },
+        {
+          "name": "Porcupine Packrat",
+          "address": "thief-porcupine-packrat",
+          "why": "Late bolts remove shields on contact."
+        }
+      ],
+      "upgrades": [
+        {
+          "name": "High String",
+          "help": "Cover a much longer flight path.",
+          "path": "Main Power"
+        },
+        {
+          "name": "Dense Seed",
+          "help": "Make regular bolts hurt more.",
+          "path": "Extra Tools"
+        },
+        {
+          "name": "Wing Clip",
+          "help": "Slow a flyer so the next bolt has time.",
+          "path": "Main Power"
+        },
+        {
+          "name": "Patient Aim",
+          "help": "Keep shooting from a longer stretch away.",
+          "path": "Extra Tools"
+        },
+        {
+          "name": "Sky Net",
+          "help": "Net flyers on repeated shots.",
+          "path": "Main Power"
+        },
+        {
+          "name": "Hull Punch",
+          "help": "Pierce armor and strip a shield on contact.",
+          "path": "Extra Tools"
+        },
+        {
+          "name": "Twin Kites",
+          "help": "Twin bolts cover two targets when possible.",
+          "path": "Main Power"
+        },
+        {
+          "name": "Marked Landing",
+          "help": "Mark the whole team's target for extra damage.",
+          "path": "Extra Tools"
+        },
+        {
+          "name": "Cloud Admiral",
+          "help": "Stronger flyer hits and more frequent nets.",
+          "path": "Main Power"
+        },
+        {
+          "name": "Horizon Shot",
+          "help": "Keep twin bolts and hit much harder with each.",
+          "path": "Extra Tools"
+        }
+      ]
+    },
+    {
+      "name": "Tide Caller",
+      "address": "defender-tide-caller",
+      "tag": "Push thieves back",
+      "description": "Tide pushes ground thieves away from their goal. A loaded thief gets sent away from the exit and back toward your attackers. Puddles also slow many thieves.",
+      "art": "/assets/images/bananarilla-guide/defender-tide-caller.webp",
+      "max_art": "/assets/images/bananarilla-guide/max-tide-caller.webp",
+      "place": "Near the exit or at a bend where the pushed thief stays in range.",
+      "pair": "Pair Tide with Sun for extra beam time or Ninja for air coverage. Use water where the map permits it.",
+      "note": "Pushes have a shared limit. Snake ignores puddles and Otter has a special Tide exception on some older rules.",
+      "counters": [
+        {
+          "name": "Boar Bandit",
+          "address": "thief-boar-bandit",
+          "why": "Push a heavy ground carrier back."
+        },
+        {
+          "name": "Raccoon Raider",
+          "address": "thief-raccoon-raider",
+          "why": "Give attackers another chance at a runner."
+        },
+        {
+          "name": "Capybara Caravan",
+          "address": "thief-capybara-caravan",
+          "why": "Push a loaded wagon back through coverage."
+        }
+      ],
+      "upgrades": [
+        {
+          "name": "Long Surf",
+          "help": "Push from farther away.",
+          "path": "Main Power"
+        },
+        {
+          "name": "Wide Crest",
+          "help": "Move a bigger group back at once.",
+          "path": "Main Power"
+        },
+        {
+          "name": "Bright Droplet",
+          "help": "Replace softer hits with stronger waves.",
+          "path": "Extra Tools"
+        },
+        {
+          "name": "Quick Splash",
+          "help": "Send the pushing wave more often.",
+          "path": "Extra Tools"
+        },
+        {
+          "name": "Undertow",
+          "help": "Give pushed thieves farther to walk again.",
+          "path": "Main Power"
+        },
+        {
+          "name": "Rain Maker",
+          "help": "Keep waves and add pearls that can hit flyers.",
+          "path": "Extra Tools"
+        },
+        {
+          "name": "Tidal Pool",
+          "help": "Leave a puddle that slows following crews.",
+          "path": "Main Power"
+        },
+        {
+          "name": "Clean Water",
+          "help": "Pearls strip a shield before doing damage.",
+          "path": "Extra Tools"
+        },
+        {
+          "name": "Great River",
+          "help": "A large wave buys time against a packed route.",
+          "path": "Main Power"
+        },
+        {
+          "name": "Monsoon Pearls",
+          "help": "More strong pearls cover stragglers and flyers.",
+          "path": "Extra Tools"
+        }
+      ]
+    },
+    {
+      "name": "Mushroom Sage",
+      "address": "defender-mushroom-sage",
+      "tag": "Damage patch and team mark",
+      "description": "Spore gardens spread damage and slow ground crowds in one area. Scent makes affected thieves easier for all your Rillas to hurt.",
+      "art": "/assets/images/bananarilla-guide/defender-mushroom-sage.webp",
+      "max_art": "/assets/images/bananarilla-guide/max-mushroom-sage.webp",
+      "place": "Use a crowded bend or permitted fungus near a main fight.",
+      "pair": "Overlap a Lantern's Signal with Mushroom's Scent and let an attacker use both bonuses.",
+      "note": "One Mushroom's overlapping gardens deal damage once per tick. You need the air upgrade to stick spores on flyers.",
+      "counters": [
+        {
+          "name": "Sneaky Monkey",
+          "address": "thief-sneaky-monkey",
+          "why": "Catch groups in a patch."
+        },
+        {
+          "name": "Blanket Sloth",
+          "address": "thief-blanket-sloth",
+          "why": "Use steady damage on a slow target."
+        },
+        {
+          "name": "Capybara Caravan",
+          "address": "thief-capybara-caravan",
+          "why": "Scent helps the team's damage against a wagon in a patch."
+        }
+      ],
+      "upgrades": [
+        {
+          "name": "Big Cap",
+          "help": "Catch thieves spread wider around your spore patch.",
+          "path": "Main Power"
+        },
+        {
+          "name": "Glow Dust",
+          "help": "Show hidden thieves while they cross your field.",
+          "path": "Extra Tools"
+        },
+        {
+          "name": "Rich Soil",
+          "help": "Keep a patch working and hold more of them.",
+          "path": "Main Power"
+        },
+        {
+          "name": "Far Scatter",
+          "help": "Place patches farther down the trail.",
+          "path": "Extra Tools"
+        },
+        {
+          "name": "Sleepy Spores",
+          "help": "Slow thieves who stand in the spores.",
+          "path": "Main Power"
+        },
+        {
+          "name": "Airborne Pollen",
+          "help": "Stick spores to flyers that ground fields miss.",
+          "path": "Extra Tools"
+        },
+        {
+          "name": "Mushroom Ring",
+          "help": "Keep more patches on the trail longer.",
+          "path": "Main Power"
+        },
+        {
+          "name": "Scent Marker",
+          "help": "Scent helps the whole team hit coated thieves.",
+          "path": "Extra Tools"
+        },
+        {
+          "name": "Forest Floor",
+          "help": "Make the patch hurt larger groups more.",
+          "path": "Main Power"
+        },
+        {
+          "name": "Moon Garden",
+          "help": "Grow three gardens to cover a much wider fight.",
+          "path": "Extra Tools"
+        }
+      ]
+    },
+    {
+      "name": "Magnet Mechanic",
+      "address": "defender-magnet-mechanic",
+      "tag": "Shield remover",
+      "description": "Magnet takes shields off so the next Rillas can damage the thief. Its magnetic shot also breaks armor, even if you add the powerful seed rail later.",
+      "art": "/assets/images/bananarilla-guide/defender-magnet-mechanic.webp",
+      "max_art": "/assets/images/bananarilla-guide/max-magnet-mechanic.webp",
+      "place": "Ahead of your main damage cluster.",
+      "pair": "Let Sun or Coconut hit after Magnet removes the protection.",
+      "note": "A late wagon has much more health than shield. Magnet supports the kill, and sustained damage still matters.",
+      "counters": [
+        {
+          "name": "Porcupine Packrat",
+          "address": "thief-porcupine-packrat",
+          "why": "Strip charges on contact."
+        },
+        {
+          "name": "Pangolin Porter",
+          "address": "thief-pangolin-porter",
+          "why": "Break rolling armor."
+        },
+        {
+          "name": "Capybara Caravan",
+          "address": "thief-capybara-caravan",
+          "why": "Strip the bell's wagon shield."
+        }
+      ],
+      "upgrades": [
+        {
+          "name": "Strong Coil",
+          "help": "Land a stronger magnet hit against armor.",
+          "path": "Main Power"
+        },
+        {
+          "name": "Long Cable",
+          "help": "Reach shielded thieves sooner.",
+          "path": "Main Power"
+        },
+        {
+          "name": "Fast Winder",
+          "help": "Use the magnet more often against fresh shields.",
+          "path": "Extra Tools"
+        },
+        {
+          "name": "Heavy Puck",
+          "help": "Strengthen puck hits while stripping defenses.",
+          "path": "Extra Tools"
+        },
+        {
+          "name": "Shield Unclip",
+          "help": "Remove a shield as the magnet hits.",
+          "path": "Main Power"
+        },
+        {
+          "name": "Seed Rail",
+          "help": "Add piercing seeds and keep the magnet.",
+          "path": "Extra Tools"
+        },
+        {
+          "name": "Chain Magnet",
+          "help": "Jump to several protected thieves in one throw.",
+          "path": "Main Power"
+        },
+        {
+          "name": "Straight Line",
+          "help": "Reach more thieves in a line with those seeds.",
+          "path": "Extra Tools"
+        },
+        {
+          "name": "Great Unclipping",
+          "help": "Unclip nearby defenses for the whole team.",
+          "path": "Main Power"
+        },
+        {
+          "name": "Orchard Accelerator",
+          "help": "Strengthen the seeds while keeping shield removal.",
+          "path": "Extra Tools"
+        }
+      ]
+    },
+    {
+      "name": "Sun Prism",
+      "address": "defender-sun-prism",
+      "tag": "Held beam for big targets",
+      "description": "Sun's beam gets stronger over three seconds on one thief. Its bolts help with crowds, but the strongest beam needs a long view of the same target.",
+      "art": "/assets/images/bananarilla-guide/defender-sun-prism.webp",
+      "max_art": "/assets/images/bananarilla-guide/max-sun-prism.webp",
+      "place": "Use bends or overlapping stretches to keep the wagon in range longer.",
+      "pair": "A Daybreak Lantern gives a 10/10 Sun reach 20% beyond Far. Drum raises beam damage through attack speed.",
+      "note": "Short lanes and frequent target changes waste the beam ramp. Mix in control to buy time.",
+      "counters": [
+        {
+          "name": "Capybara Caravan",
+          "address": "thief-capybara-caravan",
+          "why": "Set Strongest and hold the beam on the wagon."
+        },
+        {
+          "name": "Mirror Moth",
+          "address": "thief-mirror-moth",
+          "why": "Truth Spectrum suppresses light reflection."
+        },
+        {
+          "name": "Boar Bandit",
+          "address": "thief-boar-bandit",
+          "why": "Long contact wears down a heavy ground thief."
+        }
+      ],
+      "upgrades": [
+        {
+          "name": "Clear Lens",
+          "help": "Reach both sides of a useful bend.",
+          "path": "Main Power"
+        },
+        {
+          "name": "Wide Prism",
+          "help": "Catch a nearby second target with a bolt.",
+          "path": "Extra Tools"
+        },
+        {
+          "name": "Warm Focus",
+          "help": "Make each bolt hit harder.",
+          "path": "Main Power"
+        },
+        {
+          "name": "Quick Glimmer",
+          "help": "Fire faster and make the beam stronger too.",
+          "path": "Extra Tools"
+        },
+        {
+          "name": "Held Beam",
+          "help": "Keep a beam on a thief while the bolts fly.",
+          "path": "Main Power"
+        },
+        {
+          "name": "Three Colors",
+          "help": "Spread three bolts across a group.",
+          "path": "Extra Tools"
+        },
+        {
+          "name": "Solar Focus",
+          "help": "The longer a beam holds, the harder it hits.",
+          "path": "Main Power"
+        },
+        {
+          "name": "Truth Spectrum",
+          "help": "Reveal thieves and stop light reflection.",
+          "path": "Extra Tools"
+        },
+        {
+          "name": "Daystar",
+          "help": "A held beam grows especially strong on big targets.",
+          "path": "Main Power"
+        },
+        {
+          "name": "Rainbow Canopy",
+          "help": "Fire five bolts. A Daybreak Lantern adds 20% beyond Far.",
+          "path": "Extra Tools"
+        }
+      ]
+    },
+    {
+      "name": "Dream Shepherd",
+      "address": "defender-dream-shepherd",
+      "tag": "Stop a special move",
+      "description": "Dream can interrupt an enemy's trick as it winds up. Its sleep also gives the team time to work, and friendly hits keep sleepers asleep under current rules.",
+      "art": "/assets/images/bananarilla-guide/defender-dream-shepherd.webp",
+      "max_art": "/assets/images/bananarilla-guide/max-dream-shepherd.webp",
+      "place": "Place near the trouble spot where the special happens.",
+      "pair": "Pair Dream with Sun or Rock so the team can use the time Dream buys.",
+      "note": "Bosses sleep for less time. Use Magnet if a shield has already formed.",
+      "counters": [
+        {
+          "name": "Capybara Caravan",
+          "address": "thief-capybara-caravan",
+          "why": "Interrupt the wagon bell."
+        },
+        {
+          "name": "Mandrill Drummer",
+          "address": "thief-mandrill-drummer",
+          "why": "Stop the speed-resisting drum wind-up."
+        },
+        {
+          "name": "Crab Safecracker",
+          "address": "thief-crab-safecracker",
+          "why": "Help interrupt its preparation."
+        }
+      ],
+      "upgrades": [
+        {
+          "name": "Soft Voice",
+          "help": "Reach the spot where a special move happens.",
+          "path": "Main Power"
+        },
+        {
+          "name": "Long Yawn",
+          "help": "Give the team more time while a thief sleeps.",
+          "path": "Main Power"
+        },
+        {
+          "name": "Bright Mote",
+          "help": "The dream hit can soften a thief on its own.",
+          "path": "Extra Tools"
+        },
+        {
+          "name": "Quick Story",
+          "help": "Send more dreams to an approaching group.",
+          "path": "Extra Tools"
+        },
+        {
+          "name": "Shared Pillow",
+          "help": "Put a group to sleep instead of one thief.",
+          "path": "Main Power"
+        },
+        {
+          "name": "Hush Trick",
+          "help": "Interrupt a special move like the wagon's bell.",
+          "path": "Extra Tools"
+        },
+        {
+          "name": "Dream Blanket",
+          "help": "Add more sleep time so friends can land more hits.",
+          "path": "Main Power"
+        },
+        {
+          "name": "Clear Head",
+          "help": "Remove active speed and shield-building boosts.",
+          "path": "Extra Tools"
+        },
+        {
+          "name": "Quiet Night",
+          "help": "Quiet Night holds a large crowd for extra time.",
+          "path": "Main Power"
+        },
+        {
+          "name": "Morning Bell",
+          "help": "Silence special moves in a group for a short time.",
+          "path": "Extra Tools"
+        }
+      ]
+    },
+    {
+      "name": "Orchard Chef",
+      "address": "defender-orchard-chef",
+      "tag": "Slow a crowd and feed the team",
+      "description": "Chef throws sticky jam that slows groups. The Extra tools path also helps allies attack faster and gives a limited shopping coupon between rounds.",
+      "art": "/assets/images/bananarilla-guide/defender-orchard-chef.webp",
+      "max_art": "/assets/images/bananarilla-guide/max-orchard-chef.webp",
+      "place": "Aim jam at a bend, with your damage Rillas beside Chef.",
+      "pair": "Pair with Sun for a longer beam window. Gold's 20% circle takes priority where the two discounts overlap.",
+      "note": "Drum and Hive speed boosts share the same strongest-wins rule. Chef can still help with jam.",
+      "counters": [
+        {
+          "name": "Raccoon Raider",
+          "address": "thief-raccoon-raider",
+          "why": "Thick jam slows a loaded runner."
+        },
+        {
+          "name": "Snake Sneak",
+          "address": "thief-snake-sneak",
+          "why": "Jam helps slow a fast ground thief."
+        },
+        {
+          "name": "Capybara Caravan",
+          "address": "thief-capybara-caravan",
+          "why": "Jam can extend the time an attacker sees the wagon."
+        }
+      ],
+      "upgrades": [
+        {
+          "name": "Big Spoon",
+          "help": "Splash jam across a wider crew.",
+          "path": "Main Power"
+        },
+        {
+          "name": "Quick Stir",
+          "help": "Throw jam more often to catch more crews.",
+          "path": "Extra Tools"
+        },
+        {
+          "name": "Thick Jam",
+          "help": "Keep thieves moving slower for the team's shots.",
+          "path": "Main Power"
+        },
+        {
+          "name": "Lunch Break",
+          "help": "Your next local buy between rounds costs less.",
+          "path": "Extra Tools"
+        },
+        {
+          "name": "Caramel Coat",
+          "help": "Turn off boosts like a runner's dash.",
+          "path": "Main Power"
+        },
+        {
+          "name": "Energy Bites",
+          "help": "Help nearby attackers fire sooner.",
+          "path": "Extra Tools"
+        },
+        {
+          "name": "Hot Batch",
+          "help": "Make those wide jam hits stronger.",
+          "path": "Main Power"
+        },
+        {
+          "name": "Full Basket",
+          "help": "Improve the coupon and recharge allies' powers faster.",
+          "path": "Extra Tools"
+        },
+        {
+          "name": "Marmalade Meadow",
+          "help": "Leave a sticky, slower patch on a crowded trail.",
+          "path": "Main Power"
+        },
+        {
+          "name": "Feast of Friends",
+          "help": "Give higher speed to allies in a busy fight.",
+          "path": "Extra Tools"
+        }
+      ]
+    },
+    {
+      "name": "Darrilla, Stormheart",
+      "address": "defender-darrilla-stormheart",
+      "tag": "One hero and one big storm",
+      "description": "Darrilla starts with the reach of a fully upgraded Kite. His lightning jumps between thieves and strikes carriers harder. At 10/10, one tap starts a storm that hits thieves across the field.",
+      "art": "/assets/images/bananarilla-guide/defender-darrilla-stormheart.webp",
+      "max_art": "/assets/images/bananarilla-guide/max-darrilla-stormheart.webp",
+      "place": "Near your main team so Warm Spark boosts nearby Rillas.",
+      "pair": "Tap POWER when many thieves are on the field. Closer carriers can also lose some of their bananas.",
+      "note": "The storm takes 90 seconds to recharge. Shields can block a strike, and capturing the carrier returns whatever bananas remain.",
+      "counters": [
+        {
+          "name": "Capybara Caravan",
+          "address": "thief-capybara-caravan",
+          "why": "The storm takes a slice of a wagon's health each pulse."
+        },
+        {
+          "name": "Toucan Quartermaster",
+          "address": "thief-toucan-quartermaster",
+          "why": "Lightning reaches airborne carriers."
+        },
+        {
+          "name": "Boar Bandit",
+          "address": "thief-boar-bandit",
+          "why": "Late normal lightning cuts through armor."
+        }
+      ],
+      "upgrades": [
+        {
+          "name": "Thunder Reach",
+          "help": "Extend normal lightning reach from 4.4 to 5.2 tiles.",
+          "path": "Main Power"
+        },
+        {
+          "name": "Warm Spark",
+          "help": "Nearby allies hit harder with Warm Spark.",
+          "path": "Extra Tools"
+        },
+        {
+          "name": "Charged Heart",
+          "help": "Hit the first thief and later jumps harder.",
+          "path": "Main Power"
+        },
+        {
+          "name": "Safe Return",
+          "help": "Hit loaded thieves harder on their way out.",
+          "path": "Extra Tools"
+        },
+        {
+          "name": "Living Lightning",
+          "help": "Let one bolt reach a larger pack.",
+          "path": "Main Power"
+        },
+        {
+          "name": "Thunder Shelter",
+          "help": "Clear attack slows and reveal nearby hidden thieves.",
+          "path": "Extra Tools"
+        },
+        {
+          "name": "Tempest Crown",
+          "help": "Break through armor with stronger lightning.",
+          "path": "Main Power"
+        },
+        {
+          "name": "Promise Keeper",
+          "help": "Rescue a banana on every fifth qualifying primary hit.",
+          "path": "Extra Tools"
+        },
+        {
+          "name": "Darrilla Ascendant",
+          "help": "Raise normal lightning to 55 on impact and 27 per jump.",
+          "path": "Main Power"
+        },
+        {
+          "name": "Heart of the Jungle",
+          "help": "Unlock five seconds of fieldwide lightning with POWER.",
+          "path": "Extra Tools"
+        }
+      ]
+    }
+  ],
+  "teams": [
+    {
+      "name": "Build around the route",
+      "address": "build-around-the-route",
+      "description": "Decide where the catch happens before buying a tower.",
+      "members": [
+        "defender-protector",
+        "defender-ninja",
+        "defender-sun-prism"
+      ],
+      "steps": [
+        {
+          "name": "Open with coverage",
+          "help": "Use Protector on a ground return and Ninja where flyers cross. Give each busy route at least one catcher before making your strongest bend stronger."
+        },
+        {
+          "name": "Use the target buttons",
+          "help": "Near bananas protects the stash. Near exit catches whoever is closest to getting away. Carrying most chooses the largest load. Strongest focuses a high-health thief."
+        },
+        {
+          "name": "Cover the way back",
+          "help": "A thief that reaches the stash still has to walk home. Towers on a bend often see both trips, so the same coins buy more time on target."
+        },
+        {
+          "name": "Example field",
+          "help": "Start with Protector and Ninja in separate spots. Add a Sun where it can watch a long bend. Keep one defender on Near exit for fast leaks."
+        }
+      ]
+    },
+    {
+      "name": "Make other Rillas hit harder",
+      "address": "make-other-rillas-hit-harder",
+      "description": "Put a damage dealer and a helper where they can reach the same fight.",
+      "members": [
+        "defender-lantern-scout",
+        "defender-kite-ranger",
+        "defender-mushroom-sage"
+      ],
+      "steps": [
+        {
+          "name": "See the target first",
+          "help": "Lantern reveals hidden thieves, and Honest Shadows brings up Moles. Other defenders can help as soon as they can see the target."
+        },
+        {
+          "name": "Layer different marks",
+          "help": "Different marks make each other stronger. A 20-damage hit becomes 23 with Kite’s Landing Mark, then about 30 with Ice’s Brittle too. Use the strongest copy of each kind of mark."
+        },
+        {
+          "name": "Add damage where it counts",
+          "help": "Daybreak helps a full Sun shoot farther. Warm Spark helps nearby Rillas hit harder. Select your attacker and check Supported by to see which friends can help from where they stand."
+        },
+        {
+          "name": "Example field",
+          "help": "Use Lantern plus Kite against covered air and ground lanes. Add Mushroom beside the busiest corner so more of your shots hit marked thieves."
+        }
+      ]
+    },
+    {
+      "name": "Buy more time to attack",
+      "address": "buy-more-time-to-attack",
+      "description": "The right kind of control can give every nearby attacker an extra hit.",
+      "members": [
+        "defender-bubble-alchemist",
+        "defender-tide-caller",
+        "defender-dream-shepherd"
+      ],
+      "steps": [
+        {
+          "name": "Hold the busy lane",
+          "help": "Bubble holds a group in a small area and later controls flyers. Ice freezes and then makes those targets easier to hurt. Vine holds or traps ground thieves."
+        },
+        {
+          "name": "Push loaded thieves back",
+          "help": "Tide sends a loaded ground thief away from the exit so it has to walk through fire again. Pushes have a shared limit, so place at a useful bend."
+        },
+        {
+          "name": "Stop the enemy's special",
+          "help": "Dream can interrupt a bell, drum or shield wind-up. Magnet helps once a shield exists. Chef can cancel some active boosts and slow a crowd with jam."
+        },
+        {
+          "name": "Example field",
+          "help": "Put Tide on a dangerous return route and Sun over the stretch it pushes thieves back through. Cover a separate air route with Kite or upgraded Bubble."
+        }
+      ]
+    },
+    {
+      "name": "Spend for a stronger field",
+      "address": "spend-for-a-stronger-field",
+      "description": "Spend coins where they increase catches or help the next useful purchase.",
+      "members": [
+        "defender-gold",
+        "defender-drum-captain",
+        "defender-orchard-chef"
+      ],
+      "steps": [
+        {
+          "name": "Start with useful damage",
+          "help": "Build the Rillas you need to survive the next crew. Gold's capture aura only earns money where your team finishes the catch, so give Gold a job and a good spot."
+        },
+        {
+          "name": "Use Gold's circle later",
+          "help": "At 9/10, buy or upgrade other Rillas inside its support circle for 20% less. More Golds can cover separate clusters. Put a banker near the field you plan to build up."
+        },
+        {
+          "name": "Grow the attack cluster",
+          "help": "Drum, Chef and Hive help attacks come faster, with the strongest current speed boost applying. Chef also brings jam and a limited coupon. Put support where it reaches several busy fighters."
+        },
+        {
+          "name": "Example field",
+          "help": "Let the first cluster pay for itself. When you have enough coverage, grow a second attack group and put its Gold or speed booster near the most useful placements."
+        }
+      ]
+    },
+    {
+      "name": "Stop the Freeplay wagon",
+      "address": "stop-the-freeplay-wagon",
+      "description": "Keep damage on the same wagon for as much of its path as possible.",
+      "members": [
+        "defender-sun-prism",
+        "defender-drum-captain",
+        "defender-orchard-chef"
+      ],
+      "steps": [
+        {
+          "name": "Leave a catcher on Strongest",
+          "help": "Long beams gain damage after three seconds. Use Suns over long bends and the return lane. Add more Suns when they cover new time on the wagon, especially on a second route."
+        },
+        {
+          "name": "Give the Suns more time",
+          "help": "Drum speeds up their attacks and raises beam damage. Chef's jam or Tide's return push buys more time. Spread the team if a second wagon follows soon after the first."
+        },
+        {
+          "name": "Catch bell and cargo",
+          "help": "Dream can interrupt a bell, Magnet can strip a formed shield, and Darrilla's fieldwide storm can weaken a packed wave. Capture returns everything the wagon still carries."
+        },
+        {
+          "name": "Example field",
+          "help": "Use Sun plus Drum and Chef as a main cluster. Add Dream or Magnet at the bend where the bell matters. Keep enough ordinary and air coverage to catch the rest of the wave."
+        }
+      ]
+    },
+    {
+      "name": "Try a different lineup",
+      "address": "try-a-different-lineup",
+      "description": "Restricted teams can make useful challenges, and each rule changes what you have to solve.",
+      "members": [
+        "defender-ninja",
+        "defender-tide-caller",
+        "defender-kite-ranger"
+      ],
+      "steps": [
+        {
+          "name": "Ninja and Tide challenge",
+          "help": "Ninja handles flyers and late reveals. Tide pushes loaded ground thieves away from the exit and later strips shields with pearls. Spend early on coverage across every route."
+        },
+        {
+          "name": "No-Sun challenge",
+          "help": "Use Kite and Ninja for air, Rock or Magnet to break armor, and Coconut or Boomerang to hit ground crowds. Add a control Rilla at the bend where your damage is strongest."
+        },
+        {
+          "name": "Teach one skill at a time",
+          "help": "Try Strongest only on heavy attackers. On your next run, move a catcher to Near exit and see if losses fall. For a harder test, try one less helper and notice which thieves get through."
+        },
+        {
+          "name": "Measure the run",
+          "help": "Try the team in Sandbox first. Use the same map and difficulty for two tries. Compare bananas lost and which thieves escaped. These are challenge ideas rather than tested win guarantees."
+        }
+      ]
+    }
+  ],
+  "thieves": [
+    {
+      "name": "Sneaky Monkey",
+      "address": "thief-sneaky-monkey",
+      "tag": "The starter runner",
+      "description": "Runs for the stash and takes one banana. Big crews matter because many little escapes add up.",
+      "art": "/assets/images/bananarilla-guide/thief-sneaky-monkey.webp",
+      "counters": [
+        {
+          "name": "Protector",
+          "address": "defender-protector",
+          "why": "Cheap darts catch the first few runners."
+        },
+        {
+          "name": "Coconut Cannon",
+          "address": "defender-coconut-cannon",
+          "why": "One splash can hit several monkeys."
+        },
+        {
+          "name": "Ice",
+          "address": "defender-ice",
+          "why": "Slow a crowd while other Rillas shoot."
+        }
+      ],
+      "place": "Open with Protector on a bend. When a crew grows, add Coconut coverage before buying more single-target damage.",
+      "note": "The loaded runner turns around at the stash. Cover that return as well as the approach."
+    },
+    {
+      "name": "Raccoon Raider",
+      "address": "thief-raccoon-raider",
+      "tag": "The fast getaway",
+      "description": "A red-scarf thief dashes away with one banana. It may look under control until it turns around.",
+      "art": "/assets/images/bananarilla-guide/thief-raccoon-raider.webp",
+      "counters": [
+        {
+          "name": "Protector",
+          "address": "defender-protector",
+          "why": "Sticky Dart slows it on the return."
+        },
+        {
+          "name": "Vine Weaver",
+          "address": "defender-vine-weaver",
+          "why": "Grab it in a busy bend."
+        },
+        {
+          "name": "Orchard Chef",
+          "address": "defender-orchard-chef",
+          "why": "Jam slows it and can cancel its dash."
+        }
+      ],
+      "place": "Set a catcher to Near exit and place it where the return path stays in range.",
+      "note": "A one-banana load must be captured under Adventure's half-load rule."
+    },
+    {
+      "name": "Boar Bandit",
+      "address": "thief-boar-bandit",
+      "tag": "The armored carrier",
+      "description": "Armor takes the sting out of many ordinary hits. The boar carries three bananas, so a leak hurts more.",
+      "art": "/assets/images/bananarilla-guide/thief-boar-bandit.webp",
+      "counters": [
+        {
+          "name": "Rock",
+          "address": "defender-rock",
+          "why": "Armor Cracker makes the rest of the team hit better."
+        },
+        {
+          "name": "Coconut Cannon",
+          "address": "defender-coconut-cannon",
+          "why": "Shell Splitter breaks armor in a splash."
+        },
+        {
+          "name": "Magnet Mechanic",
+          "address": "defender-magnet-mechanic",
+          "why": "Magnet breaks armor so a finisher can hit."
+        }
+      ],
+      "place": "Put armor break first along the shared path, then cover the same space with damage.",
+      "note": "A big hit helps, but break armor before leaning on a group of little hits."
+    },
+    {
+      "name": "Snake Sneak",
+      "address": "thief-snake-sneak",
+      "tag": "A slippery runner",
+      "description": "Snake moves quickly and ignores puddle slows. It can slip through a gap while a team is busy with a tougher thief.",
+      "art": "/assets/images/bananarilla-guide/thief-snake-sneak.webp",
+      "counters": [
+        {
+          "name": "Ice",
+          "address": "defender-ice",
+          "why": "Ordinary chill slows the runner."
+        },
+        {
+          "name": "Vine Weaver",
+          "address": "defender-vine-weaver",
+          "why": "Vines interrupt its sprint."
+        },
+        {
+          "name": "Orchard Chef",
+          "address": "defender-orchard-chef",
+          "why": "Jam provides a different kind of slow."
+        }
+      ],
+      "place": "Put a quick catcher at the exit bend and give it help that works beyond puddles.",
+      "note": "A puddle alone does little against this thief. The rest of Tide's tools can still matter."
+    },
+    {
+      "name": "Pirate Parrot",
+      "address": "thief-pirate-parrot",
+      "tag": "A fast flyer",
+      "description": "Parrot travels above ground-only attacks and carries two bananas. It is dangerous when your team aims entirely at the ground.",
+      "art": "/assets/images/bananarilla-guide/thief-pirate-parrot.webp",
+      "counters": [
+        {
+          "name": "Ninja",
+          "address": "defender-ninja",
+          "why": "Fast stars, air slows and repeated nets."
+        },
+        {
+          "name": "Kite Ranger",
+          "address": "defender-kite-ranger",
+          "why": "Long-range bolts slow or net the flyer."
+        },
+        {
+          "name": "Bubble Alchemist",
+          "address": "defender-bubble-alchemist",
+          "why": "Glider bubbles hold it in place."
+        }
+      ],
+      "place": "Cover the air lane early and give one catcher Near exit for loaded birds.",
+      "note": "Nets and holds buy time for shots. Ground-only vines cannot reach it."
+    },
+    {
+      "name": "King Raccoon",
+      "address": "thief-king-raccoon",
+      "tag": "The banner boss",
+      "description": "King Raccoon waves a flag that speeds up nearby thieves. It also carries a bigger load than ordinary Raccoons.",
+      "art": "/assets/images/bananarilla-guide/thief-king-raccoon.webp",
+      "counters": [
+        {
+          "name": "Dream Shepherd",
+          "address": "defender-dream-shepherd",
+          "why": "Interrupt the banner while it winds up."
+        },
+        {
+          "name": "Sun Prism",
+          "address": "defender-sun-prism",
+          "why": "Hold a beam on the big target."
+        },
+        {
+          "name": "Orchard Chef",
+          "address": "defender-orchard-chef",
+          "why": "Jam upgrades can cancel speed boosts."
+        }
+      ],
+      "place": "Put Strongest on one high-damage attacker. Keep a second attacker on Near exit to catch the followers.",
+      "note": "Boss stops are shorter. Plan on sustained damage and cover the whole escape stretch."
+    },
+    {
+      "name": "Pangolin Porter",
+      "address": "thief-pangolin-porter",
+      "tag": "The rolling shell",
+      "description": "Pangolin rolls for part of its cycle. Rolling armor is hard to hit through until it wears off or you interrupt it.",
+      "art": "/assets/images/bananarilla-guide/thief-pangolin-porter.webp",
+      "counters": [
+        {
+          "name": "Rock",
+          "address": "defender-rock",
+          "why": "Rock cracks rolling armor."
+        },
+        {
+          "name": "Vine Weaver",
+          "address": "defender-vine-weaver",
+          "why": "Roots can stop a roll."
+        },
+        {
+          "name": "Magnet Mechanic",
+          "address": "defender-magnet-mechanic",
+          "why": "Magnet breaks the shell for nearby allies."
+        }
+      ],
+      "place": "Pair a breaker and a heavy attacker near a straight or crowded ground lane.",
+      "note": "Armor returns later. Put the breaker where it can work again on the return."
+    },
+    {
+      "name": "Chameleon Pretender",
+      "address": "thief-chameleon-pretender",
+      "tag": "The hidden chameleon",
+      "description": "The disguise keeps many Rillas from picking this thief. A few spotters can turn the whole team back on.",
+      "art": "/assets/images/bananarilla-guide/thief-chameleon-pretender.webp",
+      "counters": [
+        {
+          "name": "Lantern Scout",
+          "address": "defender-lantern-scout",
+          "why": "Lantern makes it visible to everyone nearby."
+        },
+        {
+          "name": "Ninja",
+          "address": "defender-ninja",
+          "why": "Ninja can attack a disguised thief and reveal it later."
+        },
+        {
+          "name": "Mushroom Sage",
+          "address": "defender-mushroom-sage",
+          "why": "Late glowing spores reveal ground thieves in their patch."
+        }
+      ],
+      "place": "Build your spotter where several Rillas can hit once the disguise is gone.",
+      "note": "A tower that never sees the thief cannot help just because its damage is high."
+    },
+    {
+      "name": "Mole Digger",
+      "address": "thief-mole-digger",
+      "tag": "The burrowing mole",
+      "description": "Mole spends part of its trip under the trail. Hidden underground, it can pass through ordinary fire.",
+      "art": "/assets/images/bananarilla-guide/thief-mole-digger.webp",
+      "counters": [
+        {
+          "name": "Lantern Scout",
+          "address": "defender-lantern-scout",
+          "why": "Honest Shadows can bring it up."
+        },
+        {
+          "name": "Rock",
+          "address": "defender-rock",
+          "why": "Rock ripples hit even underground."
+        },
+        {
+          "name": "Mushroom Sage",
+          "address": "defender-mushroom-sage",
+          "why": "Spore damage is best once it is brought to the surface."
+        }
+      ],
+      "place": "Use Rock if Moles are already leaking. Add Lantern to help your other shooters join in.",
+      "note": "Revealing a disguise and bringing a Mole up are different jobs. Check the upgrade."
+    },
+    {
+      "name": "Fox Illusionist",
+      "address": "thief-fox-illusionist",
+      "tag": "The fake-out fox",
+      "description": "Fox sends a decoy to draw fire. A fake can soak up attention while the real thief keeps going.",
+      "art": "/assets/images/bananarilla-guide/thief-fox-illusionist.webp",
+      "counters": [
+        {
+          "name": "Lantern Scout",
+          "address": "defender-lantern-scout",
+          "why": "Lantern shows the decoy to the team."
+        },
+        {
+          "name": "Ninja",
+          "address": "defender-ninja",
+          "why": "Late marks help expose false targets."
+        },
+        {
+          "name": "Protector",
+          "address": "defender-protector",
+          "why": "Near exit or Carrying most helps focus real carriers."
+        }
+      ],
+      "place": "Put a spotter where your strongest shots could otherwise chase a fake.",
+      "note": "A decoy carries no bananas and pays no capture bounty. Cover loaded thieves first."
+    },
+    {
+      "name": "Porcupine Packrat",
+      "address": "thief-porcupine-packrat",
+      "tag": "Three shield charges",
+      "description": "The quills can block individual incoming hits. Strip or spend those charges to let ordinary damage through.",
+      "art": "/assets/images/bananarilla-guide/thief-porcupine-packrat.webp",
+      "counters": [
+        {
+          "name": "Magnet Mechanic",
+          "address": "defender-magnet-mechanic",
+          "why": "Shield Unclip removes charges."
+        },
+        {
+          "name": "Kite Ranger",
+          "address": "defender-kite-ranger",
+          "why": "Late piercing bolts strip shields."
+        },
+        {
+          "name": "Tide Caller",
+          "address": "defender-tide-caller",
+          "why": "Late water pearls strip a charge before damage."
+        }
+      ],
+      "place": "Put one shield remover just ahead of your fast finishers. Several rapid hits also break through.",
+      "note": "Each charge blocks a hit. A large unassisted hit can be wasted on the first charge."
+    },
+    {
+      "name": "Otter Slickster",
+      "address": "thief-otter-slickster",
+      "tag": "The slick maker",
+      "description": "Otter leaves slicks that speed up its friends. The extra speed can make a busy crew slip through a gap.",
+      "art": "/assets/images/bananarilla-guide/thief-otter-slickster.webp",
+      "counters": [
+        {
+          "name": "Orchard Chef",
+          "address": "defender-orchard-chef",
+          "why": "Jam upgrades cancel nearby speed boosts on hit."
+        },
+        {
+          "name": "Dream Shepherd",
+          "address": "defender-dream-shepherd",
+          "why": "Interrupt or mute the special at the right time."
+        },
+        {
+          "name": "Ice",
+          "address": "defender-ice",
+          "why": "Chill the crew through the slick."
+        }
+      ],
+      "place": "Cover the stretch after a slick with a return-side catcher.",
+      "note": "Some earlier rules make Otter a partial exception to Tide. Use a second kind of control."
+    },
+    {
+      "name": "Spring Frog",
+      "address": "thief-spring-frog",
+      "tag": "The hopping frog",
+      "description": "Frog hops forward and can cross a small coverage gap quickly. Stops and holds buy time before the team loses track.",
+      "art": "/assets/images/bananarilla-guide/thief-spring-frog.webp",
+      "counters": [
+        {
+          "name": "Bubble Alchemist",
+          "address": "defender-bubble-alchemist",
+          "why": "Hold it for a volley."
+        },
+        {
+          "name": "Vine Weaver",
+          "address": "defender-vine-weaver",
+          "why": "Grab it in a covered bend."
+        },
+        {
+          "name": "Protector",
+          "address": "defender-protector",
+          "why": "Finish a loaded frog near the exit."
+        }
+      ],
+      "place": "Use overlapping coverage at corners instead of a single area with gaps on either side.",
+      "note": "Build where the frog lands or returns, not only where it starts the hop."
+    },
+    {
+      "name": "Blanket Sloth",
+      "address": "thief-blanket-sloth",
+      "tag": "The cold-resistant sloth",
+      "description": "Sloth moves slowly and resists Ice-style cold effects. Use the time you already have to land steady damage.",
+      "art": "/assets/images/bananarilla-guide/thief-blanket-sloth.webp",
+      "counters": [
+        {
+          "name": "Sun Prism",
+          "address": "defender-sun-prism",
+          "why": "A slow target gives the beam time to grow."
+        },
+        {
+          "name": "Hive Keeper",
+          "address": "defender-hive-keeper",
+          "why": "Bees land damage as it walks."
+        },
+        {
+          "name": "Mushroom Sage",
+          "address": "defender-mushroom-sage",
+          "why": "Spore patches keep working while it stays nearby."
+        }
+      ],
+      "place": "Place a sustained attacker along a long bend and let it keep the same target.",
+      "note": "Save limited freeze upgrades for other ground threats if the Sloth is what keeps escaping."
+    },
+    {
+      "name": "Lantern Beetle",
+      "address": "thief-lantern-beetle",
+      "tag": "The shield helper",
+      "description": "Beetle hands a temporary shield to eligible nearby friends. The crowd can look much tougher while it keeps helping.",
+      "art": "/assets/images/bananarilla-guide/thief-lantern-beetle.webp",
+      "counters": [
+        {
+          "name": "Dream Shepherd",
+          "address": "defender-dream-shepherd",
+          "why": "Interrupt its shield wind-up or mute its special."
+        },
+        {
+          "name": "Magnet Mechanic",
+          "address": "defender-magnet-mechanic",
+          "why": "Remove shields from the protected crowd."
+        },
+        {
+          "name": "Kite Ranger",
+          "address": "defender-kite-ranger",
+          "why": "Piercing bolts strip a shield and keep pressure on."
+        }
+      ],
+      "place": "Aim for the helper early, then place shield-breaking bolts before the main damage group.",
+      "note": "Bosses are not eligible for this shield. A boss wagon makes its own shields."
+    },
+    {
+      "name": "Mirror Moth",
+      "address": "thief-mirror-moth",
+      "tag": "The light-reflecting moth",
+      "description": "Mirror Moth flies and reflects much of the light damage aimed at it until its coating is suppressed.",
+      "art": "/assets/images/bananarilla-guide/thief-mirror-moth.webp",
+      "counters": [
+        {
+          "name": "Ninja",
+          "address": "defender-ninja",
+          "why": "Stars hit flyers without relying on light."
+        },
+        {
+          "name": "Kite Ranger",
+          "address": "defender-kite-ranger",
+          "why": "Bolts reach and slow it."
+        },
+        {
+          "name": "Sun Prism",
+          "address": "defender-sun-prism",
+          "why": "Truth Spectrum suppresses reflection after the upgrade."
+        }
+      ],
+      "place": "Use a regular air attacker while Sun is still working toward Truth Spectrum.",
+      "note": "A base light attack can struggle while the coating holds. Do not wait for a ground tower to catch it."
+    },
+    {
+      "name": "Mandrill Drummer",
+      "address": "thief-mandrill-drummer",
+      "tag": "The drummer",
+      "description": "The drum helps nearby thieves resist slows and makes nearby Rillas attack more slowly.",
+      "art": "/assets/images/bananarilla-guide/thief-mandrill-drummer.webp",
+      "counters": [
+        {
+          "name": "Dream Shepherd",
+          "address": "defender-dream-shepherd",
+          "why": "Interrupt the drum before the beat resolves."
+        },
+        {
+          "name": "Drum Captain",
+          "address": "defender-drum-captain",
+          "why": "An upgraded drum can clear attack slow on friends."
+        },
+        {
+          "name": "Darrilla, Stormheart",
+          "address": "defender-darrilla-stormheart",
+          "why": "Thunder Shelter cleanses nearby allies."
+        }
+      ],
+      "place": "Place a special-interrupt defender where the thief will wind up and keep some attackers in a second cluster.",
+      "note": "Ordinary slows still help, but more slowdown alone may get less value while its beat is active."
+    },
+    {
+      "name": "Toucan Quartermaster",
+      "address": "thief-toucan-quartermaster",
+      "tag": "The cargo handoff",
+      "description": "Toucan can collect up to two bananas from a nearby carrier once. It can turn a ground leak into a loaded flyer.",
+      "art": "/assets/images/bananarilla-guide/thief-toucan-quartermaster.webp",
+      "counters": [
+        {
+          "name": "Kite Ranger",
+          "address": "defender-kite-ranger",
+          "why": "Use Carrying most or Near exit on a long air lane."
+        },
+        {
+          "name": "Ninja",
+          "address": "defender-ninja",
+          "why": "Net a fast loaded flyer."
+        },
+        {
+          "name": "Bubble Alchemist",
+          "address": "defender-bubble-alchemist",
+          "why": "With air bubbles, hold it while allies catch up."
+        }
+      ],
+      "place": "Cover the air return even when your ground defense looks good.",
+      "note": "The handoff moves existing bananas. It can change which thief should be targeted."
+    },
+    {
+      "name": "Crab Safecracker",
+      "address": "thief-crab-safecracker",
+      "tag": "The armored safecracker",
+      "description": "Crab has armor toward the front and spends time opening its basket at the stash.",
+      "art": "/assets/images/bananarilla-guide/thief-crab-safecracker.webp",
+      "counters": [
+        {
+          "name": "Rock",
+          "address": "defender-rock",
+          "why": "Break the front armor."
+        },
+        {
+          "name": "Dream Shepherd",
+          "address": "defender-dream-shepherd",
+          "why": "Control it near the stash."
+        },
+        {
+          "name": "Kite Ranger",
+          "address": "defender-kite-ranger",
+          "why": "Piercing bolts ignore armor at the right tier."
+        }
+      ],
+      "place": "Cover its pickup point and attack from the side or behind when the route allows.",
+      "note": "Use the pickup delay as extra time to hit it. Watch where the crab is facing."
+    },
+    {
+      "name": "Capybara Caravan",
+      "address": "thief-capybara-caravan",
+      "tag": "The wagon boss",
+      "description": "Capybara pulls a six-banana wagon. Two bells, near 70% and 35% health, can each add a shield that absorbs 120 damage.",
+      "art": "/assets/images/bananarilla-guide/thief-capybara-caravan.webp",
+      "counters": [
+        {
+          "name": "Sun Prism",
+          "address": "defender-sun-prism",
+          "why": "Strongest plus a long beam does sustained damage."
+        },
+        {
+          "name": "Dream Shepherd",
+          "address": "defender-dream-shepherd",
+          "why": "Hush Trick can interrupt the bell."
+        },
+        {
+          "name": "Magnet Mechanic",
+          "address": "defender-magnet-mechanic",
+          "why": "Shield Unclip removes a shield that formed."
+        }
+      ],
+      "place": "Place Suns on several long coverage bends. Add Drum or Chef where their help reaches multiple attackers.",
+      "note": "A Freeplay finale can include two wagons. The extra ordinary thief each round is a Monkey or Raccoon. Rescue can save half a load before capture."
+    }
+  ]
+}
