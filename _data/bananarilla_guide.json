@@ -87,7 +87,7 @@
       "description": "A coconut can hit several ground thieves at once. It gets more value from one crowded bend than from one thief in open space.",
       "art": "/assets/images/bananarilla-guide/defender-coconut-cannon.webp",
       "max_art": "/assets/images/bananarilla-guide/max-coconut-cannon.webp",
-      "place": "Overlook a bend where ground thieves bunch up.",
+      "place": "On clear ground near a bend where ground thieves bunch up.",
       "pair": "Vine holds groups in one spot. Split your Cannons between different busy routes.",
       "note": "Use another Rilla for flyers or a lone tough carrier.",
       "counters": [
@@ -167,7 +167,7 @@
       "description": "Rock cracks armor so other Rillas can hit harder. The big rock can roll through a line of thieves instead of stopping at the first one.",
       "art": "/assets/images/bananarilla-guide/defender-rock.webp",
       "max_art": "/assets/images/bananarilla-guide/max-rock.webp",
-      "place": "Aim down a straight stretch of trail.",
+      "place": "Use clear ground or supported stone near a long stretch of trail.",
       "pair": "Let fast Ninja or Sun attacks follow up while the armor is broken.",
       "note": "Ground only. A solo Sun can beat a wagon when it has enough time on target.",
       "counters": [
@@ -247,7 +247,7 @@
       "description": "Ice holds thieves still. Brittle Shell makes frozen thieves take extra team damage, so a well-placed Ice helps the whole team hit harder.",
       "art": "/assets/images/bananarilla-guide/defender-ice.webp",
       "max_art": "/assets/images/bananarilla-guide/max-ice.webp",
-      "place": "Place near a bend with several attackers.",
+      "place": "Use clear ground or solid ice near a bend with several attackers.",
       "pair": "Use a Coconut Cannon for clusters or Sun for a big frozen target.",
       "note": "Blanket Sloth resists cold and bosses have shorter stops.",
       "counters": [
@@ -294,14 +294,14 @@
           "path": "Extra Tools"
         },
         {
-          "name": "Rolling Snowball",
-          "help": "Hit several ground thieves in one line.",
-          "path": "Extra Tools"
-        },
-        {
           "name": "Brittle Shell",
           "help": "Help all Rillas hit frozen thieves harder.",
           "path": "Main Power"
+        },
+        {
+          "name": "Rolling Snowball",
+          "help": "Hit several ground thieves in one line.",
+          "path": "Extra Tools"
         },
         {
           "name": "Hail Pockets",
@@ -327,7 +327,7 @@
       "description": "Ninja throws fast stars at flying thieves and can hit disguised thieves. Later stars reveal hidden targets so friends can join in.",
       "art": "/assets/images/bananarilla-guide/defender-ninja.webp",
       "max_art": "/assets/images/bananarilla-guide/max-ninja.webp",
-      "place": "Start where flyers cross the main trail.",
+      "place": "Cover an air route from clear ground, supported plants, canopies or rooftops.",
       "pair": "A cheap Protector catches ground carriers when Ninja is busy with the air.",
       "note": "Ninja covers many jobs early. It does not give the team Landing Mark or rapidly strip shields.",
       "counters": [
@@ -487,7 +487,7 @@
       "description": "Vines grab groups of ground thieves long enough for nearby Rillas to land their shots. The later traps keep working between throws.",
       "art": "/assets/images/bananarilla-guide/defender-vine-weaver.webp",
       "max_art": "/assets/images/bananarilla-guide/max-vine-weaver.webp",
-      "place": "Place next to a crowded corner with attackers already covering it.",
+      "place": "Use clear ground or living plants, roots or canopies near a busy corner.",
       "pair": "Hold a group for Coconut splash or give a Sun time to build its beam.",
       "note": "Vine cannot hold flying thieves. Repeated roots and boss stops are limited.",
       "counters": [
@@ -807,7 +807,7 @@
       "description": "Bees follow thieves as they move, doing steady damage while other Rillas pick new targets. Hive can also speed up nearby attackers.",
       "art": "/assets/images/bananarilla-guide/defender-hive-keeper.webp",
       "max_art": "/assets/images/bananarilla-guide/max-hive-keeper.webp",
-      "place": "Place where bees can find several thieves and the hive can reach your attackers.",
+      "place": "Use clear ground or a supported tree or plant canopy. Keep bees in reach of the fight.",
       "pair": "Use Honey patches on busy return trails. Hive can be the attack-speed helper for a second cluster.",
       "note": "Only the strongest nearby speed boost applies. Bees from one Hive are limited per thief.",
       "counters": [
@@ -1047,7 +1047,7 @@
       "description": "Tide pushes ground thieves away from their goal. A loaded thief gets sent away from the exit and back toward your attackers. Puddles also slow many thieves.",
       "art": "/assets/images/bananarilla-guide/defender-tide-caller.webp",
       "max_art": "/assets/images/bananarilla-guide/max-tide-caller.webp",
-      "place": "Near the exit or at a bend where the pushed thief stays in range.",
+      "place": "Use clear ground or open water where pushed thieves stay in reach.",
       "pair": "Pair Tide with Sun for extra beam time or Ninja for air coverage. Use water where the map permits it.",
       "note": "Pushes have a shared limit. Snake ignores puddles and Otter has a special Tide exception on some older rules.",
       "counters": [
@@ -1127,7 +1127,7 @@
       "description": "Spore gardens spread damage and slow ground crowds in one area. Scent makes affected thieves easier for all your Rillas to hurt.",
       "art": "/assets/images/bananarilla-guide/defender-mushroom-sage.webp",
       "max_art": "/assets/images/bananarilla-guide/max-mushroom-sage.webp",
-      "place": "Use a crowded bend or permitted fungus near a main fight.",
+      "place": "Use clear ground or a supported mushroom cap near a busy bend.",
       "pair": "Overlap a Lantern's Signal with Mushroom's Scent and let an attacker use both bonuses.",
       "note": "One Mushroom's overlapping gardens deal damage once per tick. You need the air upgrade to stick spores on flyers.",
       "counters": [
@@ -1627,6 +1627,10 @@
         {
           "name": "Example field",
           "help": "Start with Protector and Ninja in separate spots. Add a Sun where it can watch a long bend. Keep one defender on Near exit for fast leaks."
+        },
+        {
+          "name": "Try it in Rainpipe Gardens",
+          "help": "Ninja can cover the trail from the cellar roof. Put Rock where Armor Cracker can open up armored thieves for Protector’s darts. If carriers still get away, cover another part of the return trail."
         }
       ]
     },
@@ -2298,7 +2302,15 @@
   "adventure": [
     {
       "name": "Pick a map and a difficulty",
-      "help": "Start on the first Easy map at Easy difficulty. Win the map to open the next one in its group. The three map groups have 35 Easy, 35 Medium and 30 Hard layouts. The difficulty you pick sets the run length and the loss limit: Easy 30 rounds and 60 bananas, Medium 50 and 80, Hard 70 and 100."
+      "help": "Start on the first Easy map at Easy difficulty. Win to open the next map in its group. There are 35 Easy, 35 Medium and 30 Hard maps. The difficulty you choose sets the round and loss limits. Easy has 30 rounds and a 60-banana loss limit. Medium has 50 and 80. Hard has 70 and 100."
+    },
+    {
+      "name": "Find a good spot for each Rilla",
+      "help": "Pick a Rilla. Green marks open ground. Blue marks special terrain that Rilla can use on this map. The full base must fit. Place it where its range reaches the trail, then tap Play."
+    },
+    {
+      "name": "Build up between rounds",
+      "help": "Use the early rounds to cover the routes. Add the Rilla your team is missing and upgrade your best spots before bigger crews arrive. If you lose, use Replay Round to change your setup and try that round again."
     },
     {
       "name": "Open the next group",

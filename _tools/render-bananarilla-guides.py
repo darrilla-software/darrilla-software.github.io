@@ -69,7 +69,7 @@ class Guide:
         self.text(title, LEFT, 40, size=28, bold=True, color='#ffffff')
         self.text(tag, LEFT, 79, size=12, color='#ffffff')
         self.box(LEFT, 750, BODY, 1, '#b7c8b7')
-        self.text(f'BananaRilla  •  {self.name}  •  Build 73', LEFT, 760, size=9, color=TEAL)
+        self.text(f'BananaRilla  •  {self.name}', LEFT, 760, size=9, color=TEAL)
         self.text(str(self.page), WIDTH - LEFT - 20, 759, width=20, size=10, bold=True, color=TEAL)
 
     def end(self, content_bottom):
@@ -116,9 +116,13 @@ def render_strategy(file, data):
     g.text('Find all 40 cards in the companion BananaRilla Challenge Guide.', LEFT, 690, size=12)
     g.end(708)
 
-    g.start('Adventure', 'Unlocks and mastery',
-            'Open the Mastery Book from the Adventure Maps screen.', 'adventure')
-    g.end(g.list_blocks(data['adventure'], 117))
+    g.start('Adventure', 'Start an Adventure',
+            'Choose a map, set up your Rillas and watch the return trail.', 'adventure')
+    g.end(g.list_blocks(data['adventure'][:5], 117))
+
+    g.start('Adventure', 'Mastery and map records',
+            'Open the Mastery Book from the Adventure Maps screen.', 'mastery')
+    g.end(g.list_blocks(data['adventure'][5:], 117))
 
     for entry in data['defenders']:
         g.start('Defenders', entry['name'], entry['tag'], entry['address'])

@@ -6,7 +6,7 @@
     },
     {
       "name": "Read the rule before Play",
-      "help": "A win needs a normal-round clear and the card’s goal. Check that your lineup can hit flyers and spot hidden thieves. Some cards change waves or prices. Challenges already allow all ten upgrades unless the card limits them."
+      "help": "Finish the normal rounds and meet the card’s goal. Check whether your team can hit flyers and spot hidden thieves. You can buy all ten upgrades unless the card sets a limit. The Adventure Mastery coin bonus applies to regular Adventure runs."
     },
     {
       "name": "Keep your Adventure run",
@@ -35,7 +35,7 @@
           "address": "challenge-ninja-and-tide",
           "name": "Ninja and Tide",
           "rule": "Use only Ninja and Tide Caller.",
-          "tip": "Start with Ninja on an air route. Add Tide Caller where a push sends loaded thieves back into Ninja’s stars. The card swaps buried Moles for Raccoons.",
+          "tip": "Start with Ninja on the air route. Place Tide Caller on clear ground or open water where its push sends carriers back into Ninja’s range. This card replaces buried Moles with Raccoons.",
           "reward": "defender-tide-caller"
         },
         {
@@ -113,7 +113,7 @@
           "address": "challenge-five-is-enough",
           "name": "Five Is Enough",
           "rule": "Each Rilla can buy up to five upgrades.",
-          "tip": "Buy useful early upgrades across several types. Choose powers you can reach by upgrade 5, such as Lantern’s Honest Shadows and Sun’s Held Beam.",
+          "tip": "Spread your first five upgrades across Rillas that cover different threats. Lantern’s Honest Shadows helps with Moles, and Sun’s Held Beam helps against big targets.",
           "reward": "defender-protector"
         },
         {
@@ -177,7 +177,7 @@
           "address": "challenge-coins-to-spare",
           "name": "Coins to Spare",
           "rule": "Finish with at least 1,000 Jungle Coins.",
-          "tip": "Once your team is ready for the finale, keep a 1,000-coin buffer. Check your wallet before buying another upgrade in the last rounds.",
+          "tip": "Build enough coverage for the last rounds, then keep 1,000 coins in your wallet. Check your coin total after each late purchase.",
           "reward": "defender-gold"
         },
         {
@@ -185,7 +185,7 @@
           "address": "challenge-golds-shop",
           "name": "Gold's Shop",
           "rule": "Place three Rillas inside your loaned Gold's discount circle.",
-          "tip": "Your first Gold placement is free and starts at upgrade 9. Keep some clear ground around Gold. Place three other Rillas there at the lower price.",
+          "tip": "Place your free upgrade-9 Gold near a bend with three clear spots in its circle. Choose spots that also let those Rillas reach the trail.",
           "reward": "defender-gold"
         }
       ]
@@ -231,7 +231,7 @@
           "address": "challenge-paid-by-the-catch",
           "name": "Paid by the Catch",
           "rule": "Earn coins only for catching thieves.",
-          "tip": "Buy early catchers before expensive support. Finish thieves where Gold’s capture circle can help. There is no round-clear payout or interest on this card.",
+          "tip": "Start with a catcher at a bend that covers both trips. Upgrade it as catches pay out. Bring in Gold when your catchers can keep earning inside its circle. Round clears and savings pay zero coins.",
           "reward": "defender-ninja"
         },
         {
@@ -285,7 +285,7 @@
           "address": "challenge-pick-your-spots",
           "name": "Pick Your Spots",
           "rule": "Place your whole team before round one. Upgrade them as you play.",
-          "tip": "Place air, hidden and ground coverage before pressing Play. Then upgrade where waves show you need more help. Leave room for legal placement at setup.",
+          "tip": "Place ground, air and hidden-thief coverage before you tap Play. If there are several routes, cover each one now. You can upgrade Rillas after the rounds start.",
           "reward": "defender-kite-ranger"
         },
         {
@@ -301,7 +301,7 @@
           "address": "challenge-one-upgrade-per-round",
           "name": "One Upgrade Per Round",
           "rule": "Buy at most one upgrade before each round ends.",
-          "tip": "Pick the upgrade that solves the next threat. Map-defense upgrades use the same one-per-round slot. Plan which step you’ll buy before the wave starts.",
+          "tip": "Pick the upgrade that helps with the next threat. Map-defense upgrades use the same one-per-round slot. Choose which upgrade to buy before you tap Play.",
           "reward": "defender-drum-captain"
         },
         {
