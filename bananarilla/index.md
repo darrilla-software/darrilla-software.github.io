@@ -36,7 +36,8 @@ their return trip. Captures earn Jungle Coins for more defenders and upgrades.
   while keeping earlier abilities. Help catch 50 thieves with a Rilla type in
   normal Adventure rounds to unlock its last five upgrades.
 - **Most powers fire automatically.** At full upgrade, Stormheart Darrilla
-  gives you a button to call down five seconds of lightning across the field.
+  can call lightning across the field for 12 game seconds, including thieves
+  who arrive after the cast.
 - **Inspect before buying.** The information button explains defenders, thieves
   and the next upgrade, with character previews.
 
@@ -50,10 +51,14 @@ with pictures, ten upgrades per defender, team plans and counters for each thief
 
 ## A stolen banana isn't gone yet
 
-Loaded thieves retrace the same trail toward the exit. Capture one before it
-escapes and you recover its bananas. The stash stays full so there are always
-bananas for thieves to chase. Only bananas carried out of the map count against
-your loss limit.
+Loaded thieves retrace the trail toward the exit. Rescue powers can recover
+all but one banana from a carrier. Capture the thief to get the rest. The stash
+stays full, and only bananas that escape reduce your reserve.
+
+Keep one fully upgraded Rilla of each of the 20 types on the field to earn
+**Harvest Bananas**. Your team adds one banana to the reserve after every
+36 game seconds of qualifying round play. The reserve can grow above its
+starting amount, such as 167/100 on Hard.
 
 Keep bananas safe through the final round to earn a medal. Replay to try another
 team or improve your best result. Your map card shows your fewest bananas lost
@@ -66,9 +71,9 @@ Clear every map in a group at one difficulty to earn 20% more starting and
 earned coins there. Clear every map at every difficulty with zero bananas lost
 in normal rounds for Super Mastery. [See how Adventure unlocks work](/bananarilla/strategy/#adventure).
 
-Pick a playable map and tap **Challenges**. There are 40 cards, including
-**Lights Out** without Sun Prism and **Fixed Wallet** with one pile of coins for
-the whole run. Each card’s first win earns a free Rilla placement in Adventure.
+**Challenges** currently shows **Coming Soon** in the tester build. The guide
+previews 40 cards, including **Lights Out** without Sun Prism and **Fixed Wallet**
+with one pile of coins for the whole run.
 [Find the rules and tips for all 40 cards](/bananarilla/challenges/).
 
 ## Experiment, then take a break

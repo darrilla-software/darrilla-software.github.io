@@ -29,12 +29,18 @@ appears for a crowded group, choose the defender you want from the list.
 ## How do rounds and bananas work?
 
 Press **Play** to begin the next round when you're ready. Thieves travel to the
-cache, take bananas and head back toward the entrance. Catch loaded thieves
-before they escape to recover their cargo. The stash stays full during play.
-Only bananas carried out of the map count against your loss limit.
+cache, take bananas and head back toward the entrance. Rescue powers can recover
+all but one banana from a carrier. A capture returns everything it still carries.
+The stash stays full. Only bananas that escape reduce your reserve, and the run ends
+when the reserve reaches zero.
+
+The starting reserves are 60 on Easy, 80 on Medium, and 100 on Hard. Keep one
+fully upgraded Rilla of every type on the field to earn one **Harvest Banana**
+per 36 game seconds of qualifying round play. At 12× that is three seconds.
+Each bonus adds to your reserve, so the number can go above its starting value.
 
 In Adventure and Sandbox, captures earn Jungle Coins. Finish the normal rounds
-below the loss limit to win. On the map card, **Best** shows your fewest banana
+with bananas left in your reserve to win. On the map card, **Best** shows your fewest banana
 losses in a winning standard run. **Freeplay** shows the farthest round you
 reached after a win. **Replay** starts another attempt and keeps both records.
 
@@ -53,8 +59,10 @@ from the start in Adventure. Each type opens its last five after helping catch
 - **Sun Prism** at upgrade 10 reaches 20% beyond Far inside the support circle
   of a Lantern Scout with **Daybreak Beacon**.
 - **Darrilla** at upgrade 10 gains **Heart of the Jungle**. Select him during
-  a wave and tap **POWER** for five seconds of fieldwide lightning. The button
-  recharges after 90 seconds.
+  a round and tap **POWER** to strike immediately, then every third of a game
+  second for 12 game seconds. Each strike reaches the whole field and can hit new
+  arrivals. The storm lasts six seconds at 2× and one second at 12×. The stopwatch
+  fills during the 90-game-second recharge.
 
 The circular **?** button changes with your selection. A roster defender shows
 its full progression, a placed defender shows its next upgrade (or its completed
@@ -77,10 +85,9 @@ zero-loss normal finish on every map and difficulty.
 
 ## How do I play challenges and use free placements?
 
-Pick a playable map and difficulty in **Adventure Maps**, then tap
-**Challenges**. Clear the run and meet the card’s rule. The first win on each
-card earns one free placement of the pictured Rilla. In Adventure, select that
-Rilla and tap **Use Free Reward** before placing it. [See each card and its reward](/bananarilla/challenges/).
+The tester build shows **Challenges (Coming Soon)**. When Challenges opens,
+pick a playable map and difficulty in **Adventure Maps**, then choose a card.
+[Preview each card and its reward](/bananarilla/challenges/).
 
 ## Where can I try Darrilla?
 
@@ -90,7 +97,7 @@ attack reach and storm timing in the [Darrilla entry](/bananarilla/strategy/#def
 ## How do I pause, change speed or turn off sound?
 
 During a round, **Play/Pause** freezes or resumes the action. Between rounds,
-Play begins the next one. The adjacent speed control cycles from **1× to 4×**.
+Play begins the next one. Tap the adjacent speed control to cycle from **1× to 12×**.
 Open the **gear** for Settings, including **Sound** and **Calm motion**. Calm
 motion reduces decorative movement while the game continues. Settings also lets
 you reopen the optional instructions or save and return to the title.

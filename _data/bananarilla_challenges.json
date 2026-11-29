@@ -2,19 +2,23 @@
   "start": [
     {
       "name": "Choose a card",
-      "help": "Open Adventure Maps, pick any map and difficulty you can already play, and tap Challenges. Read the card and its reward, then tap Play Challenge. Start with a familiar Easy route and try more lanes later."
+      "help": "The tester build shows Challenges as Coming Soon. This guide previews the cards. When Challenges opens, choose a playable map and difficulty, then read the card and its reward before starting."
     },
     {
       "name": "Read the rule before Play",
       "help": "Finish the normal rounds and meet the card’s goal. Check whether your team can hit flyers and spot hidden thieves. You can buy all ten upgrades unless the card sets a limit. The Adventure Mastery coin bonus applies to regular Adventure runs."
     },
     {
+      "name": "Protect your banana reserve",
+      "help": "Rescue powers leave one banana per carrier. A capture returns the rest. Cards that allow all 20 fully upgraded Rillas can earn Harvest Bananas during active rounds. Each bonus adds one banana to the reserve."
+    },
+    {
       "name": "Keep your Adventure run",
       "help": "Challenges have a separate save. Use Resume Challenge to return to it. Starting a different card can replace that saved challenge after confirmation. Challenge wins and catches leave normal map and upgrade progress unchanged."
     },
     {
-      "name": "Spend a first-win reward",
-      "help": "Each card awards one free placement the first time you win it, across all maps and difficulties. Back in Adventure, select the matching Rilla and tap Use Free Reward before placing it. You place a base Rilla and buy its upgrades as usual."
+      "name": "Spend a win reward",
+      "help": "Each completed challenge win awards one free placement of the Rilla shown on its card. Back in Adventure, select the matching Rilla and tap Use Free Reward before placing it. You place a base Rilla and buy its upgrades as usual."
     }
   ],
   "groups": [

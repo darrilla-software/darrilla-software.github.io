@@ -226,7 +226,7 @@ def render_challenges(file, data, defenders):
                 bottom = g.text(f'{card["number"]}. {card["name"]}', x, y + 9, width, size=15, bold=True)
                 bottom = g.text(card['rule'], x, bottom + 3, width, size=10.5, bold=True)
                 bottom = g.text(card['tip'], x, bottom + 4, width, size=10.3)
-                bottom = g.text('First-win reward  •  ' + reward['name'], x, bottom + 4, width,
+                bottom = g.text('Win reward  •  ' + reward['name'], x, bottom + 4, width,
                                 size=10, bold=True, color=HONEY)
                 if bottom > y + 105:
                     raise ValueError(f'{card["name"]}: challenge text exceeds its card')

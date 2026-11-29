@@ -1528,8 +1528,8 @@
       "art": "/assets/images/bananarilla-guide/defender-darrilla-stormheart.webp",
       "max_art": "/assets/images/bananarilla-guide/max-darrilla-stormheart.webp",
       "place": "Near your main team so Warm Spark boosts nearby Rillas.",
-      "pair": "Tap POWER when many thieves are on the field. Closer carriers can also lose some of their bananas.",
-      "note": "Heart of the Jungle recharges in 90 seconds. Each pulse hits every real thief on the field. Shields absorb damage, and a catch recovers the rest of a carrier’s load.",
+      "pair": "Tap POWER near the start of a big crew. Thieves entering during the storm get hit too. Nearby carriers can also be slowed and rescued.",
+      "note": "The storm lasts 12 game seconds, or 6 seconds at 2× and 1 second at 12×. The stopwatch fills during the 90-game-second recharge. Shields can absorb damage.",
       "counters": [
         {
           "name": "Capybara Caravan",
@@ -1595,7 +1595,7 @@
         },
         {
           "name": "Heart of the Jungle",
-          "help": "Tap POWER during a round for five pulses of fieldwide lightning over five seconds. Also slow thieves and rescue some cargo nearby.",
+          "help": "Tap POWER for an immediate fieldwide strike, then one every third of a game second for 12 game seconds. Each hit deals 90 damage or 5% of max health, whichever is higher. Nearby carriers are slowed and can lose up to five bananas in total.",
           "path": "Extra Tools"
         }
       ]
@@ -1828,7 +1828,7 @@
         }
       ],
       "place": "Set a catcher to Near exit and place it where the return path stays in range.",
-      "note": "A one-banana load must be captured under Adventure's half-load rule."
+      "note": "Rescue powers can take all but the last banana from any carrier. Capture a thief to return everything it still carries."
     },
     {
       "name": "Boar Bandit",
@@ -2296,21 +2296,29 @@
         }
       ],
       "place": "Place Suns on several long coverage bends. Add Drum or Chef where their help reaches multiple attackers.",
-      "note": "If Freeplay repeats a two-wagon finale, the wagons enter with separate crews. The extra ordinary thief each round is a Monkey or Raccoon. After 20 Freeplay rounds the wagon gains 2% health per round while most thieves gain 5%. A rescue can save half its load before the catch."
+      "note": "If two wagons return in Freeplay, each brings a crew. Extra thieves are Monkeys or Raccoons. After 20 Freeplay rounds, wagons gain 2% health per round and most thieves gain 5%. Rescue powers leave one banana per carrier."
     }
   ],
   "adventure": [
     {
       "name": "Pick a map and a difficulty",
-      "help": "Start on the first Easy map at Easy difficulty. Win to open the next map in its group. There are 35 Easy, 35 Medium and 30 Hard maps. The difficulty you choose sets the round and loss limits. Easy has 30 rounds and a 60-banana loss limit. Medium has 50 and 80. Hard has 70 and 100."
+      "help": "Start on the first Easy map at Easy difficulty. Win to open the next map in its group. There are 35 Easy, 35 Medium and 30 Hard maps. The difficulty you choose sets the rounds and your starting banana reserve. Easy starts at 60 for 30 rounds, Medium at 80 for 50, and Hard at 100 for 70."
     },
     {
       "name": "Find a good spot for each Rilla",
-      "help": "Pick a Rilla. Green marks open ground. Blue marks special terrain that Rilla can use on this map. The full base must fit. Place it where its range reaches the trail, then tap Play."
+      "help": "Pick a Rilla. Green marks open ground. Blue marks special terrain that Rilla can use on this map. The full base must fit. Place it where its range reaches the trail, then tap Play. Look for Easy-map loopbacks where the same Rilla can cover two or three pieces of the trail."
     },
     {
       "name": "Build up between rounds",
       "help": "Use the early rounds to cover the routes. Add the Rilla your team is missing and upgrade your best spots before bigger crews arrive. If you lose, use Replay Round to change your setup and try that round again."
+    },
+    {
+      "name": "Rescue bananas before thieves escape",
+      "help": "The stash stays full. Only bananas carried out of the map reduce your reserve. Rescue powers can take all but one banana from each carrier. A capture returns everything the thief still carries."
+    },
+    {
+      "name": "Earn Harvest Bananas",
+      "help": "Keep one fully upgraded Rilla of each of the 20 types on the field. The team harvests one banana per 36 game seconds of qualifying round play, or every 3 seconds at 12×. Your reserve can rise above its starting amount, such as 167/100 on Hard."
     },
     {
       "name": "Open the next group",
@@ -2334,7 +2342,7 @@
     },
     {
       "name": "Try a challenge or practice in Sandbox",
-      "help": "Select a playable Adventure map and difficulty, then choose Challenges. Each card has its own rule and first-win reward. Sandbox lets you practice on any map with all upgrades available. Challenge and Sandbox runs have their own saves."
+      "help": "Sandbox lets you practice any map with all upgrades available and a separate save. The Challenges button currently shows Coming Soon. The challenge guide previews the cards and their rules."
     }
   ]
 }
