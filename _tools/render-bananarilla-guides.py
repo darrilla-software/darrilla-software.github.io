@@ -108,9 +108,10 @@ def render_strategy(file, data):
            'Every defender has its ten upgrades in the order you buy them.', LEFT, 462, size=14)
     for y, title, anchor in [
         (524, 'Adventure unlocks and mastery', 'adventure'),
-        (559, 'Defenders and all 200 upgrades', data['defenders'][0]['address']),
-        (594, 'Appendix A  •  Team strategies', data['teams'][0]['address']),
-        (629, 'Appendix B  •  Thieves and counters', data['thieves'][0]['address']),
+        (553, 'Additional purchases', 'additional-purchases'),
+        (582, 'Defenders and all 200 upgrades', data['defenders'][0]['address']),
+        (611, 'Appendix A  •  Team strategies', data['teams'][0]['address']),
+        (640, 'Appendix B  •  Thieves and counters', data['thieves'][0]['address']),
     ]:
         g.linked_label(title, LEFT, y, 335, anchor)
     g.text('Find all 40 cards in the companion BananaRilla Challenge Guide.', LEFT, 690, size=12)
@@ -123,6 +124,10 @@ def render_strategy(file, data):
     g.start('Adventure', 'Mastery and map records',
             'Open the Mastery Book from the Adventure Maps screen.', 'mastery')
     g.end(g.list_blocks(data['adventure'][5:], 117))
+
+    g.start('Freeplay', 'Additional purchases',
+            'Earn coins in a run and spend them on your defenses.', 'additional-purchases')
+    g.end(g.list_blocks(data['purchases'], 117))
 
     for entry in data['defenders']:
         g.start('Defenders', entry['name'], entry['tag'], entry['address'])

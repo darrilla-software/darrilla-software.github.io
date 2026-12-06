@@ -404,7 +404,7 @@
       "name": "Gold",
       "address": "defender-gold",
       "tag": "Banker",
-      "description": "Nearby catches pay more. Banana Bonds adds interest. At upgrade 9, other Rillas in Gold’s circle cost 20% less to place and upgrade.",
+      "description": "Nearby catches pay more. Banana Bonds adds interest. At upgrade 9, other Rillas in Gold’s circle cost 30% less to place and upgrade.",
       "art": "/assets/images/bananarilla-guide/defender-gold.webp",
       "max_art": "/assets/images/bananarilla-guide/max-gold.webp",
       "place": "Cover a busy catching bend and leave space in the circle for teammates.",
@@ -470,7 +470,7 @@
         },
         {
           "name": "Golden Season",
-          "help": "Nearby teammates cost 20% less to place and upgrade. The base capture bonus reaches 40% in normal rounds and 60% in Freeplay.",
+          "help": "Nearby teammates cost 30% less to place and upgrade. The base capture bonus reaches 40% in normal rounds and 60% in Freeplay.",
           "path": "Main Power"
         },
         {
@@ -1524,17 +1524,17 @@
       "name": "Darrilla, Stormheart",
       "address": "defender-darrilla-stormheart",
       "tag": "One hero and one big storm",
-      "description": "Darrilla starts with the reach of a fully upgraded Kite. His lightning jumps between thieves and strikes carriers harder. At 10/10, one tap starts a storm that hits thieves across the field.",
+      "description": "Darrilla's lightning jumps between thieves and strikes carriers harder. At 10/10, tap the lightning badge to slow and weaken thieves across the field.",
       "art": "/assets/images/bananarilla-guide/defender-darrilla-stormheart.webp",
       "max_art": "/assets/images/bananarilla-guide/max-darrilla-stormheart.webp",
       "place": "Near your main team so Warm Spark boosts nearby Rillas.",
-      "pair": "Tap POWER near the start of a big crew. Thieves entering during the storm get hit too. Nearby carriers can also be slowed and rescued.",
-      "note": "The storm lasts 12 game seconds, or 6 seconds at 2× and 1 second at 12×. The stopwatch fills during the 90-game-second recharge. Shields can absorb damage.",
+      "pair": "Trigger the storm just before a crowd reaches an important bend, or when loaded carriers are approaching the exit. New arrivals are affected too.",
+      "note": "A regular storm lasts 12 game seconds and recharges in 60. In Freeplay, you can buy automation or bank extra manual charges.",
       "counters": [
         {
           "name": "Capybara Caravan",
           "address": "thief-capybara-caravan",
-          "why": "The storm takes a slice of a wagon's health each pulse."
+          "why": "The storm buys time for your attackers and makes the wagon take more damage."
         },
         {
           "name": "Toucan Quartermaster",
@@ -1595,7 +1595,7 @@
         },
         {
           "name": "Heart of the Jungle",
-          "help": "Tap POWER for an immediate fieldwide strike, then one every third of a game second for 12 game seconds. Each hit deals 90 damage or 5% of max health, whichever is higher. Nearby carriers are slowed and can lose up to five bananas in total.",
+          "help": "Call a 12-second storm. Thieves move 30% slower and take 25% more damage from attacks. Stormheart can rescue up to five bananas from nearby carriers on activation.",
           "path": "Extra Tools"
         }
       ]
@@ -1706,7 +1706,7 @@
         },
         {
           "name": "Use Gold's circle later",
-          "help": "At 9/10, buy or upgrade other Rillas inside its support circle for 20% less. More Golds can cover separate clusters. Put a banker near the field you plan to build up."
+          "help": "At 9/10, buy or upgrade other Rillas inside its support circle for 30% less. More Golds can cover separate clusters. Put a banker near the field you plan to build up."
         },
         {
           "name": "Grow the attack cluster",
@@ -2296,7 +2296,7 @@
         }
       ],
       "place": "Place Suns on several long coverage bends. Add Drum or Chef where their help reaches multiple attackers.",
-      "note": "If two wagons return in Freeplay, each brings a crew. Extra thieves are Monkeys or Raccoons. After 20 Freeplay rounds, wagons gain 2% health per round and most thieves gain 5%. Rescue powers leave one banana per carrier."
+      "note": "Freeplay crews grow as rounds advance. Save a manual storm charge for a dangerous loaded return. Rescue powers leave one banana per carrier."
     }
   ],
   "adventure": [
@@ -2306,7 +2306,7 @@
     },
     {
       "name": "Find a good spot for each Rilla",
-      "help": "Pick a Rilla. Green marks open ground. Blue marks special terrain that Rilla can use on this map. The full base must fit. Place it where its range reaches the trail, then tap Play. Look for Easy-map loopbacks where the same Rilla can cover two or three pieces of the trail."
+      "help": "Pick a Rilla. Green marks open ground and blue marks special terrain that Rilla can use. The full base must fit. A blocked drop can snap to a nearby legal spot. Look for loopbacks where the same Rilla can cover more than one part of the trail."
     },
     {
       "name": "Build up between rounds",
@@ -2318,7 +2318,7 @@
     },
     {
       "name": "Earn Harvest Bananas",
-      "help": "Keep one fully upgraded Rilla of each of the 20 types on the field. The team harvests one banana per 36 game seconds of qualifying round play, or every 3 seconds at 12×. Your reserve can rise above its starting amount, such as 167/100 on Hard."
+      "help": "Keep one Rilla of each type at upgrade 1 or higher and max out both Rilla Defenses. Harvest earns one banana per 24 game seconds of qualifying play. In Freeplay, Harvest refills your reserve up to its starting amount."
     },
     {
       "name": "Open the next group",
@@ -2343,6 +2343,32 @@
     {
       "name": "Try a challenge or practice in Sandbox",
       "help": "Sandbox lets you practice any map with all upgrades available and a separate save. The Challenges button currently shows Coming Soon. The challenge guide previews the cards and their rules."
+    }
+  ],
+  "purchases": [
+    {
+      "name": "Targeting pairs",
+      "help": "First and Last pick the front and tail of the round trip. Closest and Farthest measure distance from the Rilla within its reach. Strongest prefers the most remaining health. Carrying Bananas prefers the biggest haul. Each pair gives Double Attacks its two priorities."
+    },
+    {
+      "name": "Double Attacks (2,000,000 coins per type)",
+      "help": "In Freeplay, max every placed Rilla of a type to 10/10. Buy Double Attacks from that type’s upgrade panel or Select All. Its maxed Rillas make a second attack against a different eligible thief using the paired priority. New Rillas of that type gain it at 10/10."
+    },
+    {
+      "name": "Extra Storm (1,000,000 coins per charge)",
+      "help": "Buy charges with +Storm on the Freeplay defender panel. Once Stormheart is at 10/10, tap the charge count by the lightning badge during a round to use one, even during the regular recharge. Let any active storm finish first. Auto Stormheart leaves bought charges for you to use."
+    },
+    {
+      "name": "Auto Stormheart (10,000,000 coins)",
+      "help": "Buy automation from the storm icon in the Freeplay defender panel. Toggle AUTO below the lightning badge to let Stormheart time his regular storms. AUTO is highlighted when enabled."
+    },
+    {
+      "name": "Sunlight (5,000,000 coins)",
+      "help": "Buy from the sun icon in the Freeplay defender panel. Sunlight adds 50% to attack, splash and support reach. Use the same icon to toggle it. Sun rays behind the score panel show when it is active."
+    },
+    {
+      "name": "Rilla Defenses 10× (1,000,000 coins)",
+      "help": "Buy from the Rilla Defenses panel in Freeplay. The run-wide boost multiplies launcher damage, snare slow strength and Watch Lantern reach by 10. Existing damage and slow caps still apply."
     }
   ]
 }

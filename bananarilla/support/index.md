@@ -35,9 +35,9 @@ The stash stays full. Only bananas that escape reduce your reserve, and the run 
 when the reserve reaches zero.
 
 The starting reserves are 60 on Easy, 80 on Medium, and 100 on Hard. Keep one
-fully upgraded Rilla of every type on the field to earn one **Harvest Banana**
-per 36 game seconds of qualifying round play. At 12× that is three seconds.
-Each bonus adds to your reserve, so the number can go above its starting value.
+Rilla of every type at upgrade 1 or higher and max out both Rilla Defenses to
+earn one **Harvest Banana** per 24 game seconds of qualifying play. In Freeplay,
+Harvest refills your reserve up to its starting amount.
 
 In Adventure and Sandbox, captures earn Jungle Coins. Finish the normal rounds
 with bananas left in your reserve to win. On the map card, **Best** shows your fewest banana
@@ -54,23 +54,29 @@ from the start in Adventure. Each type opens its last five after helping catch
 50 thieves in completed normal rounds.
 
 - **Gold’s Golden Season** starts at upgrade 9. Other Rillas in Gold’s circle
-  cost 20% less to place and upgrade. Captures in the circle earn extra coins,
+  cost 30% less to place and upgrade. Captures in the circle earn extra coins,
   and Banana Bonds pays interest on saved coins.
 - **Sun Prism** at upgrade 10 reaches 20% beyond Far inside the support circle
   of a Lantern Scout with **Daybreak Beacon**.
-- **Darrilla** at upgrade 10 gains **Heart of the Jungle**. Select him during
-  a round and tap **POWER** to strike immediately, then every third of a game
-  second for 12 game seconds. Each strike reaches the whole field and can hit new
-  arrivals. The storm lasts six seconds at 2× and one second at 12×. The stopwatch
-  fills during the 90-game-second recharge.
+- **Darrilla** at upgrade 10 gains **Heart of the Jungle**. Tap the lightning
+  badge during a round to slow and weaken thieves for 12 game seconds, including
+  new arrivals. The badge fills during the 60-game-second recharge.
 
 The circular **?** button changes with your selection. A roster defender shows
 its full progression, a placed defender shows its next upgrade (or its completed
 capabilities), and no selection opens the general Defenders/Thieves guide.
 
-Use **Target** to change which eligible thief a defender prefers: near the
-bananas, near the exit, carrying the most, or strongest. Not every defender can
-hit flying thieves; check its information when Parrots arrive.
+Use **Target** on a placed Rilla to select First, Last, Closest, Farthest,
+Strongest or Carrying Bananas. First and Last follow the full trip to the stash
+and back. Closest and Farthest measure distance from that Rilla.
+
+## Where can I find additional purchases?
+
+Open **Additional Purchases** in Settings or the Field Guide. In Freeplay,
+Double Attacks is available from a type’s upgrade panel or **Select All** once
+every placed Rilla of that type is at 10/10. Buy extra Stormheart charges with
+**+Storm** in the defender panel and spend them manually by the lightning badge.
+The [strategy guide lists prices and all Freeplay purchases](/bananarilla/strategy/#additional-purchases).
 
 ## How do I open more maps and earn mastery?
 
@@ -98,9 +104,10 @@ attack reach and storm timing in the [Darrilla entry](/bananarilla/strategy/#def
 
 During a round, **Play/Pause** freezes or resumes the action. Between rounds,
 Play begins the next one. Tap the adjacent speed control to cycle from **1× to 12×**.
-Open the **gear** for Settings, including **Sound** and **Calm motion**. Calm
-motion reduces decorative movement while the game continues. Settings also lets
-you reopen the optional instructions or save and return to the title.
+Open the **gear** for Settings, including **Sound** and **Calm motion**. Crowded
+rounds use quieter, less frequent combat cues and prioritize theft and banana
+escape sounds. Settings also lets you reopen the instructions or save and return
+to the title.
 
 ## Where is my progress saved?
 

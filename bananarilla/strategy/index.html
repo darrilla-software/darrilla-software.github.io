@@ -23,6 +23,7 @@ stylesheet: /assets/css/bananarilla-guide.css
     <p>Open a defender to see where to place it, who it can catch and all ten upgrades.</p>
     <nav aria-label="Guide sections">
       <a href="#adventure">Adventure &amp; mastery</a>
+      <a href="#additional-purchases">Additional purchases</a>
       <a href="#defenders">Defenders</a>
       <a href="#teams">Team strategies</a>
       <a href="#thieves">Thieves</a>
@@ -43,6 +44,19 @@ stylesheet: /assets/css/bananarilla-guide.css
       <details class="strategy-entry strategy-rule" data-guide-entry>
         <summary><strong>{{ step.name | escape }}</strong></summary>
         <div class="strategy-entry-body"><p>{{ step.help | escape }}</p></div>
+      </details>
+      {% endfor %}
+    </div>
+  </section>
+
+  <section class="strategy-section" id="additional-purchases" data-guide-section>
+    <h2>Additional purchases</h2>
+    <p>Spend earned coins to strengthen your team in Freeplay.</p>
+    <div class="strategy-entries">
+      {% for item in guide.purchases %}
+      <details class="strategy-entry strategy-rule" data-guide-entry>
+        <summary><strong>{{ item.name | escape }}</strong></summary>
+        <div class="strategy-entry-body"><p>{{ item.help | escape }}</p></div>
       </details>
       {% endfor %}
     </div>
