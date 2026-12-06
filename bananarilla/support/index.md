@@ -68,7 +68,8 @@ capabilities), and no selection opens the general Defenders/Thieves guide.
 
 Use **Target** on a placed Rilla to select First, Last, Closest, Farthest,
 Strongest or Carrying Bananas. First and Last follow the full trip to the stash
-and back. Closest and Farthest measure distance from that Rilla.
+and back. Closest and Farthest measure distance from that Rilla. The paired
+priority applies exclusively to the bonus attack from Double Attacks.
 
 ## Where can I find additional purchases?
 

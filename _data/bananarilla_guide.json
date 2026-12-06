@@ -2347,12 +2347,12 @@
   ],
   "purchases": [
     {
-      "name": "Targeting pairs",
-      "help": "First and Last pick the front and tail of the round trip. Closest and Farthest measure distance from the Rilla within its reach. Strongest prefers the most remaining health. Carrying Bananas prefers the biggest haul. Each pair gives Double Attacks its two priorities."
+      "name": "Choose one targeting priority",
+      "help": "Your Rilla uses one selected priority for its normal attack. First and Last pick the front and tail of the round trip. Closest and Farthest measure distance from the Rilla within reach. Strongest prefers the most remaining health. Carrying Bananas prefers the biggest haul."
     },
     {
       "name": "Double Attacks (2,000,000 coins per type)",
-      "help": "In Freeplay, max every placed Rilla of a type to 10/10. Buy Double Attacks from that type’s upgrade panel or Select All. Its maxed Rillas make a second attack against a different eligible thief using the paired priority. New Rillas of that type gain it at 10/10."
+      "help": "In Freeplay, max every placed Rilla of a type to 10/10. Buy from its upgrade panel or Select All. Only the bonus attack uses the paired rule: First with Last, Closest with Farthest, and Strongest with Carrying Bananas. New Rillas of that type gain it at 10/10."
     },
     {
       "name": "Extra Storm (1,000,000 coins per charge)",
