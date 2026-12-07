@@ -108,10 +108,11 @@ def render_strategy(file, data):
            'Every defender has its ten upgrades in the order you buy them.', LEFT, 462, size=14)
     for y, title, anchor in [
         (524, 'Adventure unlocks and mastery', 'adventure'),
-        (553, 'Additional purchases', 'additional-purchases'),
-        (582, 'Defenders and all 200 upgrades', data['defenders'][0]['address']),
-        (611, 'Appendix A  •  Team strategies', data['teams'][0]['address']),
-        (640, 'Appendix B  •  Thieves and counters', data['thieves'][0]['address']),
+        (550, 'Additional purchases', 'additional-purchases'),
+        (576, 'Targeting and swaps', 'targeting-and-swaps'),
+        (602, 'Defenders and all 200 upgrades', data['defenders'][0]['address']),
+        (628, 'Appendix A  •  Team strategies', data['teams'][0]['address']),
+        (654, 'Appendix B  •  Thieves and counters', data['thieves'][0]['address']),
     ]:
         g.linked_label(title, LEFT, y, 335, anchor)
     g.text('Find all 40 cards in the companion BananaRilla Challenge Guide.', LEFT, 690, size=12)
@@ -128,6 +129,10 @@ def render_strategy(file, data):
     g.start('Freeplay', 'Additional purchases',
             'Earn coins in a run and spend them on your defenses.', 'additional-purchases')
     g.end(g.list_blocks(data['purchases'], 117))
+
+    g.start('Field strategy', 'Targeting and swaps',
+            'Give each part of the trail the help it needs.', 'targeting-and-swaps')
+    g.end(g.list_blocks(data['field_choices'], 117))
 
     for entry in data['defenders']:
         g.start('Defenders', entry['name'], entry['tag'], entry['address'])

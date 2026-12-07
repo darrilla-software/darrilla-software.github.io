@@ -809,7 +809,7 @@
       "max_art": "/assets/images/bananarilla-guide/max-hive-keeper.webp",
       "place": "Use clear ground or a supported tree or plant canopy. Keep bees in reach of the fight.",
       "pair": "Use Honey patches on busy return trails. Hive can be the attack-speed helper for a second cluster.",
-      "note": "Only the strongest nearby speed boost applies. Bees from one Hive are limited per thief.",
+      "note": "Hive and Drum compete for the usual speed boost. Chef can add a separate contribution where Drum also reaches. Bees from one Hive are limited per thief.",
       "counters": [
         {
           "name": "Raccoon Raider",
@@ -889,7 +889,7 @@
       "max_art": "/assets/images/bananarilla-guide/max-drum-captain.webp",
       "place": "Put it inside the group of attackers you want to speed up.",
       "pair": "Surround a Drum with several Rillas that cover the same useful stretch of trail.",
-      "note": "Use another Drum for a separate group. Speed boosts from Drum, Hive and Chef share a strongest-wins rule.",
+      "note": "Use another Drum for a separate group. Chef can contribute additional speed to attackers in both support circles.",
       "counters": [
         {
           "name": "Mandrill Drummer",
@@ -1448,8 +1448,8 @@
       "art": "/assets/images/bananarilla-guide/defender-orchard-chef.webp",
       "max_art": "/assets/images/bananarilla-guide/max-orchard-chef.webp",
       "place": "Aim jam at a bend, with your damage Rillas beside Chef.",
-      "pair": "Pair with Sun for a longer beam window. Gold's 20% circle takes priority where the two discounts overlap.",
-      "note": "Drum and Hive speed boosts share the same strongest-wins rule. Chef can still help with jam.",
+      "pair": "Place Chef and Drum so both can reach several busy attackers. Jam can keep a target in Sun's beam longer.",
+      "note": "In Drum coverage, Chef can add half its speed bonus to the strongest Drum or Hive boost. Use Chef's full boost whenever it gives more speed. Copies of the same boost do not add.",
       "counters": [
         {
           "name": "Raccoon Raider",
@@ -1495,7 +1495,7 @@
         },
         {
           "name": "Energy Bites",
-          "help": "Help nearby attackers fire sooner.",
+          "help": "Nearby allies attack 12% faster. In shared Drum coverage, Chef can add 6 percentage points to the strongest Drum or Hive boost.",
           "path": "Extra Tools"
         },
         {
@@ -1515,7 +1515,7 @@
         },
         {
           "name": "Feast of Friends",
-          "help": "Give higher speed to allies in a busy fight.",
+          "help": "Nearby allies attack 25% faster for eight seconds. In shared Drum coverage, Chef can add 12.5 percentage points.",
           "path": "Extra Tools"
         }
       ]
@@ -1524,12 +1524,12 @@
       "name": "Darrilla, Stormheart",
       "address": "defender-darrilla-stormheart",
       "tag": "One hero and one big storm",
-      "description": "Darrilla's lightning jumps between thieves and strikes carriers harder. At 10/10, tap the lightning badge to slow and weaken thieves across the field.",
+      "description": "Darrilla's lightning jumps between thieves and strikes carriers harder. With Sunlight on, regular lightning can reach the whole map.",
       "art": "/assets/images/bananarilla-guide/defender-darrilla-stormheart.webp",
       "max_art": "/assets/images/bananarilla-guide/max-darrilla-stormheart.webp",
-      "place": "Near your main team so Warm Spark boosts nearby Rillas.",
-      "pair": "Trigger the storm just before a crowd reaches an important bend, or when loaded carriers are approaching the exit. New arrivals are affected too.",
-      "note": "A regular storm lasts 12 game seconds and recharges in 60. In Freeplay, you can buy automation or bank extra manual charges.",
+      "place": "Put him near your main team for Warm Spark and near a busy return path for rescues.",
+      "pair": "Use Strongest for a sturdy wagon or try Carrying Bananas for loaded carriers. Target chooses the first regular lightning hit. Storm the field as thieves enter strong coverage or approach an exit.",
+      "note": "A storm lasts 12 game seconds, or 24 with Double Attacks. It slows real thieves by 30% and makes them take 25% more damage from allies. New arrivals are affected. The regular recharge is 60 seconds, and the cargo rescue is local.",
       "counters": [
         {
           "name": "Capybara Caravan",
@@ -1550,7 +1550,7 @@
       "upgrades": [
         {
           "name": "Thunder Reach",
-          "help": "Extend normal lightning reach from 4.4 to 5.2 tiles.",
+          "help": "Extend ordinary lightning and nearby support reach. With Sunlight, regular lightning covers the whole map.",
           "path": "Main Power"
         },
         {
@@ -1590,12 +1590,12 @@
         },
         {
           "name": "Darrilla Ascendant",
-          "help": "Raise normal lightning to 55 on impact and 27 per jump.",
+          "help": "Raise normal lightning to 36 base damage on its first hit and 13 per jump.",
           "path": "Main Power"
         },
         {
           "name": "Heart of the Jungle",
-          "help": "Call a 12-second storm. Thieves move 30% slower and take 25% more damage from attacks. Stormheart can rescue up to five bananas from nearby carriers on activation.",
+          "help": "Call a 12-second storm, or 24 with Double Attacks. Thieves move 30% slower and take 25% more damage from other Rillas. Rescues up to five nearby bananas on activation.",
           "path": "Extra Tools"
         }
       ]
@@ -1710,7 +1710,7 @@
         },
         {
           "name": "Grow the attack cluster",
-          "help": "Drum, Chef and Hive help attacks come faster, with the strongest current speed boost applying. Chef also brings jam and a limited coupon. Put support where it reaches several busy fighters."
+          "help": "Give several busy attackers shared Chef and Drum coverage. Chef can add half its speed bonus to the strongest Drum or Hive boost and also brings jam and a limited coupon."
         },
         {
           "name": "Example field",
@@ -1736,7 +1736,7 @@
         },
         {
           "name": "Give the Suns more time",
-          "help": "Drum improves beam damage through attack speed. Chef’s jam slows ground groups and Chef helps powers recharge. Tide can push a loaded ground thief back into fire. In a two-wagon round, the wagons enter with separate crews, but both can be on the trail together."
+          "help": "Drum speeds up the beam, and Chef can add another boost in the same coverage. Chef's jam and Tide's push can keep loaded ground thieves in reach. Two wagons enter with separate crews and can share the trail."
         },
         {
           "name": "Catch bell and cargo",
@@ -2352,7 +2352,7 @@
     },
     {
       "name": "Double Attacks (2,000,000 coins per type)",
-      "help": "In Freeplay, max every placed Rilla of a type to 10/10. Buy from its upgrade panel or Select All. Only the bonus attack uses the paired rule: First with Last, Closest with Farthest, and Strongest with Carrying Bananas. New Rillas of that type gain it at 10/10."
+      "help": "In Freeplay, max every placed Rilla of a type to 10/10 and buy from its upgrade panel or Select All. The extra attack pairs First with Last, Closest with Farthest, and Strongest with Carrying Bananas. Darrilla’s storms also go from 12 to 24 game seconds."
     },
     {
       "name": "Extra Storm (1,000,000 coins per charge)",
@@ -2364,11 +2364,33 @@
     },
     {
       "name": "Sunlight (5,000,000 coins)",
-      "help": "Buy from the sun icon in the Freeplay defender panel. Sunlight adds 75% to attack, splash and support reach. Use the same icon to toggle it. Sun rays behind the score panel show when it is active."
+      "help": "Buy from the sun icon in the Freeplay defender panel. Sunlight adds 60% to attack, splash and support reach and gives Darrilla full-map attack reach. Use the same icon to toggle it."
     },
     {
       "name": "Rilla Defenses 10× (1,000,000 coins)",
       "help": "Buy from the Rilla Defenses panel in Freeplay. The run-wide boost multiplies launcher damage, snare slow strength and Watch Lantern reach by 10. Existing damage and slow caps still apply."
+    }
+  ],
+  "field_choices": [
+    {
+      "name": "Check what the wider rings reach",
+      "help": "Sunlight adds 60% to Rilla reach. A ring may now cover both the approach to the stash and the return route. Check targeting after you toggle Sunlight. A wider ring gives each Rilla more thieves to choose from."
+    },
+    {
+      "name": "Give nearby Rillas different jobs",
+      "help": "Try Strongest on attackers with time to wear down sturdy thieves. Near an exit, try Carrying Bananas on a few Rillas so they go after the biggest haul. Compare the bananas lost over a round before changing the whole group. On split paths, check each escape separately."
+    },
+    {
+      "name": "Compare swaps at one spot",
+      "help": "Open Stats, then Find a Swap, and choose a thief. Compare zooms to one Cannon. Try next changes the replacement preview without buying it. Compare the green reach with the gold Cannon ring, check the cost after refund, and look for any ground left open."
+    },
+    {
+      "name": "Judge the team by what it saved",
+      "help": "Catches show who made the finishing hit. A Rilla can help by slowing a carrier, making it easier to damage, or speeding up allies. Ice can freeze a group for the Cannons. Chef and Drum can speed up the same attackers where their coverage overlaps. Check bananas lost alongside catches."
+    },
+    {
+      "name": "Aim Darrilla’s lightning and time his storm",
+      "help": "Sunlight gives his regular lightning full-map reach. Strongest can focus a durable wagon, and Carrying Bananas can target a large haul. At 10/10, his storm spans the map, lasting 24 seconds with Double Attacks. Place him near allies for Warm Spark or near carriers for the rescue."
     }
   ]
 }

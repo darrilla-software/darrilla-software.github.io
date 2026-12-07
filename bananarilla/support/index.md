@@ -68,18 +68,42 @@ capabilities), and no selection opens the general Defenders/Thieves guide.
 
 Use **Target** on a placed Rilla to select First, Last, Closest, Farthest,
 Strongest or Carrying Bananas. First and Last follow the full trip to the stash
-and back. Closest and Farthest measure distance from that Rilla. The paired
-priority applies exclusively to the bonus attack from Double Attacks.
+and back. Closest and Farthest measure distance from that Rilla. Strongest looks
+for the most remaining health, and Carrying Bananas favors the largest haul.
+With Sunlight on, each Rilla may see more of both legs. Try changing the
+targeting of a few Rillas near an escape and compare bananas lost over a round.
+The paired priority applies exclusively to the bonus attack from Double Attacks.
+
+## How can I compare replacements on a crowded map?
+
+Open **Stats → Find a Swap** and choose a thief to cover. **Compare** opens a
+zoomed view of the exact Coconut Cannon. Use **Try next** to preview other
+Rillas at the same spot. Gold shows the Cannon’s reach and green shows the
+selected replacement’s. Check the upgrade cost after the refund, new trail
+coverage, and how much ground the swap would leave open. You can try each
+option while paused before making a purchase.
+
+## How do Chef and Drum help the same team?
+
+Put busy attackers where they receive both **Orchard Chef** and **Drum Captain**
+support. Chef’s Energy Bites can add 6 percentage points to the strongest
+Drum or Hive speed boost in shared Drum coverage. Feast raises the contribution
+to 12.5 for eight seconds. If Chef’s full boost would be stronger on its own,
+that full boost applies. Extra Chefs or Drums can cover different groups.
 
 ## Where can I find additional purchases?
 
 Open **Additional Purchases** in Settings or the Field Guide. In Freeplay, tap
-the sun icon to buy **Sunlight** for 5,000,000 coins and to toggle its 75% bonus
+the sun icon to buy **Sunlight** for 5,000,000 coins and to toggle its 60% bonus
 to attack, splash and support range. Sun rays behind the score panel show when
-it is active.
+it is active. Select a Rilla after toggling to see its current reach. Try
+different targeting and support placements when the larger rings overlap
+multiple trail sections. With Sunlight on, Darrilla’s regular lightning can
+reach any eligible thief on the map from any placement.
 
 Double Attacks is available from a type’s upgrade panel or **Select All** once
-every placed Rilla of that type is at 10/10. Buy extra Stormheart charges with
+every placed Rilla of that type is at 10/10. For Darrilla it also extends
+Heart of the Jungle from 12 to 24 game seconds. Buy extra Stormheart charges with
 **+Storm** in the defender panel and tap the lightning bolt to spend them. The
 bolt shows your remaining charges and works even while a storm is active.
 The [strategy guide lists prices and all Freeplay purchases](/bananarilla/strategy/#additional-purchases).
@@ -101,10 +125,18 @@ The tester build shows **Challenges (Coming Soon)**. When Challenges opens,
 pick a playable map and difficulty in **Adventure Maps**, then choose a card.
 [Preview each card and its reward](/bananarilla/challenges/).
 
-## Where can I try Darrilla?
+## How should I use Darrilla and his storm?
 
-Try him in **Sandbox**, where all upgrades are available. See his upgrade order,
-attack reach and storm timing in the [Darrilla entry](/bananarilla/strategy/#defender-darrilla-stormheart).
+Try him in **Sandbox**, where all upgrades are available. **Target** selects
+the first thief hit by regular lightning. Try **Strongest** for a tough wagon
+or **Carrying Bananas** for a large haul. Keep him near allies if you want
+them to benefit from Warm Spark, even when Sunlight gives him full-map attacks.
+
+His storm covers the whole map for 12 game seconds, or 24 with Double Attacks.
+It slows thieves by 30% and lets other Rillas deal 25% more damage. Trigger it as a crew
+enters your best coverage or as loaded thieves near an exit. The rescue on
+activation reaches nearby carriers. Targeting controls regular lightning and
+the storm has its own timing. See [Darrilla’s upgrade order](/bananarilla/strategy/#defender-darrilla-stormheart).
 
 ## How do I pause, change speed or turn off sound?
 
