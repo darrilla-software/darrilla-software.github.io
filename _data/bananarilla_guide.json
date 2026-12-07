@@ -2381,8 +2381,15 @@
       "help": "Try Strongest on attackers with time to wear down sturdy thieves. Near an exit, try Carrying Bananas on a few Rillas so they go after the biggest haul. Compare the bananas lost over a round before changing the whole group. On split paths, check each escape separately."
     },
     {
-      "name": "Compare swaps at one spot",
-      "help": "Open Stats, then Find a Swap, and choose a thief. Compare zooms to one Cannon. Try next changes the replacement preview without buying it. Compare the green reach with the gold Cannon ring, check the cost after refund, and look for any ground left open."
+      "name": "Find a Swap",
+      "address": "find-a-swap",
+      "help": "A swap puts a new Rilla in your Cannon’s spot. For example, a Kite Ranger can hit flying thieves like Pirate Parrot.",
+      "steps": [
+        "Tap Stats (the bar chart), then Find a Swap. Use Pick another thief to choose a different thief.",
+        "Tap See the spot. The game points to the Cannon and tells you why the new Rilla might help.",
+        "Tap Another Rilla to try a different choice if the button is there.",
+        "Tap Swap this spot to see the exact price. Tap Swap now to make the change, or Keep Cannon to go back."
+      ]
     },
     {
       "name": "Judge the team by what it saved",

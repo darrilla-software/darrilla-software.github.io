@@ -67,9 +67,18 @@ stylesheet: /assets/css/bananarilla-guide.css
     <h2>Targeting and swaps</h2>
     <div class="strategy-entries">
       {% for item in guide.field_choices %}
-      <details class="strategy-entry strategy-rule" data-guide-entry>
+      <details class="strategy-entry strategy-rule"{% if item.address %} id="{{ item.address | escape }}"{% endif %} data-guide-entry>
         <summary><strong>{{ item.name | escape }}</strong></summary>
-        <div class="strategy-entry-body"><p>{{ item.help | escape }}</p></div>
+        <div class="strategy-entry-body">
+          <p>{{ item.help | escape }}</p>
+          {% if item.steps %}
+          <ol>
+            {% for step in item.steps %}
+            <li>{{ step | escape }}</li>
+            {% endfor %}
+          </ol>
+          {% endif %}
+        </div>
       </details>
       {% endfor %}
     </div>

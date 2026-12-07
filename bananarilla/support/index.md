@@ -74,14 +74,15 @@ With Sunlight on, each Rilla may see more of both legs. Try changing the
 targeting of a few Rillas near an escape and compare bananas lost over a round.
 The paired priority applies exclusively to the bonus attack from Double Attacks.
 
-## How can I compare replacements on a crowded map?
+## How do I swap a Rilla?
 
-Open **Stats → Find a Swap** and choose a thief to cover. **Compare** opens a
-zoomed view of the exact Coconut Cannon. Use **Try next** to preview other
-Rillas at the same spot. Gold shows the Cannon’s reach and green shows the
-selected replacement’s. Check the upgrade cost after the refund, new trail
-coverage, and how much ground the swap would leave open. You can try each
-option while paused before making a purchase.
+{% assign swap = site.data.bananarilla_guide.field_choices | where: 'address', 'find-a-swap' | first %}
+<p>{{ swap.help | escape }}</p>
+<ol>
+  {% for step in swap.steps %}
+  <li>{{ step | escape }}</li>
+  {% endfor %}
+</ol>
 
 ## How do Chef and Drum help the same team?
 

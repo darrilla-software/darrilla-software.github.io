@@ -84,6 +84,9 @@ class Guide:
     def list_blocks(self, entries, y, color=TEAL):
         for entry in entries:
             y = self.block(entry['name'], entry['help'], y, color)
+            for index, step in enumerate(entry.get('steps', ()), 1):
+                self.text(f'{index}.', LEFT + 19, y, 15, size=11.5, bold=True, color=color)
+                y = self.text(step, LEFT + 36, y, BODY - 50, size=11.5) + 5
         return y
 
     def linked_label(self, label, x, top, width, anchor):
