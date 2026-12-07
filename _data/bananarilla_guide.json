@@ -2356,7 +2356,7 @@
     },
     {
       "name": "Extra Storm (1,000,000 coins per charge)",
-      "help": "Buy charges with +Storm on the Freeplay defender panel. Once Stormheart is at 10/10, tap the charge count by the lightning badge during a round to use one, even during the regular recharge. Let any active storm finish first. Auto Stormheart leaves bought charges for you to use."
+      "help": "Buy charges with +Storm in the Freeplay defender panel. Once Stormheart is at 10/10, the lightning bolt shows your remaining charges. Tap the bolt to fire a regular storm when ready or spend a charge during recharge, even while a storm is active. Auto Stormheart saves these charges for manual use."
     },
     {
       "name": "Auto Stormheart (10,000,000 coins)",
@@ -2364,7 +2364,7 @@
     },
     {
       "name": "Sunlight (5,000,000 coins)",
-      "help": "Buy from the sun icon in the Freeplay defender panel. Sunlight adds 50% to attack, splash and support reach. Use the same icon to toggle it. Sun rays behind the score panel show when it is active."
+      "help": "Buy from the sun icon in the Freeplay defender panel. Sunlight adds 75% to attack, splash and support reach. Use the same icon to toggle it. Sun rays behind the score panel show when it is active."
     },
     {
       "name": "Rilla Defenses 10× (1,000,000 coins)",

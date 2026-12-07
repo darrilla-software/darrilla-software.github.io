@@ -73,10 +73,15 @@ priority applies exclusively to the bonus attack from Double Attacks.
 
 ## Where can I find additional purchases?
 
-Open **Additional Purchases** in Settings or the Field Guide. In Freeplay,
+Open **Additional Purchases** in Settings or the Field Guide. In Freeplay, tap
+the sun icon to buy **Sunlight** for 5,000,000 coins and to toggle its 75% bonus
+to attack, splash and support range. Sun rays behind the score panel show when
+it is active.
+
 Double Attacks is available from a type’s upgrade panel or **Select All** once
 every placed Rilla of that type is at 10/10. Buy extra Stormheart charges with
-**+Storm** in the defender panel and spend them manually by the lightning badge.
+**+Storm** in the defender panel and tap the lightning bolt to spend them. The
+bolt shows your remaining charges and works even while a storm is active.
 The [strategy guide lists prices and all Freeplay purchases](/bananarilla/strategy/#additional-purchases).
 
 ## How do I open more maps and earn mastery?
