@@ -94,6 +94,13 @@ that full boost applies. Extra Chefs or Drums can cover different groups.
 
 ## Where can I find additional purchases?
 
+In purchase-test builds, open **Test Purchases** from the title screen,
+Settings or the Field Guide. The $1.99 test options cover Double Attacks,
+Sunlight, Auto Lightning, and Team Tuning with Find a Swap. **Unlock All**
+tests the $4.99 bundle. Use the simulated store or your platform’s authorized
+test account. See the [strategy guide](/bananarilla/strategy/#additional-purchases)
+for what each unlock does.
+
 Open **Additional Purchases** in Settings or the Field Guide. In Freeplay, tap
 the sun icon to buy **Sunlight** for 5,000,000 coins and to toggle its 60% bonus
 to attack, splash and support range. Sun rays behind the score panel show when

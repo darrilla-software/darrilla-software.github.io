@@ -137,6 +137,10 @@ def render_strategy(file, data):
             'Give each part of the trail the help it needs.', 'targeting-and-swaps')
     g.end(g.list_blocks(data['field_choices'], 117))
 
+    g.start('Test builds', 'Region selection and Bubble support',
+            'Try these options in builds that include them.', 'test-field-choices')
+    g.end(g.list_blocks(data['test_field_choices'], 117))
+
     for entry in data['defenders']:
         g.start('Defenders', entry['name'], entry['tag'], entry['address'])
         g.box(LEFT, 122, BODY, 119, PALE, 12)

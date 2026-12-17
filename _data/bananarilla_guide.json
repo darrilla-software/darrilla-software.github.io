@@ -2367,8 +2367,22 @@
       "help": "Buy from the sun icon in the Freeplay defender panel. Sunlight adds 60% to attack, splash and support reach and gives Darrilla full-map attack reach. Use the same icon to toggle it."
     },
     {
-      "name": "Rilla Defenses 10× (1,000,000 coins)",
-      "help": "Buy from the Rilla Defenses panel in Freeplay. The run-wide boost multiplies launcher damage, snare slow strength and Watch Lantern reach by 10. Existing damage and slow caps still apply."
+      "name": "Map Defense Power",
+      "help": "In newer builds, open Rilla Defenses to buy 1,000× directly for 25,000,000 coins. Earlier builds use the 10× and 100× tiers. Map launchers soften the first 20% of a thief’s health. Snares can slow thieves to 40% speed. Watch Lantern coverage also grows."
+    },
+    {
+      "name": "Test Purchases",
+      "help": "In purchase-test builds, try Double Attacks for all fully upgraded Rillas, Sunlight, Auto Lightning, or Team Tuning with Find a Swap at test prices of $1.99 each. Unlock All tests the $4.99 bundle. Simulated transactions and transactions in Apple or Google’s test environment are free."
+    }
+  ],
+  "test_field_choices": [
+    {
+      "name": "Select one type in part of the map",
+      "help": "Tap a placed Rilla, open Select All, then choose Select in area if it appears. Drag a box around the group. Aim at, Upgrade and Sell apply to the matching Rillas in that box. Redraw area lets you select a different region of the same type."
+    },
+    {
+      "name": "Use Sky Bubbles where Cannon blasts land",
+      "help": "In builds with Cannon splash against held flyers, a flyer caught by Sky Bubbles takes 25% Cannon splash while its hold lasts. Aim Cannons at ground thieves and use Bubbles where flyers cross the same blast zones. One Bubble Alchemist can hold several nearby flyers, so add more where holds leave gaps."
     }
   ],
   "field_choices": [
