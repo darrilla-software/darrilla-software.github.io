@@ -129,17 +129,17 @@ def render_strategy(file, data):
             'Open the Mastery Book from the Adventure Maps screen.', 'mastery')
     g.end(g.list_blocks(data['adventure'][5:], 117))
 
-    g.start('Freeplay', 'Additional purchases',
-            'Earn coins in a run and spend them on your defenses.', 'additional-purchases')
+    g.start('Adventure and Sandbox', 'Additional purchases',
+            'Try the test shop and see what coins buy in a run.', 'additional-purchases')
     g.end(g.list_blocks(data['purchases'], 117))
 
     g.start('Field strategy', 'Targeting and swaps',
             'Give each part of the trail the help it needs.', 'targeting-and-swaps')
     g.end(g.list_blocks(data['field_choices'], 117))
 
-    g.start('Test builds', 'Region selection and Bubble support',
-            'Try these options in builds that include them.', 'test-field-choices')
-    g.end(g.list_blocks(data['test_field_choices'], 117))
+    g.start('Field strategy', 'Air coverage and placement',
+            'Give each flyer a counter and make room for your team.', 'field-tools')
+    g.end(g.list_blocks(data['field_tools'], 117))
 
     for entry in data['defenders']:
         g.start('Defenders', entry['name'], entry['tag'], entry['address'])

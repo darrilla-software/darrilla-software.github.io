@@ -66,13 +66,25 @@ The circular **?** button changes with your selection. A roster defender shows
 its full progression, a placed defender shows its next upgrade (or its completed
 capabilities), and no selection opens the general Defenders/Thieves guide.
 
-Use **Target** on a placed Rilla to select First, Last, Closest, Farthest,
-Strongest or Carrying Bananas. First and Last follow the full trip to the stash
-and back. Closest and Farthest measure distance from that Rilla. Strongest looks
-for the most remaining health, and Carrying Bananas favors the largest haul.
-With Sunlight on, each Rilla may see more of both legs. Try changing the
-targeting of a few Rillas near an escape and compare bananas lost over a round.
-The paired priority applies exclusively to the bonus attack from Double Attacks.
+Use **Target** to choose First, Last, Closest, Strongest, Carrying Bananas, or
+Air First. First and Last follow the full trip to the stash and back. Closest
+measures distance from the Rilla. Strongest looks for the most remaining
+health. Carrying Bananas favors the largest haul. Air First puts reachable
+flyers first across the volley and otherwise uses First. Rilla types that gain
+air attacks through upgrades can select Air First before they buy those upgrades.
+
+Coconut Cannons aim at ground thieves. If an upgraded Bubble Alchemist holds
+a flyer low with **Sky Bubbles**, it can take 25% of normal Cannon splash damage
+while it is held inside the blast. Use air attackers such as Kites or Ninjas
+for the rest of the air route.
+
+## How do I select or fill part of the map?
+
+Tap a placed Rilla, pick **Select All**, then choose **Select in area…** and
+drag a box. Upgrade, retarget or sell the matching Rillas inside it. For a
+dense whole-map fill, choose **Fill… → Whole map → Packed**, enable
+**Move blocking Rillas** and tap **Fill All**. This can move your existing
+team while keeping each Rilla’s type, upgrades and targeting.
 
 ## How do I swap a Rilla?
 
@@ -94,27 +106,23 @@ that full boost applies. Extra Chefs or Drums can cover different groups.
 
 ## Where can I find additional purchases?
 
-In purchase-test builds, open **Test Purchases** from the title screen,
-Settings or the Field Guide. The $1.99 test options cover Double Attacks,
-Sunlight, Auto Lightning, and Team Tuning with Find a Swap. **Unlock All**
-tests the $4.99 bundle. Use the simulated store or your platform’s authorized
-test account. See the [strategy guide](/bananarilla/strategy/#additional-purchases)
-for what each unlock does.
+Open **Test Purchases** from the title screen, Settings or the Field Guide.
+The U.S. test prices are $1.99 each for Double Attacks, Sunlight, Auto
+Lightning, and Team Tuning with Find a Swap. **Unlock All** is $4.99. On
+Android, use a Google Play license tester account and a test payment method.
+On iOS, use TestFlight. **Restore Purchases** refreshes your store test unlocks.
 
-Open **Additional Purchases** in Settings or the Field Guide. In Freeplay, tap
-the sun icon to buy **Sunlight** for 5,000,000 coins and to toggle its 60% bonus
-to attack, splash and support range. Sun rays behind the score panel show when
-it is active. Select a Rilla after toggling to see its current reach. Try
-different targeting and support placements when the larger rings overlap
-multiple trail sections. With Sunlight on, Darrilla’s regular lightning can
-reach any eligible thief on the map from any placement.
+In eligible runs, use the sun icon to toggle **Sunlight**. It adds 60% to
+attack, splash and support reach. Sun rays behind the score panel show when
+it is on. Darrilla’s regular lightning can then reach any eligible thief
+on the map. **Double Attacks** keeps each fully upgraded Rilla’s selected
+target and boosts its regular attack. It also extends Darrilla’s storm from
+12 to 24 game seconds. Tap **AUTO** below the lightning bolt to toggle Auto
+Lightning once Darrilla is at 10/10.
 
-Double Attacks is available from a type’s upgrade panel or **Select All** once
-every placed Rilla of that type is at 10/10. For Darrilla it also extends
-Heart of the Jungle from 12 to 24 game seconds. Buy extra Stormheart charges with
-**+Storm** in the defender panel and tap the lightning bolt to spend them. The
-bolt shows your remaining charges and works even while a storm is active.
-The [strategy guide lists prices and all Freeplay purchases](/bananarilla/strategy/#additional-purchases).
+Buy extra charges with **+Storm** and tap the lightning bolt to spend one
+during recharge. For map launchers, snares and Watch Lantern reach, buy
+the 1,000× coin boost in **Rilla Defenses**. [See all power and coin prices](/bananarilla/strategy/#additional-purchases).
 
 ## How do I open more maps and earn mastery?
 
@@ -149,7 +157,7 @@ the storm has its own timing. See [Darrilla’s upgrade order](/bananarilla/stra
 ## How do I pause, change speed or turn off sound?
 
 During a round, **Play/Pause** freezes or resumes the action. Between rounds,
-Play begins the next one. Tap the adjacent speed control to cycle from **1× to 12×**.
+Play begins the next one. Tap the adjacent speed control to cycle from **1× to 24×**.
 Open the **gear** for Settings, including **Sound** and **Calm motion**. Crowded
 rounds use quieter, less frequent combat cues and prioritize theft and banana
 escape sounds. Settings also lets you reopen the instructions or save and return

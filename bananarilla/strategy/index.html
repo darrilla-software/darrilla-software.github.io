@@ -52,7 +52,7 @@ stylesheet: /assets/css/bananarilla-guide.css
 
   <section class="strategy-section" id="additional-purchases" data-guide-section>
     <h2>Additional purchases</h2>
-    <p>Spend earned coins to strengthen your team. Purchase-test builds also let testers try permanent unlocks without a charge.</p>
+    <p>Spend earned coins on map defenses and extra storms. Purchase-test builds let testers try one-time feature unlocks.</p>
     <div class="strategy-entries">
       {% for item in guide.purchases %}
       <details class="strategy-entry strategy-rule" data-guide-entry>
@@ -66,7 +66,7 @@ stylesheet: /assets/css/bananarilla-guide.css
   <section class="strategy-section" id="targeting-and-swaps" data-guide-section>
     <h2>Targeting and swaps</h2>
     <div class="strategy-entries">
-      {% assign field_choices = guide.field_choices | concat: guide.test_field_choices %}
+      {% assign field_choices = guide.field_choices | concat: guide.field_tools %}
       {% for item in field_choices %}
       <details class="strategy-entry strategy-rule"{% if item.address %} id="{{ item.address | escape }}"{% endif %} data-guide-entry>
         <summary><strong>{{ item.name | escape }}</strong></summary>

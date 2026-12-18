@@ -728,7 +728,7 @@
       "art": "/assets/images/bananarilla-guide/defender-bubble-alchemist.webp",
       "max_art": "/assets/images/bananarilla-guide/max-bubble-alchemist.webp",
       "place": "Build near a tight bend or a short flight path you need covered.",
-      "pair": "Let Sun build up a beam or let Coconut splash the group while it is held.",
+      "pair": "Give Sun time to build its beam, or hold flyers low where Cannon blasts land.",
       "note": "Bosses resist long holds. Bubbles pay off when they give another Rilla time to land hits.",
       "counters": [
         {
@@ -775,7 +775,7 @@
         },
         {
           "name": "Sky Bubbles",
-          "help": "Hold a flyer when you need air control.",
+          "help": "Hold flyers low enough for reduced Cannon splash.",
           "path": "Extra Tools"
         },
         {
@@ -968,7 +968,7 @@
       "art": "/assets/images/bananarilla-guide/defender-kite-ranger.webp",
       "max_art": "/assets/images/bananarilla-guide/max-kite-ranger.webp",
       "place": "Cover a long flight path or a carrier lane behind your main defense.",
-      "pair": "Put one Kite where it can mark targets for Sun or Ninja. Use Carrying most when loaded flyers get through.",
+      "pair": "Use Air First when flyers get through. Kite marks targets for Sun and Ninja.",
       "note": "Use Sun for long sustained hits on a slow wagon. Kite earns its slot when range, air control or the mark matters.",
       "counters": [
         {
@@ -2317,8 +2317,8 @@
       "help": "The stash stays full. Only bananas carried out of the map reduce your reserve. Rescue powers can take all but one banana from each carrier. A capture returns everything the thief still carries."
     },
     {
-      "name": "Earn Harvest Bananas",
-      "help": "Keep one Rilla of each type at upgrade 1 or higher and max out both Rilla Defenses. Harvest earns one banana per 24 game seconds of qualifying play. In Freeplay, Harvest refills your reserve up to its starting amount."
+      "name": "Try Harvest Bananas in Sandbox",
+      "help": "Keep one Rilla of each type at upgrade 1 or higher and max out both Rilla Defenses. In Sandbox, Harvest earns one banana per 24 game seconds of qualifying play. In Sandbox Freeplay, it refills your reserve up to its starting amount."
     },
     {
       "name": "Open the next group",
@@ -2347,57 +2347,47 @@
   ],
   "purchases": [
     {
-      "name": "Choose one targeting priority",
-      "help": "Your Rilla uses one selected priority for its normal attack. First and Last pick the front and tail of the round trip. Closest and Farthest measure distance from the Rilla within reach. Strongest prefers the most remaining health. Carrying Bananas prefers the biggest haul."
+      "name": "Test Purchases",
+      "help": "Open Test Purchases from the title screen, Settings, or the Field Guide. The U.S. test prices are $1.99 each for Double Attacks, Sunlight, Auto Lightning, and Team Tuning with Find a Swap, or $4.99 for Unlock All. Use Restore Purchases to recover store test unlocks. On Google Play, use a license tester account and a test payment method."
     },
     {
-      "name": "Double Attacks (2,000,000 coins per type)",
-      "help": "In Freeplay, max every placed Rilla of a type to 10/10 and buy from its upgrade panel or Select All. The extra attack pairs First with Last, Closest with Farthest, and Strongest with Carrying Bananas. Darrilla’s storms also go from 12 to 24 game seconds."
+      "name": "Double Attacks",
+      "help": "The test unlock covers every Rilla type at 10/10. Each regular attack keeps its selected target and doubles damage, reach, target limits and control effects. Darrilla’s storm lasts 24 game seconds. In builds that use earned coins, buy the power for 2,000,000 coins per type."
+    },
+    {
+      "name": "Sunlight",
+      "help": "Use the sun icon in the defender panel to toggle the 60% increase to attack, splash and support reach. Darrilla’s regular lightning reaches the entire map. In builds that use earned coins, Sunlight costs 5,000,000 coins."
+    },
+    {
+      "name": "Auto Lightning",
+      "help": "Toggle AUTO below the lightning badge to let a 10/10 Darrilla time his regular storms. In builds that use earned coins, Auto Stormheart costs 10,000,000 coins."
     },
     {
       "name": "Extra Storm (1,000,000 coins per charge)",
-      "help": "Buy charges with +Storm in the Freeplay defender panel. Once Stormheart is at 10/10, the lightning bolt shows your remaining charges. Tap the bolt to fire a regular storm when ready or spend a charge during recharge, even while a storm is active. Auto Stormheart saves these charges for manual use."
-    },
-    {
-      "name": "Auto Stormheart (10,000,000 coins)",
-      "help": "Buy automation from the storm icon in the Freeplay defender panel. Toggle AUTO below the lightning badge to let Stormheart time his regular storms. AUTO is highlighted when enabled."
-    },
-    {
-      "name": "Sunlight (5,000,000 coins)",
-      "help": "Buy from the sun icon in the Freeplay defender panel. Sunlight adds 60% to attack, splash and support reach and gives Darrilla full-map attack reach. Use the same icon to toggle it."
+      "help": "Buy charges with +Storm in the defender panel. Once Darrilla is at 10/10, use the lightning bolt to cast a regular storm or spend a charge during recharge. Auto Lightning saves extra charges for manual use."
     },
     {
       "name": "Map Defense Power",
-      "help": "In newer builds, open Rilla Defenses to buy 1,000× directly for 25,000,000 coins. Earlier builds use the 10× and 100× tiers. Map launchers soften the first 20% of a thief’s health. Snares can slow thieves to 40% speed. Watch Lantern coverage also grows."
-    },
-    {
-      "name": "Test Purchases",
-      "help": "In purchase-test builds, try Double Attacks for all fully upgraded Rillas, Sunlight, Auto Lightning, or Team Tuning with Find a Swap at test prices of $1.99 each. Unlock All tests the $4.99 bundle. Simulated transactions and transactions in Apple or Google’s test environment are free."
-    }
-  ],
-  "test_field_choices": [
-    {
-      "name": "Select one type in part of the map",
-      "help": "Tap a placed Rilla, open Select All, then choose Select in area if it appears. Drag a box around the group. Aim at, Upgrade and Sell apply to the matching Rillas in that box. Redraw area lets you select a different region of the same type."
-    },
-    {
-      "name": "Use Sky Bubbles where Cannon blasts land",
-      "help": "In builds with Cannon splash against held flyers, a flyer caught by Sky Bubbles takes 25% Cannon splash while its hold lasts. Aim Cannons at ground thieves and use Bubbles where flyers cross the same blast zones. One Bubble Alchemist can hold several nearby flyers, so add more where holds leave gaps."
+      "help": "In Rilla Defenses, buy 1,000× for 25,000,000 coins. Map launchers can soften the first 20% of a thief’s health. Snares can slow thieves to 40% speed. Watch Lantern coverage also grows."
     }
   ],
   "field_choices": [
+    {
+      "name": "Choose one targeting priority",
+      "help": "First and Last pick the front and tail of the round trip. Closest picks the nearest thief. Strongest picks the most remaining health. Carrying Bananas favors the biggest haul. Air First puts eligible flyers first across the whole volley, then uses First for any shots left."
+    },
     {
       "name": "Check what the wider rings reach",
       "help": "Sunlight adds 60% to Rilla reach. A ring may now cover both the approach to the stash and the return route. Check targeting after you toggle Sunlight. A wider ring gives each Rilla more thieves to choose from."
     },
     {
       "name": "Give nearby Rillas different jobs",
-      "help": "Try Strongest on attackers with time to wear down sturdy thieves. Near an exit, try Carrying Bananas on a few Rillas so they go after the biggest haul. Compare the bananas lost over a round before changing the whole group. On split paths, check each escape separately."
+      "help": "Try Kites on Air First when loaded flyers escape, Ninjas on Closest for nearby threats, and Cannons on Strongest for tough ground groups. Near an exit, try Carrying Bananas. Change a small group at a time and compare bananas lost. On split paths, check each escape."
     },
     {
       "name": "Find a Swap",
       "address": "find-a-swap",
-      "help": "A swap puts a new Rilla in your Cannon’s spot. For example, a Kite Ranger can hit flying thieves like Pirate Parrot.",
+      "help": "A swap puts a new Rilla in your Cannon’s spot. For example, a Kite Ranger can hit flying thieves like Pirate Parrot. In purchase-test builds, Team Tuning with Find a Swap unlocks both this tool and Compare Teams.",
       "steps": [
         "Tap Stats (the bar chart), then Find a Swap. Use Pick another thief to choose a different thief.",
         "Tap See the spot. The game points to the Cannon and tells you why the new Rilla might help.",
@@ -2412,6 +2402,24 @@
     {
       "name": "Aim Darrilla’s lightning and time his storm",
       "help": "Sunlight gives his regular lightning full-map reach. Strongest can focus a durable wagon, and Carrying Bananas can target a large haul. At 10/10, his storm spans the map, lasting 24 seconds with Double Attacks. Place him near allies for Warm Spark or near carriers for the rescue."
+    }
+  ],
+  "field_tools": [
+    {
+      "name": "Which Rillas can use Air First?",
+      "help": "Ninja, Lantern Scout, Hive Keeper, Kite Ranger, Magnet Mechanic, Sun Prism, Dream Shepherd and Darrilla can hit air from placement. Boomerang Courier, Bubble Alchemist, Mushroom Sage and Tide Caller gain air attacks through Extra Tools upgrades. A fully upgraded Drum Captain reaches air every third beat. All of these types can select Air First before upgrading."
+    },
+    {
+      "name": "Use Sky Bubbles where Cannon blasts land",
+      "help": "A flyer held low by Sky Bubbles takes 25% of normal Coconut Cannon splash damage if it is inside the blast when it lands. Aim Cannons at ground thieves where flyers cross their route. Use air attackers to cover gaps between holds."
+    },
+    {
+      "name": "Select one type in part of the map",
+      "help": "Tap a placed Rilla, open Select All, then choose Select in area and drag a box. Aim at, Upgrade and Sell apply to matching Rillas in the box. Redraw area selects a different region of the same type."
+    },
+    {
+      "name": "Make room for a full team",
+      "help": "Open Fill, choose Whole map and Packed, then turn on Move blocking Rillas and tap Fill All. The game can move the entire team to fit new placements while keeping every existing Rilla’s type, upgrades and targeting. Capacity depends on the map, layout and available coins."
     }
   ]
 }

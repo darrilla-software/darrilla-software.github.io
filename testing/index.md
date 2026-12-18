@@ -26,7 +26,11 @@ for all 40 cards and their first-win rewards.
 
 On Android, sign in with an invited Google account and use the
 [BananaRilla closed-test page](https://play.google.com/apps/testing/com.darrilla.bananarilla).
-On iPhone and iPad, use your personal TestFlight invitation.
+On iPhone and iPad, use your personal TestFlight invitation. BananaRilla
+tester builds use Google demo ads. For checkout testing, open **Test Purchases**
+in a build that offers it. On Android, use a Google Play license tester
+account and choose a test payment method. [Read the purchase instructions](/bananarilla/support/#where-can-i-find-additional-purchases).
+
 [Email us about BananaRilla testing](mailto:darrilla@gmail.com?subject=BananaRilla%20testing).
 
 ## How to join

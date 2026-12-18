@@ -55,10 +55,10 @@ Loaded thieves retrace the trail toward the exit. Rescue powers can recover
 all but one banana from a carrier. Capture the thief to get the rest. The stash
 stays full, and only bananas that escape reduce your reserve.
 
-Keep one fully upgraded Rilla of each of the 20 types on the field to earn
-**Harvest Bananas**. Your team adds one banana to the reserve after every
-36 game seconds of qualifying round play. The reserve can grow above its
-starting amount, such as 167/100 on Hard.
+Sandbox can test **Harvest Bananas**. Field all 20 Rilla types with at least
+one upgrade per type and raise both Rilla Defenses to level 5. Each 24 game
+seconds of qualifying play earns one banana. In Sandbox Freeplay, Harvest
+can refill the reserve to its starting amount.
 
 Keep bananas safe through the final round to earn a medal. Replay to try another
 team or improve your best result. Your map card shows your fewest bananas lost
@@ -81,10 +81,12 @@ with one pile of coins for the whole run.
 **Sandbox** lets you try all 20 Rillas and their upgrades on any map.
 It uses a separate save from Adventure.
 
-Play in landscape, pause when you need to, choose a speed from 1× to 4×, or turn
+Play in landscape, pause when you need to, choose a speed from 1× to 24×, or turn
 on Calm motion. Sound can be switched off separately. Optional instructions can
 be skipped and reopened, and Adventure has its own saved resume on your device.
-The current game works offline, with no ads, purchases or player account.
+Core play works offline and saves on your device. Tester builds use Google
+demo ads and can include a Test Purchases shop. The store and ad features use
+an internet connection.
 
 ## Test BananaRilla
 

@@ -5,26 +5,38 @@ description: How the current BananaRilla Jungle Defense development game handles
 image: /assets/images/bananarilla-icon.webp
 ---
 
-Last updated: November 6, 2026
+Last updated December 18, 2026.
 
 BananaRilla: Jungle Defense is made by Darrilla Software. This policy describes
-the current offline development game, including Adventure and Workshop.
+the current tester builds, including Adventure and Sandbox.
 
 ## Playing the game
 
-The current game works offline and does not require a player account. It does
-not ask for your name, email address, contacts or location to play, or send
-gameplay progress or usage analytics to a Darrilla server.
+Core gameplay works offline and saves progress on your device. BananaRilla
+does not require a Darrilla account or send gameplay progress to a Darrilla
+server. The game does not provide chat or user uploads. Unity's connected
+analytics and cloud diagnostic services are disabled.
 
-The current build has no ads, in-app purchases, chat, user uploads or analytics
-SDKs. Unity's connected analytics, advertising and cloud diagnostic services are
-disabled. Game artwork and sound are bundled locally.
+## Test ads and purchases
+
+Tester builds use Google Mobile Ads demo ad units. When the SDK connects, Google
+may receive information such as IP address, device or account identifiers,
+interactions and diagnostic data. The game uses Google's consent flow where
+it applies. See [Google's Mobile Ads data disclosure](https://developers.google.com/admob/unity/privacy/play-data-disclosure)
+and [Google's privacy policy](https://policies.google.com/privacy).
+
+Purchase-test builds offer simulated or store test transactions. Apple or Google
+handles store accounts, checkout and purchase history under its own policies.
+BananaRilla uses the store's entitlement result to unlock features and remembers
+test unlocks on the device. Darrilla Software does not receive card details from
+the game. See [Apple's privacy policy](https://www.apple.com/legal/privacy/)
+and [Google's privacy policy](https://policies.google.com/privacy).
 
 ## Data on your device
 
 BananaRilla stores its current runs, defender purchases and upgrades, coins,
 bananas, round progress, best results and preferences such as Sound and Calm
-motion locally. Adventure and Workshop have separate saves. Earlier development
+motion locally. Adventure and Sandbox have separate saves. Earlier development
 versions and recovery snapshots may remain on the device to preserve runs.
 
 There is no game account or account-based cloud sync. Your device's backup
@@ -33,18 +45,15 @@ can remove local saves and settings.
 
 ## Testing and diagnostics
 
-Local Android testing continues, and internal Apple TestFlight invitations
-have been issued. Google Play closed testing and external TestFlight beta
-access have not been submitted for review. The [Android test page](https://play.google.com/apps/testing/com.darrilla.bananarilla)
-will provide access only after approval and release. These platforms handle
-their own accounts, installation and platform diagnostics under their policies.
+Test access depends on the invitations and builds available in Google Play
+and TestFlight. These platforms handle their own accounts, installation and
+platform diagnostics under their policies.
 Reports you choose to share through a testing platform may be made available
 to Darrilla Software to investigate problems.
 
 ## Children and families
 
-The current game does not ask for age or collect personal information from
-children to play. It has no ads, purchases or chat. A parent or guardian can
+The game does not ask players to enter their age. A parent or guardian can
 contact us about information sent directly to support.
 
 ## Support messages
