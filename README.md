@@ -39,9 +39,8 @@ exports use optimized images. MonkeyRilla uses its original approved icon.
 The ArrowZilla illustrations are labeled as artwork rather than screenshots.
 FuzzRilla's optimized icon and crew sheet come from `games/fuzzrilla/` in the
 `darrilla-games` repository. The sheet is labeled as character artwork, not a
-gameplay screenshot. Its pages describe the 100-level Android/iPhone/iPad beta
-chapter. Tester menus
-can differ while updates roll out, so help mentions current and earlier labels.
+gameplay screenshot. Its pages describe the endless Android/iPhone/iPad beta
+and distinguish the newer board-size and power rules from build 32.
 FuzzRilla has no ads/purchases/analytics. ArrowZilla pages cover campaign and Daily
 puzzles without freezing an expanding level count. Its iOS copy advertises invited
 TestFlight access, not an unverified public download or a stale review status.

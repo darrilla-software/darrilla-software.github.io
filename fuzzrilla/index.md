@@ -20,38 +20,20 @@ Matching Rillas beat their chests and clear the board. The crew falls into
 place, new faces arrive, and one match can tumble into another. Listen for
 the pop rising in pitch as a chain grows.
 
-## A jungle chapter to beat
+## A jungle puzzle that keeps going
 
-The current beta has **100 designed levels** on Android and iPhone/iPad. Each has
-its own starting board, collection targets and move budget. Collect the
-pictured Rillas before your moves run out.
+Every level has a starting board, collection targets and a move budget.
+Collect the pictured Rillas, clear leafy spaces and free frozen Rillas before
+you run out of moves. A successful slide spends one move, including its full
+cascade. Complete the goals during the last move and you still win.
 
-- **Choose your targets.** A useful match helps fill a collection goal or sets up your next move.
-- **Make cascades count.** A successful slide costs one move; its chain reactions cost no extra moves.
-- **Finish on the last move.** Complete every goal during that turn and the level is yours.
-- **Try another approach.** Retry repeats the same starting puzzle and refill sequence.
+Build 32 uses **6×10** through level 70 and **7×12** from level 71.
+Builds with **Settings → Difficulty** have five selectable board sizes and
+separate records for each size.
 
-There are no Hint or manual Shuffle buttons. If the board has no legal moves,
-the game announces a rearrangement of the same crew, without adding moves or
-collection credit.
-
-The campaign teaches and combines its mechanics in level bands:
-
-- **1–10:** matching and collection.
-- **11–20:** directional Chest Pound drums.
-- **21–30:** leafy ground to clear.
-- **31–40:** Double Chest Pound, clearing a row and column together.
-- **41–50:** Rilla Boom, clearing a surrounding 3×3 area.
-- **51–70:** Frozen Rillas and combined challenges.
-- **71–80:** wider 8×8 boards.
-- **81–90:** Rilla Lightning, hitting one character type across the board.
-- **91–100:** combined jungle capstones.
-
-Powers are helpful, but creating or using them is **never required to win**.
-Collect the pictured crew, clear every leafy patch and free every frozen Rilla.
-Ice wraps around trapped Rillas and locks both their row and column until freed.
-Earlier levels keep their 6×6 boards; the larger puzzles use the same sliding controls.
-Level 100 finishes the chapter.
+The early levels teach drums, leafy ground, bombs, ice and lightning. Level
+101 introduces Darrilla, a giant Rilla who takes up four spaces. After the
+training levels he returns from time to time as you keep playing.
 
 Winning earns **500 bonus points per unused move**. Each target Rilla collected
 above quota earns another **100 points**, on top of match and chain points.

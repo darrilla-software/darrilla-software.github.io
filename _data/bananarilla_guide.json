@@ -2318,7 +2318,7 @@
     },
     {
       "name": "Try Harvest Bananas in Sandbox",
-      "help": "Keep one Rilla of each type at upgrade 1 or higher and max out both Rilla Defenses. In Sandbox, Harvest earns one banana per 24 game seconds of qualifying play. In Sandbox Freeplay, it refills your reserve up to its starting amount."
+      "help": "Field all 20 Rilla types with at least one upgraded Rilla of each type and raise both Rilla Defenses to level 5. Harvest earns one banana per 24 game seconds during Sandbox rounds. Sandbox Freeplay can refill the reserve up to its starting amount after bananas escape."
     },
     {
       "name": "Open the next group",
@@ -2348,27 +2348,23 @@
   "purchases": [
     {
       "name": "Test Purchases",
-      "help": "Open Test Purchases from the title screen, Settings, or the Field Guide. The U.S. test prices are $1.99 each for Double Attacks, Sunlight, Auto Lightning, and Team Tuning with Find a Swap, or $4.99 for Unlock All. Use Restore Purchases to recover store test unlocks. On Google Play, use a license tester account and a test payment method."
+      "help": "Open Test Purchases from the title screen, Settings, or the Field Guide where available. The in-game simulation displays No charge. When testing Google Play checkout, use a license tester account and select a test payment method. Restore Purchases recovers store test unlocks."
     },
     {
       "name": "Double Attacks",
-      "help": "The test unlock covers every Rilla type at 10/10. Each regular attack keeps its selected target and doubles damage, reach, target limits and control effects. Darrilla’s storm lasts 24 game seconds. In builds that use earned coins, buy the power for 2,000,000 coins per type."
+      "help": "Buy this for 2,000,000 coins per type in the upgrade panel or through Select All. In purchase-test builds, unlock it in Test Purchases first. The effect starts at 10/10, keeps the selected target and doubles regular attack damage, reach, target limits and control effects. Darrilla’s storm lasts 24 game seconds."
     },
     {
       "name": "Sunlight",
-      "help": "Use the sun icon in the defender panel to toggle the 60% increase to attack, splash and support reach. Darrilla’s regular lightning reaches the entire map. In builds that use earned coins, Sunlight costs 5,000,000 coins."
+      "help": "Buy for 5,000,000 coins from the sun icon, after unlocking Sunlight in purchase-test builds. Tap the icon again to toggle the 60% increase to attack, splash and support reach. Darrilla’s regular lightning reaches the entire map."
     },
     {
       "name": "Auto Lightning",
-      "help": "Toggle AUTO below the lightning badge to let a 10/10 Darrilla time his regular storms. In builds that use earned coins, Auto Stormheart costs 10,000,000 coins."
+      "help": "With Darrilla at 10/10, buy Auto Stormheart for 10,000,000 coins from the storm controls. In purchase-test builds, unlock Auto Lightning first. Toggle AUTO below the lightning badge to let Darrilla time his regular storms."
     },
     {
       "name": "Extra Storm (1,000,000 coins per charge)",
-      "help": "Buy charges with +Storm in the defender panel. Once Darrilla is at 10/10, use the lightning bolt to cast a regular storm or spend a charge during recharge. Auto Lightning saves extra charges for manual use."
-    },
-    {
-      "name": "Map Defense Power",
-      "help": "In Rilla Defenses, buy 1,000× for 25,000,000 coins. Map launchers can soften the first 20% of a thief’s health. Snares can slow thieves to 40% speed. Watch Lantern coverage also grows."
+      "help": "Buy charges with +Storm in the defender panel. At 10/10, tap the lightning bolt to cast a regular storm or spend a charge during recharge, including while a storm is active. Auto Lightning saves extra charges for manual use."
     }
   ],
   "field_choices": [

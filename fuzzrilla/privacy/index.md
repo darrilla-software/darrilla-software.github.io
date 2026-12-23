@@ -8,8 +8,8 @@ image: /assets/images/fuzzrilla-icon.webp
 Last updated: October 25, 2026
 
 FuzzRilla is a puzzle game made by Darrilla Software. This policy describes
-the current Android and iPhone/iPad beta game, including its 100-level jungle
-chapter. Feature updates may arrive at different times for testers.
+the current Android and iPhone/iPad beta game. Feature updates may arrive at
+different times for testers.
 
 ## Playing the game
 

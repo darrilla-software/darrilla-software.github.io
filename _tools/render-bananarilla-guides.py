@@ -130,7 +130,7 @@ def render_strategy(file, data):
     g.end(g.list_blocks(data['adventure'][5:], 117))
 
     g.start('Adventure and Sandbox', 'Additional purchases',
-            'Try the test shop and see what coins buy in a run.', 'additional-purchases')
+            'Buy powers with Jungle Coins before, between or during rounds.', 'additional-purchases')
     g.end(g.list_blocks(data['purchases'], 117))
 
     g.start('Field strategy', 'Targeting and swaps',

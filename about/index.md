@@ -14,11 +14,11 @@ what's underneath.
 players. It's built for clear timing and quick setup beside a real chess board.
 
 [ArrowZilla](/arrowzilla/) is in beta testing. Clear winding arrows in the right
-order, reveal pictures and take on four Daily challenges.
+order, reveal pictures and take on three Daily challenges.
 
 [FuzzRilla](/fuzzrilla/) is a jungle puzzle in Android and iPhone/iPad beta testing.
-Slide the gorilla crew into matching groups through a 100-level chapter with
-collection, ground and frozen-Rilla goals.
+Slide the crew into matching groups across an endless set of jungle puzzles
+with collection, ground and frozen-Rilla goals.
 
 [MonkeyRilla](/monkeyrilla/) is a game in development. Roam a wide
 jungle, gather bananas and call on monkey helpers for speed, climbing or a dash.
@@ -26,7 +26,8 @@ Its store release is in preparation.
 
 [BananaRilla: Jungle Defense](/bananarilla/) is in development. Place your Rillas
 beside a winding jungle trail, grow their powers and protect the banana cache
-through thirty rounds. Try team ideas in a separate Workshop sandbox.
+through 30, 50 or 70 rounds, depending on difficulty. Try all 20 Rillas and
+their upgrades in a separate Sandbox save.
 
 [Join Android closed testing](/testing/) for ArrowZilla, Chess Clock and FuzzRilla.
 

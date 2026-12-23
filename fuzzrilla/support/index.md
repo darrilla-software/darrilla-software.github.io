@@ -5,8 +5,7 @@ description: How to slide the crew, complete collection goals, and send FuzzRill
 image: /assets/images/fuzzrilla-icon.webp
 ---
 
-FuzzRilla is in beta testing. This page describes the 100-level jungle chapter
-on Android and iPhone/iPad. Features can arrive in different tester updates.
+FuzzRilla is in beta testing. This page describes the endless puzzles on Android and iPhone/iPad. Features can arrive in different tester updates.
 
 [Join Android closed testing](https://play.google.com/apps/testing/com.darrilla.fuzzrilla)
 with your invited Google account. The [testing guide](/testing/) covers enrollment
@@ -43,11 +42,9 @@ A slide that makes no match returns without spending a move. Complete the
 goals during the last move's cascade and you still win. If any goal remains
 when that turn ends and no moves remain, the game offers Retry.
 
-Move budgets range from 8 to 30. All levels from 21 onward allow 30 moves.
-
 ## Where are Hint and Shuffle?
 
-The chapter has no Hint or manual Shuffle buttons. If no legal move remains,
+The game has no Hint or manual Shuffle buttons. If no legal move remains,
 the game announces an automatic rearrangement that preserves the crew already
 on the board. It grants no moves, score or collection credit. If a playable
 arrangement cannot be found, the attempt ends with a Retry option.
@@ -55,12 +52,12 @@ arrangement cannot be found, the attempt ends with a Retry option.
 ## What does Retry do?
 
 Retry restarts the current level with its full move allowance and empty
-collection counts. It uses the same starting board and refill sequence, so you
-can try a different approach. During play, Retry asks for confirmation first.
+collection counts. It uses the same starting puzzle for the chosen board size.
+Bomb destinations can vary, which can change later cascades. During play, Retry asks for confirmation first.
 
 ## What are drums and overgrown ground?
 
-Starting at level 11, a player-made match of five or more can create a drum.
+Starting at level 11, a player-made match of four or more can create a drum.
 A row slide places it at the leftmost matched space on that row; a column slide
 places it at the topmost matched space on that column. A gold outline shows the
 spot before the drum falls with its Rilla. Match that Rilla again to activate it:
@@ -73,18 +70,19 @@ alone does not clear them. Ground begins at level 21. Level 31 introduces Double
 
 ## What are Double Chest Pound, Boom and Lightning?
 
-From level 31, a player-made T or cross of six or more plain Rillas can create
-**Double Chest Pound** (+). Match its Rilla again to clear both its current row
-and column. The matching group must lie on one row and column with at least
-three arms at their junction.
+From level 31, a player-made T or cross of five or more matching Rillas can
+create **Double Chest Pound** (+). Match its Rilla again to clear both its
+current row and column.
 
-From level 41, a compact connected group of six or more identical plain Rillas
-inside a 3×3 area can make **Rilla Boom**. Match the token to clear the surrounding
-3×3 area. The blast stops at board edges instead of wrapping.
+From level 41, build 32 creates **Rilla Boom** when one slide makes two
+separate matches of four or more. The bomb appears on a random unfrozen
+Rilla. Activate it to clear a full 4×4 area. The blast shifts inward near the
+edge. With the newer power rules, a match of five or more can create a
+bomb when it does not qualify for a double drum or Lightning.
 
-From level 81, a connected group of eight or more identical plain Rillas makes
-**Rilla Lightning**, taking priority over the other power shapes. Its large golden
-bolt marks the Rilla: match it again to hit every Rilla of that kind across the board.
+From level 81, a connected match of six or more can make **Rilla Lightning**.
+Match the bolt-marked Rilla again to hit every Rilla of that kind across the
+board. In build 32, a slide that qualifies for a bomb makes the bomb first.
 
 Only the player's initial match creates new powers. Cascades can activate powers,
 and powers hit by other powers also activate. Newly created tokens survive their
@@ -97,17 +95,19 @@ From level 51, chunky ice surrounds mark trapped Rillas. Each frozen Rilla locks
 that frees and collects it.
 
 A drum, double, Boom or Lightning hit only breaks the ice. The Rilla stays on the
-board, earns no collection credit, and leaves any ground beneath it intact.
+board and earns no collection credit. The hit clears leafy ground beneath it.
 Adjacent or diagonal matches do not thaw ice.
 
 Frozen Rillas stay fixed during gravity and automatic rearrangements. Other
 Rillas fall past their cells in column order. Once thawed, a Rilla falls normally.
 Free every frozen Rilla before finishing the level.
 
-## When does the board get bigger?
+## How do I change the board size?
 
-Levels 1–70 use 6×6 boards. Levels 71–100 use **8×8 boards** in the same screen
-area. Whole-line sliding, wrapping and connected matching work as before.
+Build 32 uses **6×10** through level 70 and **7×12** from level 71. If your
+build has **Settings → Difficulty**, choose **6×10**, **7×11**, **8×12**,
+**9×13** or **10×14**. The size you choose applies to a new attempt or Retry.
+Each size has separate records in **My progress**.
 
 ## Why does the result include bonuses?
 
@@ -118,9 +118,11 @@ show the breakdown. A loss receives no unused-move bonus.
 
 ## What happens after level 100?
 
-The game shows **Chapter complete**. You can replay the final level or start
-the chapter again. Earlier chapter completions can continue into the added levels
-without resetting overall scores or statistics.
+Level 101 introduces **Darrilla**. He occupies a 2×2 block, so sliding through
+him moves two rows or columns together. His rainbow form can match any kind
+with at least three matching Rillas. His single-color forms match their own
+kind. Level 102 gives you another practice puzzle, and later levels sometimes
+include him. You can finish a level without clearing him.
 
 ## Where is my progress saved?
 
@@ -132,9 +134,8 @@ level's best winning score; My progress retains lifetime collections, moves, cha
 powers and ground cleared across attempts. Updates preserve existing attempts and
 expand the score history for added levels.
 
-The campaign does not provide account-based cloud sync. Clearing app data or
-removing the app can remove progress. Old endless-prototype saves and best
-scores are retained separately when upgrading; they do not become campaign progress.
+Progress is stored locally. Clearing app data or removing the app can remove
+progress. After the board-size update, earlier records appear under **8×12**.
 
 ## Can I reduce motion or change the appearance?
 
@@ -153,7 +154,7 @@ character with a small portrait, then tap its large picture to animate it once.
 
 Tester builds include **Test levels…** in How to play (or **?** in earlier
 updates), also available through **My progress**.
-Enter 1–100 and choose **Go to level**. This starts a fresh attempt using the
+Enter a positive level number up to seven digits and choose **Go to level**. This starts a fresh attempt using the
 current rules and replaces the attempt in progress; overall scores, lifetime
 statistics and settings stay. Skipped levels receive no credit. Cancel leaves
 the attempt alone. Restarting from level 1 is a separate, confirmed reset.

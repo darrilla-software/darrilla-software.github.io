@@ -34,10 +34,7 @@ all but one banana from a carrier. A capture returns everything it still carries
 The stash stays full. Only bananas that escape reduce your reserve, and the run ends
 when the reserve reaches zero.
 
-The starting reserves are 60 on Easy, 80 on Medium, and 100 on Hard. Keep one
-Rilla of every type at upgrade 1 or higher and max out both Rilla Defenses to
-earn one **Harvest Banana** per 24 game seconds of qualifying play. In Freeplay,
-Harvest refills your reserve up to its starting amount.
+The starting reserves are 60 on Easy, 80 on Medium, and 100 on Hard.
 
 In Adventure and Sandbox, captures earn Jungle Coins. Finish the normal rounds
 with bananas left in your reserve to win. On the map card, **Best** shows your fewest banana
@@ -106,23 +103,40 @@ that full boost applies. Extra Chefs or Drums can cover different groups.
 
 ## Where can I find additional purchases?
 
-Open **Test Purchases** from the title screen, Settings or the Field Guide.
-The U.S. test prices are $1.99 each for Double Attacks, Sunlight, Auto
-Lightning, and Team Tuning with Find a Swap. **Unlock All** is $4.99. On
-Android, use a Google Play license tester account and a test payment method.
-On iOS, use TestFlight. **Restore Purchases** refreshes your store test unlocks.
+In eligible Adventure and Sandbox runs, buy powers with Jungle Coins during
+setup, between rounds or during combat, including Freeplay. In purchase-test
+builds, open **Test Purchases** from the title screen, Settings or the Field
+Guide to unlock Double Attacks, Sunlight, Auto Lightning, or Team Tuning with
+Find a Swap. **Unlock All** covers all four. After unlocking Sunlight, Double
+Attacks or Auto Lightning, buy the power with coins in the run.
 
-In eligible runs, use the sun icon to toggle **Sunlight**. It adds 60% to
+The in-game simulation displays **No charge**. To test the native Google Play
+checkout, use a license tester account and confirm the selected payment
+method is a test payment method. Apple TestFlight uses sandbox checkout.
+**Restore Purchases** refreshes store test unlocks.
+[Google Play billing tests](https://developer.android.com/google/play/billing/test) ·
+[Apple TestFlight purchase testing](https://developer.apple.com/help/app-store-connect/test-a-beta-version/testing-subscriptions-and-in-app-purchases-in-testflight/)
+
+Buy **Sunlight** with 5,000,000 coins and tap the sun icon to toggle it. It adds 60% to
 attack, splash and support reach. Sun rays behind the score panel show when
 it is on. Darrilla’s regular lightning can then reach any eligible thief
-on the map. **Double Attacks** keeps each fully upgraded Rilla’s selected
-target and boosts its regular attack. It also extends Darrilla’s storm from
-12 to 24 game seconds. Tap **AUTO** below the lightning bolt to toggle Auto
-Lightning once Darrilla is at 10/10.
+on the map. **Double Attacks** costs 2,000,000 coins per Rilla type and
+takes effect at 10/10. It keeps the selected target, doubles regular attack
+effects and extends Darrilla’s storm from 12 to 24 game seconds. With Darrilla
+at 10/10, buy **Auto Stormheart** for 10,000,000 coins and use **AUTO** below the
+lightning bolt to toggle it.
 
-Buy extra charges with **+Storm** and tap the lightning bolt to spend one
-during recharge. For map launchers, snares and Watch Lantern reach, buy
-the 1,000× coin boost in **Rilla Defenses**. [See all power and coin prices](/bananarilla/strategy/#additional-purchases).
+Buy extra charges for 1,000,000 coins each with **+Storm** and tap the
+lightning bolt to spend one during recharge, even while a storm is active.
+[See the power prices and controls](/bananarilla/strategy/#additional-purchases).
+
+## Why am I missing Harvest Bananas?
+
+Harvest runs during active Sandbox rounds. Field all 20 Rilla types with at
+least one upgraded Rilla per type and raise both Rilla Defenses to level 5.
+You earn one banana every 24 game seconds. In Sandbox Freeplay, escaped bananas
+make room to refill your reserve up to its starting amount.
+[See Adventure and Harvest rules](/bananarilla/strategy/#adventure).
 
 ## How do I open more maps and earn mastery?
 
@@ -169,6 +183,10 @@ Adventure, Challenges, and Sandbox use separate local saves. The game saves at k
 round changes, periodically during play, and when sent to the background.
 **Resume** returns to the saved Adventure. Sound and Calm preferences are also
 stored on the device; there is no account-based cloud sync.
+
+If the game says **Rilla placements have changed**, start a new run on that
+map to use the new placement sizes. An older Freeplay save past round 400 can
+also require a new run.
 
 If the game reports unreadable or incompatible data, stop and contact us with
 the message shown. **Do not uninstall, clear app data or replace save files to

@@ -30,7 +30,7 @@ home: true
     </article>
     <article class="game-card">
       <div class="game-art fuzzrilla-art"><img src="/assets/images/fuzzrilla-icon.webp" alt="Sunny, the smiling golden gorilla from FuzzRilla" width="512" height="512" loading="lazy"><span class="status">Closed testing</span></div>
-      <div class="card-copy"><p class="eyebrow">Bring the crew together</p><h3>FuzzRilla</h3><p>Slide rows and columns, collect your Rillas, and set off chest-beating chains. Seven personalities. 100 jungle levels with drums, ice and Lightning.</p><a class="text-link" href="/fuzzrilla/">Explore FuzzRilla <span aria-hidden="true">→</span></a><p><a href="https://play.google.com/apps/testing/com.darrilla.fuzzrilla">Join the Android closed test</a></p><p class="card-meta">Sliding match puzzles · Android closed test · Invited TestFlight</p></div>
+      <div class="card-copy"><p class="eyebrow">Bring the crew together</p><h3>FuzzRilla</h3><p>Slide rows and columns, collect your Rillas, and set off chest-beating chains. Keep going through endless jungle puzzles with drums, ice and Lightning.</p><a class="text-link" href="/fuzzrilla/">Explore FuzzRilla <span aria-hidden="true">→</span></a><p><a href="https://play.google.com/apps/testing/com.darrilla.fuzzrilla">Join the Android closed test</a></p><p class="card-meta">Sliding match puzzles · Android closed test · Invited TestFlight</p></div>
     </article>
     <article class="game-card">
       <div class="game-art monkeyrilla-art"><img src="/assets/images/monkeyrilla-icon.png" alt="MonkeyRilla app icon: Baby Monkey holding a banana in the jungle" width="1254" height="1254" loading="lazy"><span class="status">Closed test submitted</span></div>
@@ -38,7 +38,7 @@ home: true
     </article>
     <article class="game-card">
       <div class="game-art bananarilla-art"><img src="/assets/images/bananarilla-icon.webp" alt="BananaRilla artwork: a Rilla with golden gloves guarding bananas" width="640" height="640" loading="lazy"><span class="status">In development</span></div>
-      <div class="card-copy"><p class="eyebrow">Guard the grove</p><h3>BananaRilla: Jungle Defense</h3><p>Place your Rillas, grow their powers and catch the thieves before they escape with your bananas. One winding jungle trail. Thirty rounds to defend it.</p><a class="text-link" href="/bananarilla/">Explore BananaRilla <span aria-hidden="true">→</span></a><p><a href="https://play.google.com/apps/testing/com.darrilla.bananarilla">Android closed test</a> · Preparing first release</p><p class="card-meta">Jungle defense · Automatic powers · Adventure &amp; Workshop</p></div>
+      <div class="card-copy"><p class="eyebrow">Guard the grove</p><h3>BananaRilla: Jungle Defense</h3><p>Place your Rillas, grow their powers and catch thieves before they escape with your bananas. Choose an Adventure map or try a new team in Sandbox.</p><a class="text-link" href="/bananarilla/">Explore BananaRilla <span aria-hidden="true">→</span></a><p><a href="https://play.google.com/apps/testing/com.darrilla.bananarilla">Android closed test</a> · Preparing first release</p><p class="card-meta">Jungle defense · Automatic powers · Adventure &amp; Sandbox</p></div>
     </article>
   </div>
 </section>

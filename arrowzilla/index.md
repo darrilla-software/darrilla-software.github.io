@@ -25,8 +25,11 @@ continues to grow, with harder boards and new pictures added in tester updates.
 - **Hold near a head** to preview its exit path: green for clear, red for blocked.
 - **Pinch to zoom** and use two fingers to pan around a busy board.
 - **Use Zap** to clear all currently free arrows.
+- **Free a Golden Arrow** on selected campaign grids in tester builds that
+  include it. Clear its exit and send it off to make the remaining arrows
+  leave one at a time. [See how a Golden Clear works](/arrowzilla/support/#how-does-the-golden-arrow-work).
 - **Replay for stars** and try to finish with fewer blocked attempts.
-- **Open Daily** for four linked challenges, with timed and three-heart attempts,
+- **Open Daily** for three linked challenges, with timed and three-heart attempts,
   saved daily progress and rewards for finishing the full set.
 
 Progress and completed-level ratings are saved on your device. Grid and picture
