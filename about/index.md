@@ -51,6 +51,16 @@ their upgrades in a separate Sandbox save.
       <a class="button" href="/assets/comics/christmas-stuck-in-yesterday.pdf">Read the Christmas comic (PDF)</a>
     </div>
   </article>
+  <article class="game-card">
+    <div class="game-art comic-art">
+      <img src="/assets/comics/chocolate-apocalypse-cover.webp" alt="Darrilla pries open a chocolate asteroid with a giant fork as the Easter Bunny jumps a ridge on his motorcycle." width="600" height="900" loading="lazy" decoding="async">
+    </div>
+    <div class="card-copy">
+      <h3>And the Chocolate Apocalypse!</h3>
+      <p>The world's biggest Easter egg is headed straight for Earth. Darrilla and the Easter Bunny are going to need a bigger fork.</p>
+      <a class="button" href="/assets/comics/chocolate-apocalypse.pdf">Read the Chocolate Apocalypse (PDF)</a>
+    </div>
+  </article>
 </div>
 
 ## Say hello
