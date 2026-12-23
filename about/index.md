@@ -37,6 +37,21 @@ through thirty rounds. Try team ideas in a separate Workshop sandbox.
   <div><h3>Meet Darrilla.</h3><p>A big grin, a playful gorilla silhouette, and a sunny hello. Our mascot gives Darrilla Software a face you'll recognize across the games.</p><p>The blue backdrop, smiling sun, and Darrilla wordmark make up our shared welcome. The mascot arrives, the name settles into place, and then it's time to play.</p><p>Chess Clock, ArrowZilla, FuzzRilla, MonkeyRilla and BananaRilla use this identity in their startup intros. This preview shows the publisher animation; each app has its own timing and transition into play.</p><p>Use <strong>Replay</strong> to see it again. If your device prefers reduced motion, the preview shows the finished artwork.</p></div>
 </div>
 
+## Darrilla the Yottarilla comics
+
+<div class="game-grid">
+  <article class="game-card">
+    <div class="game-art comic-art">
+      <img src="/assets/comics/christmas-stuck-in-yesterday-cover.webp" alt="Darrilla swings from Christmas lights as Santa hangs on and a giant mechanical snowman bites the moon." width="600" height="900" loading="lazy" decoding="async">
+    </div>
+    <div class="card-copy">
+      <h3>The Christmas That Got Stuck in Yesterday</h3>
+      <p>Christmas Eve keeps repeating, and the North Pole is coming apart. Darrilla and the Rillas have to get the clock moving again.</p>
+      <a class="button" href="/assets/comics/christmas-stuck-in-yesterday.pdf">Read the Christmas comic (PDF)</a>
+    </div>
+  </article>
+</div>
+
 ## Say hello
 
 Questions, feedback, or a good puzzle idea?
