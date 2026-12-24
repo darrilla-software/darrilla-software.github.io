@@ -81,6 +81,16 @@ their upgrades in a separate Sandbox save.
       <a class="button" href="/assets/comics/the-house-that-knocked-back.pdf" aria-label="Read the comic (PDF) The House That Knocked Back">Read the comic (PDF)</a>
     </div>
   </article>
+  <article class="game-card">
+    <div class="game-art comic-art">
+      <img src="/assets/comics/the-thanksgiving-table-that-kept-growing-cover.webp" alt="Darrilla, ChefRilla, Sunny and Moss examine a carved wooden table leaf in a cozy kitchen." width="600" height="900" loading="lazy" decoding="async">
+    </div>
+    <div class="card-copy">
+      <h3>The Thanksgiving Table That Kept Growing</h3>
+      <p>Every time someone asks for a seat, the Thanksgiving table grows. Soon Darrilla has room for everybody except the cook.</p>
+      <a class="button" href="/assets/comics/the-thanksgiving-table-that-kept-growing.pdf" aria-label="Read the comic (PDF) The Thanksgiving Table That Kept Growing">Read the comic (PDF)</a>
+    </div>
+  </article>
 </div>
 
 ## Say hello
