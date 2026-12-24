@@ -61,6 +61,16 @@ their upgrades in a separate Sandbox save.
       <a class="button" href="/assets/comics/chocolate-apocalypse.pdf">Read the Chocolate Apocalypse (PDF)</a>
     </div>
   </article>
+  <article class="game-card">
+    <div class="game-art comic-art">
+      <img src="/assets/comics/fireworks-that-wouldnt-go-home-cover.webp" alt="Darrilla, Bash, Rex and Vivi look up at red, white and blue lights tangling around a bandstand bell." width="600" height="900" loading="lazy" decoding="async">
+    </div>
+    <div class="card-copy">
+      <h3>The Fireworks That Wouldn&#x27;t Go Home</h3>
+      <p>The Fourth of July light show ties itself in a knot. Bash and the Rillas have to untangle it, one color at a time.</p>
+      <a class="button" href="/assets/comics/fireworks-that-wouldnt-go-home.pdf" aria-label="Read the comic (PDF) The Fireworks That Wouldn&#x27;t Go Home">Read the comic (PDF)</a>
+    </div>
+  </article>
 </div>
 
 ## Say hello
