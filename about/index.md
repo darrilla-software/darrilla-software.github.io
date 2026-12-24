@@ -71,6 +71,16 @@ their upgrades in a separate Sandbox save.
       <a class="button" href="/assets/comics/fireworks-that-wouldnt-go-home.pdf" aria-label="Read the comic (PDF) The Fireworks That Wouldn&#x27;t Go Home">Read the comic (PDF)</a>
     </div>
   </article>
+  <article class="game-card">
+    <div class="game-art comic-art">
+      <img src="/assets/comics/the-house-that-knocked-back-cover.webp" alt="Darrilla, Zip, Gus and June gather at the teal doors of Maple House on Halloween." width="600" height="900" loading="lazy" decoding="async">
+    </div>
+    <div class="card-copy">
+      <h3>The House That Knocked Back</h3>
+      <p>Maple House has the candy, but it wants to be the one getting scared. Zip, Gus and Darrilla try to give it a Halloween it will remember.</p>
+      <a class="button" href="/assets/comics/the-house-that-knocked-back.pdf" aria-label="Read the comic (PDF) The House That Knocked Back">Read the comic (PDF)</a>
+    </div>
+  </article>
 </div>
 
 ## Say hello
