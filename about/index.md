@@ -101,6 +101,16 @@ their upgrades in a separate Sandbox save.
       <a class="button" href="/assets/comics/the-case-of-the-missing-valentines.pdf" aria-label="Read the comic (PDF) The Case of the Missing Valentines">Read the comic (PDF)</a>
     </div>
   </article>
+  <article class="game-card">
+    <div class="game-art comic-art">
+      <img src="/assets/comics/the-last-wagon-in-the-parade-cover.webp" alt="Darrilla and the Rillas wait beside a restored sky-blue wagon at the Pioneer Day parade." width="600" height="900" loading="lazy" decoding="async">
+    </div>
+    <div class="card-copy">
+      <h3>The Last Wagon in the Parade</h3>
+      <p>A wagon has to sit out the Pioneer Day parade. Darrilla and the Rillas find a way to carry its stories anyway.</p>
+      <a class="button" href="/assets/comics/the-last-wagon-in-the-parade.pdf" aria-label="Read the comic (PDF) The Last Wagon in the Parade">Read the comic (PDF)</a>
+    </div>
+  </article>
 </div>
 
 ## Say hello
