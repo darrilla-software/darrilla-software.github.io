@@ -91,6 +91,16 @@ their upgrades in a separate Sandbox save.
       <a class="button" href="/assets/comics/the-thanksgiving-table-that-kept-growing.pdf" aria-label="Read the comic (PDF) The Thanksgiving Table That Kept Growing">Read the comic (PDF)</a>
     </div>
   </article>
+  <article class="game-card">
+    <div class="game-art comic-art">
+      <img src="/assets/comics/the-case-of-the-missing-valentines-cover.webp" alt="Darrilla and three FuzzRillas follow a loose blue ribbon beside a library book cart and a Golden Arrow display." width="600" height="900" loading="lazy" decoding="async">
+    </div>
+    <div class="card-copy">
+      <h3>The Case of the Missing Valentines</h3>
+      <p>The library&#x27;s valentines have vanished. Darrilla, Vivi, Gus and Moss follow the clues before the swap starts.</p>
+      <a class="button" href="/assets/comics/the-case-of-the-missing-valentines.pdf" aria-label="Read the comic (PDF) The Case of the Missing Valentines">Read the comic (PDF)</a>
+    </div>
+  </article>
 </div>
 
 ## Say hello
