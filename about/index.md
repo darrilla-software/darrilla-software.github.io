@@ -126,7 +126,10 @@ their upgrades in a separate Sandbox save.
     <div class="card-copy">
       <h3>The Last Wagon in the Parade</h3>
       <p>A wagon has to sit out the Pioneer Day parade. Darrilla and the Rillas find a way to carry its stories anyway.</p>
-      <a class="button" href="/assets/comics/the-last-wagon-in-the-parade.pdf" aria-label="Read the comic (PDF) The Last Wagon in the Parade">Read the comic (PDF)</a>
+      <div class="actions">
+        <a class="button" href="/assets/comics/the-last-wagon-in-the-parade.pdf" aria-label="Read the comic (PDF) The Last Wagon in the Parade">Read the comic (PDF)</a>
+        <a class="button" href="/assets/storybooks/the-last-wagon-in-the-parade.pdf" aria-label="Read the illustrated storybook (PDF) The Last Wagon in the Parade">Read the storybook (PDF)</a>
+      </div>
     </div>
   </article>
 </div>
