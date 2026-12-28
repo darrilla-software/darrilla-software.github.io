@@ -61,7 +61,10 @@ their upgrades in a separate Sandbox save.
     <div class="card-copy">
       <h3>And the Chocolate Apocalypse!</h3>
       <p>The world's biggest Easter egg is headed straight for Earth. Darrilla and the Easter Bunny are going to need a bigger fork.</p>
-      <a class="button" href="/assets/comics/chocolate-apocalypse.pdf">Read the Chocolate Apocalypse (PDF)</a>
+      <div class="actions">
+        <a class="button" href="/assets/comics/chocolate-apocalypse.pdf">Read the Chocolate Apocalypse (PDF)</a>
+        <a class="button" href="/assets/storybooks/chocolate-apocalypse.pdf" aria-label="Read the illustrated storybook (PDF) And the Chocolate Apocalypse!">Read the storybook (PDF)</a>
+      </div>
     </div>
   </article>
   <article class="game-card">
