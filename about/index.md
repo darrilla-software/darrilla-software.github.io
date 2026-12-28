@@ -87,7 +87,10 @@ their upgrades in a separate Sandbox save.
     <div class="card-copy">
       <h3>The House That Knocked Back</h3>
       <p>Maple House has the candy, but it wants to be the one getting scared. Zip, Gus and Darrilla try to give it a Halloween it will remember.</p>
-      <a class="button" href="/assets/comics/the-house-that-knocked-back.pdf" aria-label="Read the comic (PDF) The House That Knocked Back">Read the comic (PDF)</a>
+      <div class="actions">
+        <a class="button" href="/assets/comics/the-house-that-knocked-back.pdf" aria-label="Read the comic (PDF) The House That Knocked Back">Read the comic (PDF)</a>
+        <a class="button" href="/assets/storybooks/the-house-that-knocked-back.pdf" aria-label="Read the illustrated storybook (PDF) The House That Knocked Back">Read the storybook (PDF)</a>
+      </div>
     </div>
   </article>
   <article class="game-card">
