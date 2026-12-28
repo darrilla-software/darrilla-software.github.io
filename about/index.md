@@ -74,7 +74,10 @@ their upgrades in a separate Sandbox save.
     <div class="card-copy">
       <h3>The Fireworks That Wouldn&#x27;t Go Home</h3>
       <p>The Fourth of July light show ties itself in a knot. Bash and the Rillas have to untangle it, one color at a time.</p>
-      <a class="button" href="/assets/comics/fireworks-that-wouldnt-go-home.pdf" aria-label="Read the comic (PDF) The Fireworks That Wouldn&#x27;t Go Home">Read the comic (PDF)</a>
+      <div class="actions">
+        <a class="button" href="/assets/comics/fireworks-that-wouldnt-go-home.pdf" aria-label="Read the comic (PDF) The Fireworks That Wouldn&#x27;t Go Home">Read the comic (PDF)</a>
+        <a class="button" href="/assets/storybooks/fireworks-that-wouldnt-go-home.pdf" aria-label="Read the illustrated storybook (PDF) The Fireworks That Wouldn’t Go Home">Read the storybook (PDF)</a>
+      </div>
     </div>
   </article>
   <article class="game-card">
