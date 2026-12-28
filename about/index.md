@@ -100,7 +100,10 @@ their upgrades in a separate Sandbox save.
     <div class="card-copy">
       <h3>The Thanksgiving Table That Kept Growing</h3>
       <p>Every time someone asks for a seat, the Thanksgiving table grows. Soon Darrilla has room for everybody except the cook.</p>
-      <a class="button" href="/assets/comics/the-thanksgiving-table-that-kept-growing.pdf" aria-label="Read the comic (PDF) The Thanksgiving Table That Kept Growing">Read the comic (PDF)</a>
+      <div class="actions">
+        <a class="button" href="/assets/comics/the-thanksgiving-table-that-kept-growing.pdf" aria-label="Read the comic (PDF) The Thanksgiving Table That Kept Growing">Read the comic (PDF)</a>
+        <a class="button" href="/assets/storybooks/the-thanksgiving-table-that-kept-growing.pdf" aria-label="Read the illustrated storybook (PDF) The Thanksgiving Table That Kept Growing">Read the storybook (PDF)</a>
+      </div>
     </div>
   </article>
   <article class="game-card">
