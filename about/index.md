@@ -48,7 +48,10 @@ their upgrades in a separate Sandbox save.
     <div class="card-copy">
       <h3>The Christmas That Got Stuck in Yesterday</h3>
       <p>Christmas Eve keeps repeating, and the North Pole is coming apart. Darrilla and the Rillas have to get the clock moving again.</p>
-      <a class="button" href="/assets/comics/christmas-stuck-in-yesterday.pdf">Read the Christmas comic (PDF)</a>
+      <div class="actions">
+        <a class="button" href="/assets/comics/christmas-stuck-in-yesterday.pdf">Read the Christmas comic (PDF)</a>
+        <a class="button" href="/assets/storybooks/christmas-stuck-in-yesterday.pdf" aria-label="Read the illustrated storybook (PDF) The Christmas That Got Stuck in Yesterday">Read the storybook (PDF)</a>
+      </div>
     </div>
   </article>
   <article class="game-card">
