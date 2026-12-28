@@ -1,0 +1,44 @@
+---
+layout: default
+---
+<article class="storybook" id="storybook" style="--book-accent: {{ page.accent }}; --book-tint: {{ page.tint }}">
+  <a class="storybook-back text-link" href="{{ '/about/' | relative_url }}#{{ page.book_slug }}">← All comics and storybooks</a>
+
+  <header class="storybook-cover">
+    <div class="storybook-cover-copy">
+      <p class="storybook-series">Darrilla the Yottarilla</p>
+      <h1>{{ page.title | escape }}</h1>
+      <p class="storybook-description">{{ page.description | escape }}</p>
+      <a class="button" href="#story">Start reading</a>
+    </div>
+    <img src="{{ page.image | relative_url }}"
+         srcset="{{ page.cover_small | relative_url }} 480w, {{ page.image | relative_url }} {{ page.cover_width }}w"
+         sizes="(max-width: 760px) calc(100vw - 40px), 54vw"
+         width="{{ page.cover_width }}" height="{{ page.cover_height }}"
+         alt="{{ page.cover_alt | escape }}" fetchpriority="high">
+  </header>
+
+  <div class="storybook-controls">
+    <details>
+      <summary>Story sections</summary>
+      <ul>
+        {% for chapter in page.chapters %}
+        <li><a href="#{{ chapter.id }}">{{ chapter.title | escape }}</a></li>
+        {% endfor %}
+      </ul>
+    </details>
+    <div class="storybook-editions">
+      <a href="{{ '/assets/storybooks/' | relative_url }}{{ page.book_slug }}.pdf" download>Download storybook PDF</a>
+      <a href="{{ '/assets/comics/' | relative_url }}{{ page.book_slug }}.pdf">Read comic PDF</a>
+    </div>
+  </div>
+
+  <div class="storybook-reading" id="story" tabindex="-1">
+    {{ content }}
+  </div>
+
+  <footer class="storybook-end">
+    <a class="button" href="{{ '/about/' | relative_url }}#darrilla-the-yottarilla-comics">More Darrilla stories</a>
+    <a class="text-link" href="#storybook">Back to top</a>
+  </footer>
+</article>

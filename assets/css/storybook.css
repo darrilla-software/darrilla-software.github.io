@@ -1,0 +1,130 @@
+.storybook {
+  --story-ink: #29231f;
+  --story-width: 40rem;
+  color: var(--story-ink);
+}
+
+.storybook-back {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  margin-bottom: .6rem;
+}
+
+.storybook-cover {
+  display: grid;
+  grid-template-columns: minmax(0, .94fr) minmax(0, 1.06fr);
+  align-items: center;
+  background: var(--book-tint);
+  border: 1px solid var(--book-accent);
+  border-radius: 18px;
+  overflow: hidden;
+}
+
+.storybook-cover-copy { padding: clamp(1.5rem, 4vw, 3.5rem); }
+.storybook-cover > img { width: 100%; height: 100%; object-fit: cover; }
+.storybook-series {
+  color: var(--book-accent);
+  font-size: .8rem;
+  font-weight: 700;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+
+.storybook h1, .storybook h2 { font-family: Georgia, "Times New Roman", serif; }
+.storybook h1 { font-size: clamp(2rem, 1.35rem + 3vw, 4.4rem); line-height: 1.03; }
+.storybook-description { max-width: 34ch; }
+.storybook .button { background: var(--book-accent); }
+.storybook .button:hover { background: var(--ink); }
+
+.storybook-controls, .storybook-end {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: start;
+  gap: .5rem 1.5rem;
+  padding-block: 1rem;
+  border-block-end: 1px solid var(--line);
+}
+
+.storybook-controls summary {
+  padding-block: .6rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.storybook-controls summary:focus-visible { outline: 3px solid var(--book-accent); }
+.storybook-controls details ul { margin-block: .25rem .6rem; padding-inline-start: 1.2rem; }
+.storybook-controls details li { margin: 0; }
+.storybook-editions { display: flex; flex-wrap: wrap; gap: 0 1.35rem; }
+.storybook-editions a { display: inline-flex; align-items: center; min-height: 44px; }
+.storybook-reading {
+  font: clamp(1.15rem, 1.05rem + .4vw, 1.35rem)/1.66 Georgia, "Times New Roman", serif;
+  padding-block: clamp(2.5rem, 6vw, 5.25rem);
+}
+
+.storybook-reading h2 {
+  font-size: clamp(1.6rem, 1.35rem + 1.35vw, 2.5rem);
+  color: var(--book-accent);
+  margin-bottom: 1.4rem;
+}
+
+.storybook-reading section + section {
+  margin-top: clamp(3rem, 7vw, 5.5rem);
+}
+
+.storybook-reading section + section h2 {
+  padding-top: 1.4rem;
+  border-top: 1px solid var(--line);
+}
+
+.storybook-reading section > h2,
+.storybook-reading section > p {
+  max-width: var(--story-width);
+  margin-inline: auto;
+}
+
+.storybook-reading p { margin-bottom: 1em; }
+.storybook-reading figure { margin-block: clamp(1.5rem, 4vw, 2.75rem); }
+.storybook-reading figure img { width: 100%; border-radius: 10px; }
+.storybook-reading .storybook-wide { max-width: 53rem; margin-inline: auto; }
+
+.storybook-illustrated {
+  display: grid;
+  grid-template-columns: minmax(0, 23rem) minmax(0, var(--story-width));
+  justify-content: center;
+  align-items: center;
+  gap: clamp(1.5rem, 4vw, 3rem);
+  margin-block: clamp(1.75rem, 4vw, 3rem);
+}
+
+.storybook-illustrated-right {
+  grid-template-columns: minmax(0, var(--story-width)) minmax(0, 23rem);
+}
+
+.storybook-illustrated-right figure { grid-column: 2; grid-row: 1; }
+.storybook-illustrated-right .storybook-prose { grid-column: 1; grid-row: 1; }
+.storybook-illustrated figure { margin-block: 0; }
+.storybook-prose > :last-child { margin-bottom: 0; }
+
+.storybook-source {
+  font: .9rem/1.55 "Trebuchet MS", Arial, sans-serif;
+  color: var(--muted);
+}
+
+.storybook-end { border-block-start: 1px solid var(--line); align-items: center; }
+.storybook-end .text-link { display: inline-flex; align-items: center; min-height: 44px; }
+
+@media (max-width: 760px) {
+  .storybook-cover { grid-template-columns: minmax(0, 1fr); }
+  .storybook-cover > img { height: auto; }
+  .storybook-illustrated, .storybook-illustrated-right {
+    grid-template-columns: minmax(0, var(--story-width));
+    gap: 1.5rem;
+  }
+  .storybook-illustrated-right figure, .storybook-illustrated-right .storybook-prose {
+    grid-column: auto;
+    grid-row: auto;
+  }
+  .storybook-illustrated figure { width: min(100%, 23rem); margin-inline: auto; }
+}
