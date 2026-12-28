@@ -113,7 +113,10 @@ their upgrades in a separate Sandbox save.
     <div class="card-copy">
       <h3>The Case of the Missing Valentines</h3>
       <p>The library&#x27;s valentines have vanished. Darrilla, Vivi, Gus and Moss follow the clues before the swap starts.</p>
-      <a class="button" href="/assets/comics/the-case-of-the-missing-valentines.pdf" aria-label="Read the comic (PDF) The Case of the Missing Valentines">Read the comic (PDF)</a>
+      <div class="actions">
+        <a class="button" href="/assets/comics/the-case-of-the-missing-valentines.pdf" aria-label="Read the comic (PDF) The Case of the Missing Valentines">Read the comic (PDF)</a>
+        <a class="button" href="/assets/storybooks/the-case-of-the-missing-valentines.pdf" aria-label="Read the illustrated storybook (PDF) The Case of the Missing Valentines">Read the storybook (PDF)</a>
+      </div>
     </div>
   </article>
   <article class="game-card">
