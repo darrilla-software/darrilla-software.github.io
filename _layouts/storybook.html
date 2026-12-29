@@ -8,6 +8,7 @@ layout: default
     <div class="storybook-cover-copy">
       <p class="storybook-series">Darrilla the Yottarilla</p>
       <h1>{{ page.title | escape }}</h1>
+      {% if page.author %}<p class="storybook-author">By {{ page.author | escape }}</p>{% endif %}
       <p class="storybook-description">{{ page.description | escape }}</p>
       <a class="button" href="#story">Start reading</a>
     </div>

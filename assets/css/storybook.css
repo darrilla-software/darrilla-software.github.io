@@ -33,6 +33,7 @@
 
 .storybook h1, .storybook h2 { font-family: Georgia, "Times New Roman", serif; }
 .storybook h1 { font-size: clamp(2rem, 1.35rem + 3vw, 4.4rem); line-height: 1.03; }
+.storybook-author { color: var(--book-accent); font-weight: 700; }
 .storybook-description { max-width: 34ch; }
 .storybook .button { background: var(--book-accent); }
 .storybook .button:hover { background: var(--ink); }
@@ -78,7 +79,10 @@
   border-top: 1px solid var(--line);
 }
 
+.storybook-reading h3 { font-family: Georgia, "Times New Roman", serif; color: var(--book-accent); }
+
 .storybook-reading section > h2,
+.storybook-reading section > h3,
 .storybook-reading section > p {
   max-width: var(--story-width);
   margin-inline: auto;

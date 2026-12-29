@@ -44,11 +44,11 @@ their upgrades in a separate Sandbox save.
 <div class="game-grid">
   <article class="game-card" id="christmas-stuck-in-yesterday">
     <div class="game-art comic-art">
-      <img src="/assets/comics/christmas-stuck-in-yesterday-cover.webp" alt="Darrilla swings from Christmas lights as Santa hangs on and a giant mechanical snowman bites the moon." width="600" height="900" loading="lazy" decoding="async">
+      <img src="/assets/comics/christmas-stuck-in-yesterday-cover.webp" alt="Darrilla swings over snowy rooftops on Christmas lights with Santa hanging on and Frostbite behind them." width="600" height="845" loading="lazy" decoding="async">
     </div>
     <div class="card-copy">
       <h3>The Christmas That Got Stuck in Yesterday</h3>
-      <p>Christmas Eve keeps repeating, and the North Pole is coming apart. Darrilla and the Rillas have to get the clock moving again.</p>
+      <p>Christmas Eve has happened forty-eight times. To get to Christmas morning, Darrilla has to find the missing half of a song.</p>
       <div class="actions story-editions">
         <a class="button" href="/storybooks/christmas-stuck-in-yesterday/" aria-label="Read online (The Christmas That Got Stuck in Yesterday)">Read online</a>
         <div class="story-edition-links">
