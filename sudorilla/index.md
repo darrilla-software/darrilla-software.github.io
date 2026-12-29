@@ -58,9 +58,13 @@ restoration use the internet.
 
 ## Tester builds
 
-SudoRilla is preparing invited testing on iPhone and iPad through TestFlight,
-and on Android through Google Play closed testing. When you receive an
-invitation, use the account named in it. See our [tester setup guide](/testing/)
-for enrollment help.
+**iPhone and iPad** · Build 1.3.1 (6) is available in TestFlight to the
+invited internal group. Open TestFlight using the Apple Account from your
+invitation.
+
+**Android** · The United States closed test has been submitted for Google
+Play review. Once Google approves it, use the invited Google account to
+[open the closed test](https://play.google.com/apps/testing/com.darrilla.sudorilla).
+See our [tester setup guide](/testing/) for enrollment help.
 
 [Player guide and support](/sudorilla/support/) · [Privacy policy](/sudorilla/privacy/)
