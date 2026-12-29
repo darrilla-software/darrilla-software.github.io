@@ -1,0 +1,330 @@
+[
+  {
+    "number": 1,
+    "chapter": "THE CLEAN APRON",
+    "image": "/assets/comics/the-thanksgiving-table-that-kept-growing/page-01.webp",
+    "small": "/assets/comics/the-thanksgiving-table-that-kept-growing/page-01-720.webp",
+    "lines": [
+      {
+        "text": "Thanksgiving afternoon. A small matter of seating.",
+        "label": false
+      },
+      {
+        "text": "DARRILLA",
+        "label": true
+      },
+      {
+        "text": "How many pies did you make?",
+        "label": false
+      },
+      {
+        "text": "CHEFRILLA",
+        "label": true
+      },
+      {
+        "text": "One per table.",
+        "label": false
+      }
+    ]
+  },
+  {
+    "number": 2,
+    "chapter": "THE CLEAN APRON",
+    "image": "/assets/comics/the-thanksgiving-table-that-kept-growing/page-02.webp",
+    "small": "/assets/comics/the-thanksgiving-table-that-kept-growing/page-02-720.webp",
+    "lines": [
+      {
+        "text": "CHEFRILLA",
+        "label": true
+      },
+      {
+        "text": "I thought you liked options.",
+        "label": false
+      },
+      {
+        "text": "Lisarilla has invited the entire dinner party over.",
+        "label": false
+      },
+      {
+        "text": "MOSS",
+        "label": true
+      },
+      {
+        "text": "I’m saving Chef a seat. Last year he ate a cold potato over the sink.",
+        "label": false
+      }
+    ]
+  },
+  {
+    "number": 3,
+    "chapter": "A LEAF THAT REMEMBERED",
+    "image": "/assets/comics/the-thanksgiving-table-that-kept-growing/page-03.webp",
+    "small": "/assets/comics/the-thanksgiving-table-that-kept-growing/page-03-720.webp",
+    "lines": [
+      {
+        "text": "The old maple had a way with crowded branches.",
+        "label": false
+      },
+      {
+        "text": "SUNNY",
+        "label": true
+      },
+      {
+        "text": "Is there room for one more?",
+        "label": false
+      },
+      {
+        "text": "MOSS",
+        "label": true
+      },
+      {
+        "text": "My chair just went past me.",
+        "label": false
+      }
+    ]
+  },
+  {
+    "number": 4,
+    "chapter": "A LEAF THAT REMEMBERED",
+    "image": "/assets/comics/the-thanksgiving-table-that-kept-growing/page-04.webp",
+    "small": "/assets/comics/the-thanksgiving-table-that-kept-growing/page-04-720.webp",
+    "lines": [
+      {
+        "text": "VINE WEAVER",
+        "label": true
+      },
+      {
+        "text": "This maple grew a branch for every bird that needed a seat. Looks like it remembers!",
+        "label": false
+      },
+      {
+        "text": "Grandma, a little boy and even his bear get places!",
+        "label": false
+      },
+      {
+        "text": "Shupp! The table slides across the kitchen doorway.",
+        "label": false
+      }
+    ]
+  },
+  {
+    "number": 5,
+    "chapter": "THE GRAVY FERRY",
+    "image": "/assets/comics/the-thanksgiving-table-that-kept-growing/page-05.webp",
+    "small": "/assets/comics/the-thanksgiving-table-that-kept-growing/page-05-720.webp",
+    "lines": [
+      {
+        "text": "Dinner is ready. Dinner also happens to be trapped.",
+        "label": false
+      },
+      {
+        "text": "CHEFRILLA",
+        "label": true
+      },
+      {
+        "text": "My gravy boat can get through.",
+        "label": false
+      },
+      {
+        "text": "MOSS",
+        "label": true
+      },
+      {
+        "text": "What about you?",
+        "label": false
+      }
+    ]
+  },
+  {
+    "number": 6,
+    "chapter": "THE GRAVY FERRY",
+    "image": "/assets/comics/the-thanksgiving-table-that-kept-growing/page-06.webp",
+    "small": "/assets/comics/the-thanksgiving-table-that-kept-growing/page-06-720.webp",
+    "lines": [
+      {
+        "text": "CHEFRILLA",
+        "label": true
+      },
+      {
+        "text": "I’ll eat in here. You folks go ahead.",
+        "label": false
+      },
+      {
+        "text": "MOSS",
+        "label": true
+      },
+      {
+        "text": "You’re eating WITH us! Did all those birds sit on one branch?",
+        "label": false
+      },
+      {
+        "text": "What if they give the maple more than one place to grow?",
+        "label": false
+      }
+    ]
+  },
+  {
+    "number": 7,
+    "chapter": "WHERE THE SPARROWS SAT",
+    "image": "/assets/comics/the-thanksgiving-table-that-kept-growing/page-07.webp",
+    "small": "/assets/comics/the-thanksgiving-table-that-kept-growing/page-07-720.webp",
+    "lines": [
+      {
+        "text": "Moss has a question about the tree.",
+        "label": false
+      },
+      {
+        "text": "MOSS",
+        "label": true
+      },
+      {
+        "text": "Did all those birds sit on one long branch?",
+        "label": false
+      },
+      {
+        "text": "VINE WEAVER",
+        "label": true
+      },
+      {
+        "text": "Oh, we’d have lost the whole flock in the first good wind.",
+        "label": false
+      }
+    ]
+  },
+  {
+    "number": 8,
+    "chapter": "WHERE THE SPARROWS SAT",
+    "image": "/assets/comics/the-thanksgiving-table-that-kept-growing/page-08.webp",
+    "small": "/assets/comics/the-thanksgiving-table-that-kept-growing/page-08-720.webp",
+    "lines": [
+      {
+        "text": "A sliver in a folding table makes a branch. Pull it out, it shrinks!",
+        "label": false
+      },
+      {
+        "text": "DARRILLA",
+        "label": true
+      },
+      {
+        "text": "Lift the plates! We’re taking out the big leaf. The table’s shrinking!",
+        "label": false
+      },
+      {
+        "text": "WHOOSH!",
+        "label": true
+      },
+      {
+        "text": "Out comes the big leaf. The cook is free! Now where do we put everyone?",
+        "label": false
+      }
+    ]
+  },
+  {
+    "number": 9,
+    "chapter": "A ROAD FOR THE COOK",
+    "image": "/assets/comics/the-thanksgiving-table-that-kept-growing/page-09.webp",
+    "small": "/assets/comics/the-thanksgiving-table-that-kept-growing/page-09-720.webp",
+    "lines": [
+      {
+        "text": "Sterrilla’s truck has been evicted for the evening.",
+        "label": false
+      },
+      {
+        "text": "STERRILLA",
+        "label": true
+      },
+      {
+        "text": "I cleared a little space.",
+        "label": false
+      },
+      {
+        "text": "DARRILLA",
+        "label": true
+      },
+      {
+        "text": "Good thing we didn’t ask for a lot.",
+        "label": false
+      }
+    ]
+  },
+  {
+    "number": 10,
+    "chapter": "A ROAD FOR THE COOK",
+    "image": "/assets/comics/the-thanksgiving-table-that-kept-growing/page-10.webp",
+    "small": "/assets/comics/the-thanksgiving-table-that-kept-growing/page-10-720.webp",
+    "lines": [
+      {
+        "text": "Neighbors bring tables. Each gets a sliver. Moss lays a napkin road.",
+        "label": false
+      },
+      {
+        "text": "Rolls? Ready. Butter? Recovered from the laundry room.",
+        "label": false
+      },
+      {
+        "text": "CHEFRILLA",
+        "label": true
+      },
+      {
+        "text": "I’d better check the gravy. Wait… is that my place card?",
+        "label": false
+      }
+    ]
+  },
+  {
+    "number": 11,
+    "chapter": "BEFORE THE BUTTER MELTED",
+    "image": "/assets/comics/the-thanksgiving-table-that-kept-growing/page-11.webp",
+    "small": "/assets/comics/the-thanksgiving-table-that-kept-growing/page-11-720.webp",
+    "lines": [
+      {
+        "text": "An invitation, written in green pencil.",
+        "label": false
+      },
+      {
+        "text": "CHEFRILLA",
+        "label": true
+      },
+      {
+        "text": "Who’s Chee?",
+        "label": false
+      },
+      {
+        "text": "MOSS",
+        "label": true
+      },
+      {
+        "text": "You are. Please sit down while it’s hot.",
+        "label": false
+      }
+    ]
+  },
+  {
+    "number": 12,
+    "chapter": "BEFORE THE BUTTER MELTED",
+    "image": "/assets/comics/the-thanksgiving-table-that-kept-growing/page-12.webp",
+    "small": "/assets/comics/the-thanksgiving-table-that-kept-growing/page-12-720.webp",
+    "lines": [
+      {
+        "text": "MOSS",
+        "label": true
+      },
+      {
+        "text": "A gravy drip made the F into an E. Here. One piping hot potato!",
+        "label": false
+      },
+      {
+        "text": "Moss watches the butter melt on Chef’s first hot potato.",
+        "label": false
+      },
+      {
+        "text": "NEXT MORNING",
+        "label": true
+      },
+      {
+        "text": "No magic leaf. Darrilla pulls out the chair himself. “Right here, Chee.”",
+        "label": false
+      }
+    ]
+  }
+]

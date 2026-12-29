@@ -1,0 +1,73 @@
+---
+layout: default
+---
+{% assign slug = page.book_slug %}
+{% assign pages = site.data.comic_pages[slug] %}
+{% assign about = '/about/' | relative_url %}
+<article class="comic-reader" id="comic">
+  <a class="comic-back text-link" href="{{ about }}#{{ slug }}">← All comics and storybooks</a>
+
+  <header class="comic-cover">
+    <div class="comic-cover-copy">
+      <p class="eyebrow">Darrilla the Yottarilla · Comic</p>
+      <h1>{{ page.title | escape }}</h1>
+      <p class="comic-byline">By Darrell Burns</p>
+      <p>{{ page.description | escape }}</p>
+      <a class="button" href="#page-1">Start reading</a>
+    </div>
+    <img src="{{ page.image | relative_url }}" width="600" height="900"
+         alt="Cover of {{ page.title | escape }}" fetchpriority="high">
+  </header>
+
+  <div class="comic-tools">
+    <details class="comic-jump">
+      <summary>Jump to a page</summary>
+      <ol>
+        {% for comic_page in pages %}
+        <li><a href="#page-{{ comic_page.number }}" aria-label="Jump to page {{ comic_page.number }} ({{ comic_page.chapter | escape }})">{{ comic_page.number }}</a></li>
+        {% endfor %}
+      </ol>
+    </details>
+    <div class="comic-editions">
+      <a href="{{ '/storybooks/' | relative_url }}{{ slug }}/">Read storybook online</a>
+      <a href="{{ '/assets/comics/' | relative_url }}{{ slug }}.pdf" download>Download comic PDF</a>
+      <a href="{{ '/assets/storybooks/' | relative_url }}{{ slug }}.pdf" download>Download storybook PDF</a>
+    </div>
+  </div>
+
+  <p class="comic-help">Tap a page to enlarge it, or open Page text to read the lettering.</p>
+  <div class="comic-pages">
+    {% for comic_page in pages %}
+    <section class="comic-page" id="page-{{ comic_page.number }}" aria-labelledby="page-title-{{ comic_page.number }}">
+      <h2 id="page-title-{{ comic_page.number }}">Page {{ comic_page.number }} of {{ pages.size }}</h2>
+      <a class="comic-page-image" href="{{ comic_page.image | relative_url }}" aria-label="Enlarge page {{ comic_page.number }}">
+        <img src="{{ comic_page.small | relative_url }}"
+             srcset="{{ comic_page.small | relative_url }} 720w, {{ comic_page.image | relative_url }} 1440w"
+             sizes="(max-width: 760px) calc(100vw - 20px), min(46rem, calc(100vw - 64px))"
+             width="720" height="1080" alt="Comic panels for page {{ comic_page.number }}"
+             loading="lazy" decoding="async">
+      </a>
+      <details class="comic-page-text">
+        <summary aria-label="Page text for page {{ comic_page.number }}">Page text</summary>
+        <div class="comic-lettering">
+          {% assign label = nil %}
+          {% for line in comic_page.lines %}
+            {% if line.label %}
+              {% if label %}<p><strong>{{ label | escape }}</strong></p>{% endif %}
+              {% assign label = line.text %}
+            {% else %}
+              <p>{% if label %}<strong>{{ label | escape }}</strong><br>{% endif %}{{ line.text | escape }}</p>
+              {% assign label = nil %}
+            {% endif %}
+          {% endfor %}
+          {% if label %}<p><strong>{{ label | escape }}</strong></p>{% endif %}
+        </div>
+      </details>
+    </section>
+    {% endfor %}
+  </div>
+  <footer class="comic-end">
+    <a class="button" href="{{ about }}#darrilla-the-yottarilla-comics">More Darrilla comics</a>
+    <a class="text-link" href="#comic">Back to top</a>
+  </footer>
+</article>

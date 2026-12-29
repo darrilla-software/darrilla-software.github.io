@@ -50,10 +50,13 @@ their upgrades in a separate Sandbox save.
       <h3>The Christmas That Got Stuck in Yesterday</h3>
       <p>Christmas Eve has happened forty-eight times. To get to Christmas morning, Darrilla has to find the missing half of a song.</p>
       <div class="actions story-editions">
-        <a class="button" href="/storybooks/christmas-stuck-in-yesterday/" aria-label="Read online (The Christmas That Got Stuck in Yesterday)">Read online</a>
+        <div class="story-edition-buttons">
+          <a class="button" href="/comics/christmas-stuck-in-yesterday/" aria-label="Read comic online (The Christmas That Got Stuck in Yesterday)">Read comic online</a>
+          <a class="button" href="/storybooks/christmas-stuck-in-yesterday/" aria-label="Read storybook online (The Christmas That Got Stuck in Yesterday)">Read storybook online</a>
+        </div>
         <div class="story-edition-links">
           <a href="/assets/storybooks/christmas-stuck-in-yesterday.pdf" aria-label="Download storybook PDF (The Christmas That Got Stuck in Yesterday)" download>Download storybook PDF</a>
-          <a href="/assets/comics/christmas-stuck-in-yesterday.pdf" aria-label="Read comic PDF (The Christmas That Got Stuck in Yesterday)">Read comic PDF</a>
+          <a href="/assets/comics/christmas-stuck-in-yesterday.pdf" aria-label="Download comic PDF (The Christmas That Got Stuck in Yesterday)" download>Download comic PDF</a>
         </div>
       </div>
     </div>
@@ -66,10 +69,13 @@ their upgrades in a separate Sandbox save.
       <h3>Darrilla and the Chocolate Apocalypse!</h3>
       <p>A giant Easter egg is headed straight for Darrilla’s house. The Easter Bunny has a bigger fork, and Pip has a count to finish.</p>
       <div class="actions story-editions">
-        <a class="button" href="/storybooks/chocolate-apocalypse/" aria-label="Read online (Darrilla and the Chocolate Apocalypse!)">Read online</a>
+        <div class="story-edition-buttons">
+          <a class="button" href="/comics/chocolate-apocalypse/" aria-label="Read comic online (Darrilla and the Chocolate Apocalypse!)">Read comic online</a>
+          <a class="button" href="/storybooks/chocolate-apocalypse/" aria-label="Read storybook online (Darrilla and the Chocolate Apocalypse!)">Read storybook online</a>
+        </div>
         <div class="story-edition-links">
           <a href="/assets/storybooks/chocolate-apocalypse.pdf" aria-label="Download storybook PDF (Darrilla and the Chocolate Apocalypse!)" download>Download storybook PDF</a>
-          <a href="/assets/comics/chocolate-apocalypse.pdf" aria-label="Read comic PDF (Darrilla and the Chocolate Apocalypse!)">Read comic PDF</a>
+          <a href="/assets/comics/chocolate-apocalypse.pdf" aria-label="Download comic PDF (Darrilla and the Chocolate Apocalypse!)" download>Download comic PDF</a>
         </div>
       </div>
     </div>
@@ -82,10 +88,13 @@ their upgrades in a separate Sandbox save.
       <h3>The Fireworks That Wouldn’t Go Home</h3>
       <p>Bash signed up to hold a blue flag. When the fireworks tangle over the bandstand, a little blue light named Dot needs him to do more.</p>
       <div class="actions story-editions">
-        <a class="button" href="/storybooks/fireworks-that-wouldnt-go-home/" aria-label="Read online (The Fireworks That Wouldn’t Go Home)">Read online</a>
+        <div class="story-edition-buttons">
+          <a class="button" href="/comics/fireworks-that-wouldnt-go-home/" aria-label="Read comic online (The Fireworks That Wouldn’t Go Home)">Read comic online</a>
+          <a class="button" href="/storybooks/fireworks-that-wouldnt-go-home/" aria-label="Read storybook online (The Fireworks That Wouldn’t Go Home)">Read storybook online</a>
+        </div>
         <div class="story-edition-links">
           <a href="/assets/storybooks/fireworks-that-wouldnt-go-home.pdf" aria-label="Download storybook PDF (The Fireworks That Wouldn’t Go Home)" download>Download storybook PDF</a>
-          <a href="/assets/comics/fireworks-that-wouldnt-go-home.pdf" aria-label="Read comic PDF (The Fireworks That Wouldn’t Go Home)">Read comic PDF</a>
+          <a href="/assets/comics/fireworks-that-wouldnt-go-home.pdf" aria-label="Download comic PDF (The Fireworks That Wouldn’t Go Home)" download>Download comic PDF</a>
         </div>
       </div>
     </div>
@@ -98,10 +107,13 @@ their upgrades in a separate Sandbox save.
       <h3>The House That Knocked Back</h3>
       <p>The last house on Maple Street wants a real scare. Gus knows a trick that might work, if he can bring himself to try it again.</p>
       <div class="actions story-editions">
-        <a class="button" href="/storybooks/the-house-that-knocked-back/" aria-label="Read online (The House That Knocked Back)">Read online</a>
+        <div class="story-edition-buttons">
+          <a class="button" href="/comics/the-house-that-knocked-back/" aria-label="Read comic online (The House That Knocked Back)">Read comic online</a>
+          <a class="button" href="/storybooks/the-house-that-knocked-back/" aria-label="Read storybook online (The House That Knocked Back)">Read storybook online</a>
+        </div>
         <div class="story-edition-links">
           <a href="/assets/storybooks/the-house-that-knocked-back.pdf" aria-label="Download storybook PDF (The House That Knocked Back)" download>Download storybook PDF</a>
-          <a href="/assets/comics/the-house-that-knocked-back.pdf" aria-label="Read comic PDF (The House That Knocked Back)">Read comic PDF</a>
+          <a href="/assets/comics/the-house-that-knocked-back.pdf" aria-label="Download comic PDF (The House That Knocked Back)" download>Download comic PDF</a>
         </div>
       </div>
     </div>
@@ -114,10 +126,13 @@ their upgrades in a separate Sandbox save.
       <h3>The Thanksgiving Table That Kept Growing</h3>
       <p>Moss wants ChefRilla to sit down while the rolls are still warm. Then a magic table leaf grows straight across the kitchen doorway.</p>
       <div class="actions story-editions">
-        <a class="button" href="/storybooks/the-thanksgiving-table-that-kept-growing/" aria-label="Read online (The Thanksgiving Table That Kept Growing)">Read online</a>
+        <div class="story-edition-buttons">
+          <a class="button" href="/comics/the-thanksgiving-table-that-kept-growing/" aria-label="Read comic online (The Thanksgiving Table That Kept Growing)">Read comic online</a>
+          <a class="button" href="/storybooks/the-thanksgiving-table-that-kept-growing/" aria-label="Read storybook online (The Thanksgiving Table That Kept Growing)">Read storybook online</a>
+        </div>
         <div class="story-edition-links">
           <a href="/assets/storybooks/the-thanksgiving-table-that-kept-growing.pdf" aria-label="Download storybook PDF (The Thanksgiving Table That Kept Growing)" download>Download storybook PDF</a>
-          <a href="/assets/comics/the-thanksgiving-table-that-kept-growing.pdf" aria-label="Read comic PDF (The Thanksgiving Table That Kept Growing)">Read comic PDF</a>
+          <a href="/assets/comics/the-thanksgiving-table-that-kept-growing.pdf" aria-label="Download comic PDF (The Thanksgiving Table That Kept Growing)" download>Download comic PDF</a>
         </div>
       </div>
     </div>
@@ -130,10 +145,13 @@ their upgrades in a separate Sandbox save.
       <h3>The Case of the Missing Valentines</h3>
       <p>Vivi counts fifty names and fifty-one valentines. When the tote disappears, she and the Rillas follow a blue thread through the library.</p>
       <div class="actions story-editions">
-        <a class="button" href="/storybooks/the-case-of-the-missing-valentines/" aria-label="Read online (The Case of the Missing Valentines)">Read online</a>
+        <div class="story-edition-buttons">
+          <a class="button" href="/comics/the-case-of-the-missing-valentines/" aria-label="Read comic online (The Case of the Missing Valentines)">Read comic online</a>
+          <a class="button" href="/storybooks/the-case-of-the-missing-valentines/" aria-label="Read storybook online (The Case of the Missing Valentines)">Read storybook online</a>
+        </div>
         <div class="story-edition-links">
           <a href="/assets/storybooks/the-case-of-the-missing-valentines.pdf" aria-label="Download storybook PDF (The Case of the Missing Valentines)" download>Download storybook PDF</a>
-          <a href="/assets/comics/the-case-of-the-missing-valentines.pdf" aria-label="Read comic PDF (The Case of the Missing Valentines)">Read comic PDF</a>
+          <a href="/assets/comics/the-case-of-the-missing-valentines.pdf" aria-label="Download comic PDF (The Case of the Missing Valentines)" download>Download comic PDF</a>
         </div>
       </div>
     </div>
@@ -146,10 +164,13 @@ their upgrades in a separate Sandbox save.
       <h3>The Last Wagon in the Parade</h3>
       <p>Rex planned to lead the Pioneer Day parade. When a wagon wheel cracks, he and Sunny carry Ruth’s family story down the route on a quilt.</p>
       <div class="actions story-editions">
-        <a class="button" href="/storybooks/the-last-wagon-in-the-parade/" aria-label="Read online (The Last Wagon in the Parade)">Read online</a>
+        <div class="story-edition-buttons">
+          <a class="button" href="/comics/the-last-wagon-in-the-parade/" aria-label="Read comic online (The Last Wagon in the Parade)">Read comic online</a>
+          <a class="button" href="/storybooks/the-last-wagon-in-the-parade/" aria-label="Read storybook online (The Last Wagon in the Parade)">Read storybook online</a>
+        </div>
         <div class="story-edition-links">
           <a href="/assets/storybooks/the-last-wagon-in-the-parade.pdf" aria-label="Download storybook PDF (The Last Wagon in the Parade)" download>Download storybook PDF</a>
-          <a href="/assets/comics/the-last-wagon-in-the-parade.pdf" aria-label="Read comic PDF (The Last Wagon in the Parade)">Read comic PDF</a>
+          <a href="/assets/comics/the-last-wagon-in-the-parade.pdf" aria-label="Download comic PDF (The Last Wagon in the Parade)" download>Download comic PDF</a>
         </div>
       </div>
     </div>

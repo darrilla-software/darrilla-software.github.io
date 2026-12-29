@@ -34,7 +34,7 @@
     </nav>
   </header>
   <main id="main" class="{% if page.home %}home{% else %}page{% endif %}">
-    {% unless page.home or page.layout == 'storybook' %}
+    {% unless page.home or page.layout == 'storybook' or page.layout == 'comic' %}
     <header class="page-heading">
       <p class="eyebrow">Darrilla Software{% if page.category %} / {{ page.category }}{% endif %}</p>
       <h1>{{ page.title | escape }}</h1>

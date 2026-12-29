@@ -1,0 +1,386 @@
+[
+  {
+    "number": 1,
+    "chapter": "A VERY LARGE SURPRISE",
+    "image": "/assets/comics/chocolate-apocalypse/page-01.webp",
+    "small": "/assets/comics/chocolate-apocalypse/page-01-720.webp",
+    "lines": [
+      {
+        "text": "December 26. Kaysville, Utah. Thirty-six minutes to impact.",
+        "label": false
+      },
+      {
+        "text": "DARRILLA",
+        "label": true
+      },
+      {
+        "text": "I’m going to need a bigger fork.",
+        "label": false
+      },
+      {
+        "text": "BUNNY",
+        "label": true
+      },
+      {
+        "text": "We’ve got one.",
+        "label": false
+      }
+    ]
+  },
+  {
+    "number": 2,
+    "chapter": "A VERY LARGE SURPRISE",
+    "image": "/assets/comics/chocolate-apocalypse/page-02.webp",
+    "small": "/assets/comics/chocolate-apocalypse/page-02-720.webp",
+    "lines": [
+      {
+        "text": "BUNNY",
+        "label": true
+      },
+      {
+        "text": "I hired Baron von Bonbon to surprise the crew. He wrapped the whole shipping room in chocolate and hit SEND.",
+        "label": false
+      },
+      {
+        "text": "DELIVERY LOG",
+        "label": true
+      },
+      {
+        "text": "Automatic brakes overloaded. Destination: Darrilla’s cabin. Contents: ONE egg.",
+        "label": false
+      },
+      {
+        "text": "Lisarilla plots a course. Next stop, the Eggworks!",
+        "label": false
+      }
+    ]
+  },
+  {
+    "number": 3,
+    "chapter": "THE CHICK WHO COUNTED",
+    "image": "/assets/comics/chocolate-apocalypse/page-03.webp",
+    "small": "/assets/comics/chocolate-apocalypse/page-03-720.webp",
+    "lines": [
+      {
+        "text": "Twenty-eight minutes. A lifeboat with a kitchen utensil for an engine.",
+        "label": false
+      },
+      {
+        "text": "PIP",
+        "label": true
+      },
+      {
+        "text": "Six of us! Where’s Seven?",
+        "label": false
+      },
+      {
+        "text": "DARRILLA",
+        "label": true
+      },
+      {
+        "text": "What’s that number on your hat?",
+        "label": false
+      }
+    ]
+  },
+  {
+    "number": 4,
+    "chapter": "THE CHICK WHO COUNTED",
+    "image": "/assets/comics/chocolate-apocalypse/page-04.webp",
+    "small": "/assets/comics/chocolate-apocalypse/page-04-720.webp",
+    "lines": [
+      {
+        "text": "Vine Weaver reels them in. Pip counts the chicks again.",
+        "label": false
+      },
+      {
+        "text": "PIP",
+        "label": true
+      },
+      {
+        "text": "I’m Seven! I count every chick. The Baron won’t go on my list. He’s “management.”",
+        "label": false
+      },
+      {
+        "text": "Pip leads them past the Baron’s grand entrance.",
+        "label": false
+      }
+    ]
+  },
+  {
+    "number": 5,
+    "chapter": "A PHOTOGRAPH FROM SPACE",
+    "image": "/assets/comics/chocolate-apocalypse/page-05.webp",
+    "small": "/assets/comics/chocolate-apocalypse/page-05-720.webp",
+    "lines": [
+      {
+        "text": "At the unveiling, the view keeps getting bigger.",
+        "label": false
+      },
+      {
+        "text": "BUNNY",
+        "label": true
+      },
+      {
+        "text": "That blue thing behind you is getting awfully close.",
+        "label": false
+      },
+      {
+        "text": "BARON",
+        "label": true
+      },
+      {
+        "text": "Could somebody move it back a little?",
+        "label": false
+      }
+    ]
+  },
+  {
+    "number": 6,
+    "chapter": "A PHOTOGRAPH FROM SPACE",
+    "image": "/assets/comics/chocolate-apocalypse/page-06.webp",
+    "small": "/assets/comics/chocolate-apocalypse/page-06-720.webp",
+    "lines": [
+      {
+        "text": "BARON",
+        "label": true
+      },
+      {
+        "text": "Last year’s crew photo was so small my mother circled a raisin. I wanted every chick to be seen!",
+        "label": false
+      },
+      {
+        "text": "PIP",
+        "label": true
+      },
+      {
+        "text": "Where were WE going to stand?",
+        "label": false
+      },
+      {
+        "text": "LISARILLA",
+        "label": true
+      },
+      {
+        "text": "Three catches. Pop them open and each half can steer past Earth on its own!",
+        "label": false
+      }
+    ]
+  },
+  {
+    "number": 7,
+    "chapter": "THE EGG THAT WOULDN’T STAY OPEN",
+    "image": "/assets/comics/chocolate-apocalypse/page-07.webp",
+    "small": "/assets/comics/chocolate-apocalypse/page-07-720.webp",
+    "lines": [
+      {
+        "text": "Two catches inside. One outside. And something still running.",
+        "label": false
+      },
+      {
+        "text": "CHEFRILLA",
+        "label": true
+      },
+      {
+        "text": "Can we beat the finishing machine?",
+        "label": false
+      },
+      {
+        "text": "LISARILLA",
+        "label": true
+      },
+      {
+        "text": "Just watch that seam.",
+        "label": false
+      }
+    ]
+  },
+  {
+    "number": 8,
+    "chapter": "THE EGG THAT WOULDN’T STAY OPEN",
+    "image": "/assets/comics/chocolate-apocalypse/page-08.webp",
+    "small": "/assets/comics/chocolate-apocalypse/page-08-720.webp",
+    "lines": [
+      {
+        "text": "NinjaRilla unties the bow. Chef melts the chocolate on the second catch.",
+        "label": false
+      },
+      {
+        "text": "THE FINISHING PIPE",
+        "label": true
+      },
+      {
+        "text": "Fresh chocolate pours into the crack. The Baron races for the cutoff above the caramel.",
+        "label": false
+      },
+      {
+        "text": "The gallery tips! Pip gets the crew out. One name is missing…",
+        "label": false
+      }
+    ]
+  },
+  {
+    "number": 9,
+    "chapter": "NUMBER EIGHTY-THREE",
+    "image": "/assets/comics/chocolate-apocalypse/page-09.webp",
+    "small": "/assets/comics/chocolate-apocalypse/page-09-720.webp",
+    "lines": [
+      {
+        "text": "The passenger nobody put on the list.",
+        "label": false
+      },
+      {
+        "text": "PIP",
+        "label": true
+      },
+      {
+        "text": "Eighty-two aboard. I’ve just added number eighty-three.",
+        "label": false
+      },
+      {
+        "text": "DARRILLA",
+        "label": true
+      },
+      {
+        "text": "Keep his seat warm.",
+        "label": false
+      }
+    ]
+  },
+  {
+    "number": 10,
+    "chapter": "NUMBER EIGHTY-THREE",
+    "image": "/assets/comics/chocolate-apocalypse/page-10.webp",
+    "small": "/assets/comics/chocolate-apocalypse/page-10-720.webp",
+    "lines": [
+      {
+        "text": "BARON",
+        "label": true
+      },
+      {
+        "text": "Take the trophy! It’s the only thing I’ve ever won!",
+        "label": false
+      },
+      {
+        "text": "DARRILLA",
+        "label": true
+      },
+      {
+        "text": "Pip put you in his book. Please don’t make me tell him I brought back a cup.",
+        "label": false
+      },
+      {
+        "text": "ONE RESCUE LATER",
+        "label": true
+      },
+      {
+        "text": "He drops the cup and grabs Darrilla. The pipe is off, but the last catch is bent! The Baron brings his giant fork.",
+        "label": false
+      }
+    ]
+  },
+  {
+    "number": 11,
+    "chapter": "THE BIGGER FORK",
+    "image": "/assets/comics/chocolate-apocalypse/page-11.webp",
+    "small": "/assets/comics/chocolate-apocalypse/page-11-720.webp",
+    "lines": [
+      {
+        "text": "Six minutes above Earth. One very stubborn piece of cutlery.",
+        "label": false
+      },
+      {
+        "text": "DARRILLA",
+        "label": true
+      },
+      {
+        "text": "When I say pull, give it everything you’ve got.",
+        "label": false
+      },
+      {
+        "text": "STERRILLA",
+        "label": true
+      },
+      {
+        "text": "You owe me a towline and about a mile of floss.",
+        "label": false
+      }
+    ]
+  },
+  {
+    "number": 12,
+    "chapter": "THE BIGGER FORK",
+    "image": "/assets/comics/chocolate-apocalypse/page-12.webp",
+    "small": "/assets/comics/chocolate-apocalypse/page-12-720.webp",
+    "lines": [
+      {
+        "text": "KRRACK!",
+        "label": true
+      },
+      {
+        "text": "The shell splits! The empty half turns. The loaded half is still headed for Kaysville!",
+        "label": false
+      },
+      {
+        "text": "Pip spots the baskets. Each has brakes and a parachute!",
+        "label": false
+      },
+      {
+        "text": "A tap frees the last basket. Both shells turn clear!",
+        "label": false
+      }
+    ]
+  },
+  {
+    "number": 13,
+    "chapter": "THE PICTURE ON THE REFRIGERATOR",
+    "image": "/assets/comics/chocolate-apocalypse/page-13.webp",
+    "small": "/assets/comics/chocolate-apocalypse/page-13-720.webp",
+    "lines": [
+      {
+        "text": "December 26. The earliest Easter delivery in Kaysville history.",
+        "label": false
+      },
+      {
+        "text": "PIP",
+        "label": true
+      },
+      {
+        "text": "Will they mind getting chocolate in December?",
+        "label": false
+      },
+      {
+        "text": "DARRILLA",
+        "label": true
+      },
+      {
+        "text": "Look at that kid. He’s already eaten the instructions.",
+        "label": false
+      }
+    ]
+  },
+  {
+    "number": 14,
+    "chapter": "THE PICTURE ON THE REFRIGERATOR",
+    "image": "/assets/comics/chocolate-apocalypse/page-14.webp",
+    "small": "/assets/comics/chocolate-apocalypse/page-14-720.webp",
+    "lines": [
+      {
+        "text": "This time Pip and number 83 stand together in the middle.",
+        "label": false
+      },
+      {
+        "text": "Three days later, Bunny brings two windows. One’s chocolate.",
+        "label": false
+      },
+      {
+        "text": "BUNNY",
+        "label": true
+      },
+      {
+        "text": "You kept the fork? Good. We can do the bottom row in one bite!",
+        "label": false
+      }
+    ]
+  }
+]
