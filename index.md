@@ -37,6 +37,10 @@ home: true
       <div class="card-copy"><p class="eyebrow">A timely helping hand</p><h3>MonkeyRilla</h3><p>Roam a wide jungle, collect bananas and call on Fast, Climber or Ninja. Forty seasonal stages are taking shape in our newest development playtest.</p><a class="text-link" href="/monkeyrilla/">Explore MonkeyRilla <span aria-hidden="true">→</span></a><p><a href="https://play.google.com/apps/testing/com.darrilla.monkeyrilla">Android closed testing</a> · Review pending</p><p class="card-meta">Jungle gathering · Android / invited TestFlight</p></div>
     </article>
     <article class="game-card">
+      <div class="game-art puzzle-art"><img src="/assets/images/sudorilla-icon.png" alt="Professor SudoRilla, a silverback with glasses and a red bow tie" width="600" height="600" loading="lazy"></div>
+      <div class="card-copy"><h3>SudoRilla</h3><p>Solve fresh Sudoku puzzles and help the Professor recover nine calculator keys across a 450-level jungle adventure.</p><a class="text-link" href="/sudorilla/">Explore SudoRilla <span aria-hidden="true">→</span></a><p class="card-meta">Offline Sudoku · Seven variants · Optional Pro</p></div>
+    </article>
+    <article class="game-card">
       <div class="game-art bananarilla-art"><img src="/assets/images/bananarilla-icon.webp" alt="BananaRilla artwork: a Rilla with golden gloves guarding bananas" width="640" height="640" loading="lazy"><span class="status">In development</span></div>
       <div class="card-copy"><p class="eyebrow">Guard the grove</p><h3>BananaRilla: Jungle Defense</h3><p>Place your Rillas, grow their powers and catch thieves before they escape with your bananas. Choose an Adventure map or try a new team in Sandbox.</p><a class="text-link" href="/bananarilla/">Explore BananaRilla <span aria-hidden="true">→</span></a><p><a href="https://play.google.com/apps/testing/com.darrilla.bananarilla">Android closed test</a> · Preparing first release</p><p class="card-meta">Jungle defense · Automatic powers · Adventure &amp; Sandbox</p></div>
     </article>
