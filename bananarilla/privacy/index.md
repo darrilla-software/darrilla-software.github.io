@@ -1,14 +1,14 @@
 ---
 title: BananaRilla privacy policy
 category: BananaRilla
-description: How the current BananaRilla Jungle Defense development game handles local saves, settings and support messages.
+description: How BananaRilla handles local saves, advertising and support messages.
 image: /assets/images/bananarilla-icon.webp
 ---
 
-Last updated December 18, 2026.
+Last updated December 29, 2026.
 
 BananaRilla: Jungle Defense is made by Darrilla Software. This policy describes
-the current tester builds, including Adventure and Sandbox.
+the public Android release and tester builds.
 
 ## Playing the game
 
@@ -17,12 +17,16 @@ does not require a Darrilla account or send gameplay progress to a Darrilla
 server. The game does not provide chat or user uploads. Unity's connected
 analytics and cloud diagnostic services are disabled.
 
-## Test ads and purchases
+## Advertising and test purchases
 
-Tester builds use Google Mobile Ads demo ad units. When the SDK connects, Google
-may receive information such as IP address, device or account identifiers,
-interactions and diagnostic data. The game uses Google's consent flow where
-it applies. See [Google's Mobile Ads data disclosure](https://developers.google.com/admob/unity/privacy/play-data-disclosure)
+The public Android release uses Google AdMob for players who select the 18 or
+older age range. Players who select a younger age range or prefer not to answer
+can play without ads. Closed testing and TestFlight use Google demo ad units.
+When the SDK connects, Google may receive an IP address, approximate location,
+device or account identifiers, ad interactions and diagnostic data for
+advertising, measurement and fraud prevention. The Android release does not
+request access to the Android advertising ID. The game uses Google's consent
+flow where it applies. See [Google's Mobile Ads data disclosure](https://developers.google.com/admob/unity/privacy/play-data-disclosure)
 and [Google's privacy policy](https://policies.google.com/privacy).
 
 Purchase-test builds offer simulated or store test transactions. Apple or Google
@@ -53,7 +57,9 @@ to Darrilla Software to investigate problems.
 
 ## Children and families
 
-The game does not ask players to enter their age. A parent or guardian can
+The public Android release asks players to select an age range. It stores only
+whether the player is eligible for ads on the device. The game does not send
+the age selection to Darrilla Software or Google. A parent or guardian can
 contact us about information sent directly to support.
 
 ## Support messages
