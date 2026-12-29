@@ -44,7 +44,7 @@ their upgrades in a separate Sandbox save.
 <div class="game-grid">
   <article class="game-card" id="christmas-stuck-in-yesterday">
     <div class="game-art comic-art">
-      <img src="/assets/comics/christmas-stuck-in-yesterday-cover.webp" alt="Darrilla swings over snowy rooftops on Christmas lights with Santa hanging on and Frostbite behind them." width="600" height="845" loading="lazy" decoding="async">
+      <img src="/assets/comics/christmas-stuck-in-yesterday-cover.webp" alt="Darrilla swings above the snowy village with Santa below him and Frostbite towering over the rooftops." width="600" height="900" loading="lazy" decoding="async">
     </div>
     <div class="card-copy">
       <h3>The Christmas That Got Stuck in Yesterday</h3>
@@ -60,27 +60,27 @@ their upgrades in a separate Sandbox save.
   </article>
   <article class="game-card" id="chocolate-apocalypse">
     <div class="game-art comic-art">
-      <img src="/assets/comics/chocolate-apocalypse-cover.webp" alt="Darrilla pries open a chocolate asteroid with a giant fork as the Easter Bunny jumps a ridge on his motorcycle." width="600" height="900" loading="lazy" decoding="async">
+      <img src="/assets/comics/chocolate-apocalypse-cover.webp" alt="Space-suited Darrilla drives a giant fork into a chocolate egg above Earth." width="600" height="900" loading="lazy" decoding="async">
     </div>
     <div class="card-copy">
-      <h3>And the Chocolate Apocalypse!</h3>
-      <p>The world's biggest Easter egg is headed straight for Earth. Darrilla and the Easter Bunny are going to need a bigger fork.</p>
+      <h3>Darrilla and the Chocolate Apocalypse!</h3>
+      <p>A giant Easter egg is headed straight for Darrilla’s house. The Easter Bunny has a bigger fork, and Pip has a count to finish.</p>
       <div class="actions story-editions">
-        <a class="button" href="/storybooks/chocolate-apocalypse/" aria-label="Read online (And the Chocolate Apocalypse!)">Read online</a>
+        <a class="button" href="/storybooks/chocolate-apocalypse/" aria-label="Read online (Darrilla and the Chocolate Apocalypse!)">Read online</a>
         <div class="story-edition-links">
-          <a href="/assets/storybooks/chocolate-apocalypse.pdf" aria-label="Download storybook PDF (And the Chocolate Apocalypse!)" download>Download storybook PDF</a>
-          <a href="/assets/comics/chocolate-apocalypse.pdf" aria-label="Read comic PDF (And the Chocolate Apocalypse!)">Read comic PDF</a>
+          <a href="/assets/storybooks/chocolate-apocalypse.pdf" aria-label="Download storybook PDF (Darrilla and the Chocolate Apocalypse!)" download>Download storybook PDF</a>
+          <a href="/assets/comics/chocolate-apocalypse.pdf" aria-label="Read comic PDF (Darrilla and the Chocolate Apocalypse!)">Read comic PDF</a>
         </div>
       </div>
     </div>
   </article>
   <article class="game-card" id="fireworks-that-wouldnt-go-home">
     <div class="game-art comic-art">
-      <img src="/assets/comics/fireworks-that-wouldnt-go-home-cover.webp" alt="Darrilla, Bash, Rex and Vivi look up at red, white and blue lights tangling around a bandstand bell." width="600" height="900" loading="lazy" decoding="async">
+      <img src="/assets/comics/fireworks-that-wouldnt-go-home-cover.webp" alt="Darrilla, Bash, Rex and Vivi stand beneath fireworks curling around the bandstand." width="600" height="900" loading="lazy" decoding="async">
     </div>
     <div class="card-copy">
-      <h3>The Fireworks That Wouldn&#x27;t Go Home</h3>
-      <p>The Fourth of July light show ties itself in a knot. Bash and the Rillas have to untangle it, one color at a time.</p>
+      <h3>The Fireworks That Wouldn’t Go Home</h3>
+      <p>Bash signed up to hold a blue flag. When the fireworks tangle over the bandstand, a little blue light named Dot needs him to do more.</p>
       <div class="actions story-editions">
         <a class="button" href="/storybooks/fireworks-that-wouldnt-go-home/" aria-label="Read online (The Fireworks That Wouldn’t Go Home)">Read online</a>
         <div class="story-edition-links">
@@ -92,11 +92,11 @@ their upgrades in a separate Sandbox save.
   </article>
   <article class="game-card" id="the-house-that-knocked-back">
     <div class="game-art comic-art">
-      <img src="/assets/comics/the-house-that-knocked-back-cover.webp" alt="Darrilla, Zip, Gus and June gather at the teal doors of Maple House on Halloween." width="600" height="900" loading="lazy" decoding="async">
+      <img src="/assets/comics/the-house-that-knocked-back-cover.webp" alt="Darrilla and the trick-or-treaters gather at Maple House’s teal door." width="600" height="900" loading="lazy" decoding="async">
     </div>
     <div class="card-copy">
       <h3>The House That Knocked Back</h3>
-      <p>Maple House has the candy, but it wants to be the one getting scared. Zip, Gus and Darrilla try to give it a Halloween it will remember.</p>
+      <p>The last house on Maple Street wants a real scare. Gus knows a trick that might work, if he can bring himself to try it again.</p>
       <div class="actions story-editions">
         <a class="button" href="/storybooks/the-house-that-knocked-back/" aria-label="Read online (The House That Knocked Back)">Read online</a>
         <div class="story-edition-links">
@@ -108,11 +108,11 @@ their upgrades in a separate Sandbox save.
   </article>
   <article class="game-card" id="the-thanksgiving-table-that-kept-growing">
     <div class="game-art comic-art">
-      <img src="/assets/comics/the-thanksgiving-table-that-kept-growing-cover.webp" alt="Darrilla, ChefRilla, Sunny and Moss examine a carved wooden table leaf in a cozy kitchen." width="600" height="900" loading="lazy" decoding="async">
+      <img src="/assets/comics/the-thanksgiving-table-that-kept-growing-cover.webp" alt="Darrilla and the Rillas gather around a Thanksgiving table set with pies." width="600" height="900" loading="lazy" decoding="async">
     </div>
     <div class="card-copy">
       <h3>The Thanksgiving Table That Kept Growing</h3>
-      <p>Every time someone asks for a seat, the Thanksgiving table grows. Soon Darrilla has room for everybody except the cook.</p>
+      <p>Moss wants ChefRilla to sit down while the rolls are still warm. Then a magic table leaf grows straight across the kitchen doorway.</p>
       <div class="actions story-editions">
         <a class="button" href="/storybooks/the-thanksgiving-table-that-kept-growing/" aria-label="Read online (The Thanksgiving Table That Kept Growing)">Read online</a>
         <div class="story-edition-links">
@@ -124,11 +124,11 @@ their upgrades in a separate Sandbox save.
   </article>
   <article class="game-card" id="the-case-of-the-missing-valentines">
     <div class="game-art comic-art">
-      <img src="/assets/comics/the-case-of-the-missing-valentines-cover.webp" alt="Darrilla and three FuzzRillas follow a loose blue ribbon beside a library book cart and a Golden Arrow display." width="600" height="900" loading="lazy" decoding="async">
+      <img src="/assets/comics/the-case-of-the-missing-valentines-cover.webp" alt="Darrilla and the Rillas follow a blue ribbon beside a library cart and a Golden Arrow display." width="600" height="900" loading="lazy" decoding="async">
     </div>
     <div class="card-copy">
       <h3>The Case of the Missing Valentines</h3>
-      <p>The library&#x27;s valentines have vanished. Darrilla, Vivi, Gus and Moss follow the clues before the swap starts.</p>
+      <p>Vivi counts fifty names and fifty-one valentines. When the tote disappears, she and the Rillas follow a blue thread through the library.</p>
       <div class="actions story-editions">
         <a class="button" href="/storybooks/the-case-of-the-missing-valentines/" aria-label="Read online (The Case of the Missing Valentines)">Read online</a>
         <div class="story-edition-links">
@@ -140,11 +140,11 @@ their upgrades in a separate Sandbox save.
   </article>
   <article class="game-card" id="the-last-wagon-in-the-parade">
     <div class="game-art comic-art">
-      <img src="/assets/comics/the-last-wagon-in-the-parade-cover.webp" alt="Darrilla and the Rillas wait beside a restored sky-blue wagon at the Pioneer Day parade." width="600" height="900" loading="lazy" decoding="async">
+      <img src="/assets/comics/the-last-wagon-in-the-parade-cover.webp" alt="Darrilla, Ruth, Mae and the Rillas gather around the blue wagon on Pioneer Day." width="600" height="900" loading="lazy" decoding="async">
     </div>
     <div class="card-copy">
       <h3>The Last Wagon in the Parade</h3>
-      <p>A wagon has to sit out the Pioneer Day parade. Darrilla and the Rillas find a way to carry its stories anyway.</p>
+      <p>Rex planned to lead the Pioneer Day parade. When a wagon wheel cracks, he and Sunny carry Ruth’s family story down the route on a quilt.</p>
       <div class="actions story-editions">
         <a class="button" href="/storybooks/the-last-wagon-in-the-parade/" aria-label="Read online (The Last Wagon in the Parade)">Read online</a>
         <div class="story-edition-links">
