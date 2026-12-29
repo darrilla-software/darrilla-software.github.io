@@ -1,184 +1,104 @@
 [
   {
     "number": 1,
-    "chapter": "A RIBBON FOR FIRST PLACE",
+    "chapter": "PIONEER DAY • KAYSVILLE",
     "image": "/assets/comics/the-last-wagon-in-the-parade/page-01.webp",
     "small": "/assets/comics/the-last-wagon-in-the-parade/page-01-720.webp",
     "lines": [
       {
-        "text": "July 24. Kaysville, Utah. Rex has been training for this corner.",
-        "label": false
-      },
-      {
-        "text": "REX",
+        "text": "PIONEER DAY • KAYSVILLE",
         "label": true
       },
       {
-        "text": "Do we get a trophy for being first?",
+        "text": "Rex had practiced his parade wave for weeks. Today he’d ride in the very first wagon.",
         "label": false
       },
       {
-        "text": "SUNNY",
+        "text": "KRRRK!",
         "label": true
       },
       {
-        "text": "We get to be first.",
+        "text": "A wooden spoke split before the wagon had moved an inch.",
+        "label": false
+      },
+      {
+        "text": "DARRILLA",
+        "label": true
+      },
+      {
+        "text": "I’m blocking the wheel, Rex. It’s too dangerous to ride. Let’s tell Ruth we can’t carry her quilt.",
+        "label": false
+      },
+      {
+        "text": "RUTH",
+        "label": true
+      },
+      {
+        "text": "Before you go, see where the stitches turn back? Let me tell you about my great-grandma Eliza.",
         "label": false
       }
     ]
   },
   {
     "number": 2,
-    "chapter": "A RIBBON FOR FIRST PLACE",
+    "chapter": "ON THE TRAIL WEST",
     "image": "/assets/comics/the-last-wagon-in-the-parade/page-02.webp",
     "small": "/assets/comics/the-last-wagon-in-the-parade/page-02-720.webp",
     "lines": [
       {
-        "text": "AT THE CURB",
+        "text": "ON THE TRAIL WEST",
         "label": true
       },
       {
-        "text": "Mae is saving the wheels for last. She wants to draw the wagon moving.",
+        "text": "At every bend Eliza counted the wagons behind her. One, two, three, four. Until one day… three.",
         "label": false
       },
       {
-        "text": "DARRILLA",
+        "text": "RUTH",
         "label": true
       },
       {
-        "text": "How do you draw something moving?",
+        "text": "She ran back to look. The last wagon was stuck. The family was shouting, but the river was louder.",
         "label": false
       },
       {
-        "text": "MAE",
+        "text": "RUTH",
         "label": true
       },
       {
-        "text": "Watch what happens around it.",
+        "text": "Eliza called for help. The riders went back and pulled them free. That’s why the trail doubles back.",
+        "label": false
+      },
+      {
+        "text": "REX",
+        "label": true
+      },
+      {
+        "text": "Hey, we can carry the quilt ourselves! Come on, Sunny. There’s room behind the band!",
         "label": false
       }
     ]
   },
   {
     "number": 3,
-    "chapter": "THE SOUND OF A SPOKE",
+    "chapter": "SUNNY",
     "image": "/assets/comics/the-last-wagon-in-the-parade/page-03.webp",
     "small": "/assets/comics/the-last-wagon-in-the-parade/page-03-720.webp",
     "lines": [
       {
-        "text": "Three minutes to the start. One wooden spoke sounds wrong.",
-        "label": false
-      },
-      {
-        "text": "STERRILLA",
+        "text": "SUNNY",
         "label": true
       },
       {
-        "text": "Hear that dull one? There’s a split right at the rim.",
+        "text": "Rex, if you’re going to wave, could you do it with your eyebrows?",
         "label": false
       },
       {
-        "text": "RUTH",
+        "text": "AT THE NEXT BEND",
         "label": true
       },
       {
-        "text": "Dad always started his story here.",
-        "label": false
-      }
-    ]
-  },
-  {
-    "number": 4,
-    "chapter": "THE SOUND OF A SPOKE",
-    "image": "/assets/comics/the-last-wagon-in-the-parade/page-04.webp",
-    "small": "/assets/comics/the-last-wagon-in-the-parade/page-04-720.webp",
-    "lines": [
-      {
-        "text": "No turn today. The blue wagon stays right here.",
-        "label": false
-      },
-      {
-        "text": "Darrilla sets the trunk on a shady bench.",
-        "label": false
-      },
-      {
-        "text": "RUTH",
-        "label": true
-      },
-      {
-        "text": "Dad built this wagon. His favorite question was, “If the LAST wagon stopped, who’d know?”",
-        "label": false
-      }
-    ]
-  },
-  {
-    "number": 5,
-    "chapter": "A BEND IN THE RIVER",
-    "image": "/assets/comics/the-last-wagon-in-the-parade/page-05.webp",
-    "small": "/assets/comics/the-last-wagon-in-the-parade/page-05-720.webp",
-    "lines": [
-      {
-        "text": "A quilt, a family story and a question without an answer.",
-        "label": false
-      },
-      {
-        "text": "MAE",
-        "label": true
-      },
-      {
-        "text": "How come the trail doubles back?",
-        "label": false
-      },
-      {
-        "text": "RUTH",
-        "label": true
-      },
-      {
-        "text": "That’s the part I used to get wrong.",
-        "label": false
-      }
-    ]
-  },
-  {
-    "number": 6,
-    "chapter": "A BEND IN THE RIVER",
-    "image": "/assets/comics/the-last-wagon-in-the-parade/page-06.webp",
-    "small": "/assets/comics/the-last-wagon-in-the-parade/page-06-720.webp",
-    "lines": [
-      {
-        "text": "Ruth tells of Eliza, a girl in her family who came west years later.",
-        "label": false
-      },
-      {
-        "text": "MAE",
-        "label": true
-      },
-      {
-        "text": "She counted four white wagon tops behind her. Only three came up from the river! A wheel was stuck!",
-        "label": false
-      },
-      {
-        "text": "Eliza sent help. Sunny has a plan for the quilt!",
-        "label": false
-      }
-    ]
-  },
-  {
-    "number": 7,
-    "chapter": "BEHIND THE TUBA",
-    "image": "/assets/comics/the-last-wagon-in-the-parade/page-07.webp",
-    "small": "/assets/comics/the-last-wagon-in-the-parade/page-07-720.webp",
-    "lines": [
-      {
-        "text": "The marshal finds a gap at the back.",
-        "label": false
-      },
-      {
-        "text": "LISARILLA",
-        "label": true
-      },
-      {
-        "text": "You’ve got the space behind the tuba.",
+        "text": "Rex looked back, just like Eliza. A little marcher had stopped to tie his shoe. The band kept going.",
         "label": false
       },
       {
@@ -186,103 +106,7 @@
         "label": true
       },
       {
-        "text": "It’s not a very fast tuba.",
-        "label": false
-      }
-    ]
-  },
-  {
-    "number": 8,
-    "chapter": "BEHIND THE TUBA",
-    "image": "/assets/comics/the-last-wagon-in-the-parade/page-08.webp",
-    "small": "/assets/comics/the-last-wagon-in-the-parade/page-08-720.webp",
-    "lines": [
-      {
-        "text": "“Four went down! Three came up! Ask Ruth what happened!”",
-        "label": false
-      },
-      {
-        "text": "DARRILLA",
-        "label": true
-      },
-      {
-        "text": "Wait. Where’s Rex?",
-        "label": false
-      },
-      {
-        "text": "BEHIND THE BAND",
-        "label": true
-      },
-      {
-        "text": "He’s gone back for a boy on crutches who’s been following the quilt.",
-        "label": false
-      }
-    ]
-  },
-  {
-    "number": 9,
-    "chapter": "THE PARADE GOING THE OTHER WAY",
-    "image": "/assets/comics/the-last-wagon-in-the-parade/page-09.webp",
-    "small": "/assets/comics/the-last-wagon-in-the-parade/page-09-720.webp",
-    "lines": [
-      {
-        "text": "A second procession is forming along the sidewalk.",
-        "label": false
-      },
-      {
-        "text": "MAE",
-        "label": true
-      },
-      {
-        "text": "Should I draw the wagon moving?",
-        "label": false
-      },
-      {
-        "text": "DARRILLA",
-        "label": true
-      },
-      {
-        "text": "Did it move?",
-        "label": false
-      }
-    ]
-  },
-  {
-    "number": 10,
-    "chapter": "THE PARADE GOING THE OTHER WAY",
-    "image": "/assets/comics/the-last-wagon-in-the-parade/page-10.webp",
-    "small": "/assets/comics/the-last-wagon-in-the-parade/page-10-720.webp",
-    "lines": [
-      {
-        "text": "Mae draws the people carrying chairs back up the sidewalk.",
-        "label": false
-      },
-      {
-        "text": "AT THE BENCH",
-        "label": true
-      },
-      {
-        "text": "Neighbors bring chairs, stories and ideas for a new quilt. Mae draws the whole crowd.",
-        "label": false
-      },
-      {
-        "text": "DARRILLA",
-        "label": true
-      },
-      {
-        "text": "And who’s this at the back, looking over his shoulder?",
-        "label": false
-      }
-    ]
-  },
-  {
-    "number": 11,
-    "chapter": "WHO COUNTS THE LAST WAGON?",
-    "image": "/assets/comics/the-last-wagon-in-the-parade/page-11.webp",
-    "small": "/assets/comics/the-last-wagon-in-the-parade/page-11-720.webp",
-    "lines": [
-      {
-        "text": "After the parade, a question comes round again.",
+        "text": "We’ll wait for you. Want to help us carry something?",
         "label": false
       },
       {
@@ -290,43 +114,7 @@
         "label": true
       },
       {
-        "text": "If the last wagon stops, who notices?",
-        "label": false
-      },
-      {
-        "text": "REX",
-        "label": true
-      },
-      {
-        "text": "Somebody up ahead has to look back.",
-        "label": false
-      }
-    ]
-  },
-  {
-    "number": 12,
-    "chapter": "WHO COUNTS THE LAST WAGON?",
-    "image": "/assets/comics/the-last-wagon-in-the-parade/page-12.webp",
-    "small": "/assets/comics/the-last-wagon-in-the-parade/page-12-720.webp",
-    "lines": [
-      {
-        "text": "REX",
-        "label": true
-      },
-      {
-        "text": "Next year I’m telling the story of the wheel. I’ll call it a tactical halt.",
-        "label": false
-      },
-      {
-        "text": "Next July, the wagon stays at the bench on purpose.",
-        "label": false
-      },
-      {
-        "text": "LAST PLACE",
-        "label": true
-      },
-      {
-        "text": "Rex lets the parade start without him. He’s gone back for more chairs.",
+        "text": "There goes my last wagon. Four good wheels, and every one of ’em wearing a grin.",
         "label": false
       }
     ]

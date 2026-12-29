@@ -15,8 +15,8 @@ layout: default
       <p>{{ page.description | escape }}</p>
       <a class="button" href="#page-1">Start reading</a>
     </div>
-    <img src="{{ page.image | relative_url }}" width="600" height="900"
-         alt="Cover of {{ page.title | escape }}" fetchpriority="high">
+    <img src="{{ page.image | relative_url }}" width="600" height="875"
+         alt="Opening page of {{ page.title | escape }}" fetchpriority="high">
   </header>
 
   <div class="comic-tools">
@@ -44,7 +44,7 @@ layout: default
         <img src="{{ comic_page.small | relative_url }}"
              srcset="{{ comic_page.small | relative_url }} 720w, {{ comic_page.image | relative_url }} 1440w"
              sizes="(max-width: 760px) calc(100vw - 20px), min(46rem, calc(100vw - 64px))"
-             width="720" height="1080" alt="Comic panels for page {{ comic_page.number }}"
+             width="720" height="1050" alt="Comic panels for page {{ comic_page.number }}"
              loading="lazy" decoding="async">
       </a>
       <details class="comic-page-text">

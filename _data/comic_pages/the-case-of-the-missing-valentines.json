@@ -1,64 +1,16 @@
 [
   {
     "number": 1,
-    "chapter": "THE FIFTY-FIRST ENVELOPE",
+    "chapter": "VALENTINE’S DAY • THE LIBRARY",
     "image": "/assets/comics/the-case-of-the-missing-valentines/page-01.webp",
     "small": "/assets/comics/the-case-of-the-missing-valentines/page-01-720.webp",
     "lines": [
       {
-        "text": "Kaysville Library. One hour until the Valentine swap.",
-        "label": false
-      },
-      {
-        "text": "VIVI",
+        "text": "VALENTINE’S DAY • THE LIBRARY",
         "label": true
       },
       {
-        "text": "Fifty names. Fifty-one envelopes. I’ve counted twice.",
-        "label": false
-      },
-      {
-        "text": "GUS",
-        "label": true
-      },
-      {
-        "text": "Could we start by counting how many boxes you want me to carry?",
-        "label": false
-      }
-    ]
-  },
-  {
-    "number": 2,
-    "chapter": "THE FIFTY-FIRST ENVELOPE",
-    "image": "/assets/comics/the-case-of-the-missing-valentines/page-02.webp",
-    "small": "/assets/comics/the-case-of-the-missing-valentines/page-02-720.webp",
-    "lines": [
-      {
-        "text": "VIVI",
-        "label": true
-      },
-      {
-        "text": "Hearts and a blue ribbon for the cards. Moss, the books go to Returns!",
-        "label": false
-      },
-      {
-        "text": "Books up top. An “empty” tote underneath…",
-        "label": false
-      },
-      {
-        "text": "Ten minutes later, only the dinosaur books are left.",
-        "label": false
-      }
-    ]
-  },
-  {
-    "number": 3,
-    "chapter": "THE BLUE THREAD",
-    "image": "/assets/comics/the-case-of-the-missing-valentines/page-03.webp",
-    "small": "/assets/comics/the-case-of-the-missing-valentines/page-03-720.webp",
-    "lines": [
-      {
-        "text": "Forty-three minutes. One witness has four wheels.",
+        "text": "Vivi tied a blue bow around the cards for story hour. She’d made one for every little reader.",
         "label": false
       },
       {
@@ -66,7 +18,7 @@
         "label": true
       },
       {
-        "text": "Anybody got scissors? My cart keeps turning left.",
+        "text": "Two boxes for the library. Same hearts, same bows. I’ll put them both on my cart.",
         "label": false
       },
       {
@@ -74,207 +26,7 @@
         "label": true
       },
       {
-        "text": "Wait! That’s my ribbon!",
-        "label": false
-      }
-    ]
-  },
-  {
-    "number": 4,
-    "chapter": "THE BLUE THREAD",
-    "image": "/assets/comics/the-case-of-the-missing-valentines/page-04.webp",
-    "small": "/assets/comics/the-case-of-the-missing-valentines/page-04-720.webp",
-    "lines": [
-      {
-        "text": "VIVI",
-        "label": true
-      },
-      {
-        "text": "Where did you take my cards? … Sorry. Can you show us what happened?",
-        "label": false
-      },
-      {
-        "text": "MOSS",
-        "label": true
-      },
-      {
-        "text": "Books on top. Empty tote below. Or I thought it was empty. Did anyone find a yellow envelope?",
-        "label": false
-      },
-      {
-        "text": "A torn heart. A blue thread. And one very sticky wheel.",
-        "label": false
-      }
-    ]
-  },
-  {
-    "number": 5,
-    "chapter": "A NOISE IN RETURNS",
-    "image": "/assets/comics/the-case-of-the-missing-valentines/page-05.webp",
-    "small": "/assets/comics/the-case-of-the-missing-valentines/page-05-720.webp",
-    "lines": [
-      {
-        "text": "Thirty minutes. A torn heart has two very different halves.",
-        "label": false
-      },
-      {
-        "text": "VIVI",
-        "label": true
-      },
-      {
-        "text": "See that notch? That’s where I sneezed.",
-        "label": false
-      },
-      {
-        "text": "MARA",
-        "label": true
-      },
-      {
-        "text": "I heard something else right here. A squeak and a thump.",
-        "label": false
-      }
-    ]
-  },
-  {
-    "number": 6,
-    "chapter": "A NOISE IN RETURNS",
-    "image": "/assets/comics/the-case-of-the-missing-valentines/page-06.webp",
-    "small": "/assets/comics/the-case-of-the-missing-valentines/page-06-720.webp",
-    "lines": [
-      {
-        "text": "HALF A HEART",
-        "label": true
-      },
-      {
-        "text": "The two torn pieces fit. The box made it to Returns. But nobody picked it up!",
-        "label": false
-      },
-      {
-        "text": "The wheel squeaks. Something BEHIND the shelf goes bump.",
-        "label": false
-      },
-      {
-        "text": "What’s been in every room they searched?",
-        "label": false
-      }
-    ]
-  },
-  {
-    "number": 7,
-    "chapter": "THE LIBRARY’S SECRET POCKET",
-    "image": "/assets/comics/the-case-of-the-missing-valentines/page-07.webp",
-    "small": "/assets/comics/the-case-of-the-missing-valentines/page-07-720.webp",
-    "lines": [
-      {
-        "text": "Twenty-two minutes. The cart has been carrying a passenger.",
-        "label": false
-      },
-      {
-        "text": "GUS",
-        "label": true
-      },
-      {
-        "text": "Does this cart have a pocket?",
-        "label": false
-      },
-      {
-        "text": "MARA",
-        "label": true
-      },
-      {
-        "text": "For books that go overboard.",
-        "label": false
-      }
-    ]
-  },
-  {
-    "number": 8,
-    "chapter": "THE LIBRARY’S SECRET POCKET",
-    "image": "/assets/comics/the-case-of-the-missing-valentines/page-08.webp",
-    "small": "/assets/comics/the-case-of-the-missing-valentines/page-08-720.webp",
-    "lines": [
-      {
-        "text": "Brake on. Lift together!",
-        "label": false
-      },
-      {
-        "text": "VIVI",
-        "label": true
-      },
-      {
-        "text": "Found it! But… fifty cards. Every name checked off. Who’s missing?",
-        "label": false
-      },
-      {
-        "text": "MOSS",
-        "label": true
-      },
-      {
-        "text": "The first card would have been lying flat on the bottom.",
-        "label": false
-      }
-    ]
-  },
-  {
-    "number": 9,
-    "chapter": "THE NAME THAT WASN’T THERE",
-    "image": "/assets/comics/the-case-of-the-missing-valentines/page-09.webp",
-    "small": "/assets/comics/the-case-of-the-missing-valentines/page-09-720.webp",
-    "lines": [
-      {
-        "text": "Six minutes. Fifty people have mail. One person doesn’t know he should.",
-        "label": false
-      },
-      {
-        "text": "VIVI",
-        "label": true
-      },
-      {
-        "text": "Is that wrapping paper on the bottom?",
-        "label": false
-      },
-      {
-        "text": "GUS",
-        "label": true
-      },
-      {
-        "text": "Lift it!",
-        "label": false
-      }
-    ]
-  },
-  {
-    "number": 10,
-    "chapter": "THE NAME THAT WASN’T THERE",
-    "image": "/assets/comics/the-case-of-the-missing-valentines/page-10.webp",
-    "small": "/assets/comics/the-case-of-the-missing-valentines/page-10-720.webp",
-    "lines": [
-      {
-        "text": "Under the paper liner, a yellow envelope with three letters.",
-        "label": false
-      },
-      {
-        "text": "“You stopped to tie your shoe so I could catch up.”",
-        "label": false
-      },
-      {
-        "text": "MOSS",
-        "label": true
-      },
-      {
-        "text": "Gus, you don’t wear shoes.",
-        "label": false
-      }
-    ]
-  },
-  {
-    "number": 11,
-    "chapter": "SPECIAL DELIVERY",
-    "image": "/assets/comics/the-case-of-the-missing-valentines/page-11.webp",
-    "small": "/assets/comics/the-case-of-the-missing-valentines/page-11-720.webp",
-    "lines": [
-      {
-        "text": "The swap goes ahead. At closing time Vivi slips one more card under a tray. It’s for Darrilla!",
+        "text": "Dinosaurs? I can’t give someone a stegosaurus and tell them it’s from a secret admirer!",
         "label": false
       },
       {
@@ -282,7 +34,39 @@
         "label": true
       },
       {
-        "text": "I thought I was the delivery department.",
+        "text": "Let’s start with what we know. This torn heart matches the ones you glued to the box.",
+        "label": false
+      }
+    ]
+  },
+  {
+    "number": 2,
+    "chapter": "A PAPER TRAIL",
+    "image": "/assets/comics/the-case-of-the-missing-valentines/page-02.webp",
+    "small": "/assets/comics/the-case-of-the-missing-valentines/page-02-720.webp",
+    "lines": [
+      {
+        "text": "A PAPER TRAIL",
+        "label": true
+      },
+      {
+        "text": "They followed the hearts past the mystery shelves, around the drinking fountain and straight to Moss’s cart.",
+        "label": false
+      },
+      {
+        "text": "VIVI",
+        "label": true
+      },
+      {
+        "text": "Blue ribbon! The bow must’ve caught in the wheel. But where’s the box?",
+        "label": false
+      },
+      {
+        "text": "MOSS",
+        "label": true
+      },
+      {
+        "text": "I looked on every shelf. Listen. Even with the ribbon off, the cart still goes… bump.",
         "label": false
       },
       {
@@ -290,35 +74,47 @@
         "label": true
       },
       {
-        "text": "You can be both.",
+        "text": "Roll it again. That bump’s coming from INSIDE the back wall!",
         "label": false
       }
     ]
   },
   {
-    "number": 12,
-    "chapter": "SPECIAL DELIVERY",
-    "image": "/assets/comics/the-case-of-the-missing-valentines/page-12.webp",
-    "small": "/assets/comics/the-case-of-the-missing-valentines/page-12-720.webp",
+    "number": 3,
+    "chapter": "DARRILLA",
+    "image": "/assets/comics/the-case-of-the-missing-valentines/page-03.webp",
+    "small": "/assets/comics/the-case-of-the-missing-valentines/page-03-720.webp",
     "lines": [
+      {
+        "text": "DARRILLA",
+        "label": true
+      },
+      {
+        "text": "A little door! The box slid into the pocket for fallen books. There’s still half a bow on it!",
+        "label": false
+      },
+      {
+        "text": "JUST IN TIME",
+        "label": true
+      },
+      {
+        "text": "Vivi handed out the cards. When the last reader had one, Gus quietly got ready to leave.",
+        "label": false
+      },
       {
         "text": "VIVI",
         "label": true
       },
       {
-        "text": "Sorry I blamed you, Moss. You helped find it! And here’s a card we made at lunch for Darrilla.",
+        "text": "Wait, Gus! There’s one under the box. You didn’t put your name on the list, did you?",
         "label": false
       },
       {
-        "text": "A special delivery made on their lunch break.",
-        "label": false
-      },
-      {
-        "text": "P.S.",
+        "text": "VIVI",
         "label": true
       },
       {
-        "text": "What do you call a dinosaur with a big vocabulary? A thesaurus!",
+        "text": "Of course I made you a card, Gus. You can be a helper AND a little reader. Happy Valentine’s Day!",
         "label": false
       }
     ]
